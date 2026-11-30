@@ -57,6 +57,12 @@ def main() -> None:
     )
     ap.add_argument("--eval-every", type=int, default=100)
     ap.add_argument("--eval-windows", type=int, default=0, help="fixed validation windows per eval (0 = all)")
+    ap.add_argument(
+        "--snapshot-every",
+        type=int,
+        default=0,
+        help="also save the weights every N steps to <out stem>_step<N>.pt, to study how the model changes during training (0 = off)",
+    )
     ap.add_argument("--seed", type=int, default=1337)
     ap.add_argument("--resume", action="store_true", help="continue from <out>.last.pt if it exists")
     args = ap.parse_args()
@@ -132,6 +138,11 @@ def main() -> None:
             tps = tokens_since / dt
             t_last, tokens_since = time.time(), 0
             print(f"step {step:5d} | loss {step_loss.item():.3f} | lr {lr:.2e} | grad {norm:.2f} | {tps / 1e3:.1f}k tok/s")
+
+        if args.snapshot_every and step > 0 and step % args.snapshot_every == 0:
+            snap = Path(args.out).with_name(f"{Path(args.out).stem}_step{step}.pt")
+            snap.parent.mkdir(parents=True, exist_ok=True)
+            torch.save({"config": cfg.to_dict(), "model": model.state_dict(), "step": step, "tokenizer": tok_rec}, snap)
 
         if (step > 0 and step % args.eval_every == 0) or step == args.max_steps - 1:
             v = validation_loss(model, val, args.batch_size, device, args.eval_windows)
