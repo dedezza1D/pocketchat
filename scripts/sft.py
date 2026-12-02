@@ -5,6 +5,12 @@
 The loss only counts assistant tokens (targets of every other position are -100).
 Validation uses all held-out conversations, weighted by trained tokens, and the
 checkpoint with the lowest validation loss is kept.
+
+Two options limit forgetting of the pretraining text:
+--replay-weight w  every step also trains on --replay-batch windows of pretraining text, and that loss
+                   makes up a share w of the step's loss (the rest is the conversations);
+--lora-rank r      freezes the pretrained weights and trains low-rank adapters on the block linears,
+                   plus the embedding rows of the chat tokens; the adapters are merged into the saved weights.
 """
 
 import argparse
@@ -18,6 +24,8 @@ import torch
 
 from pocketchat.chat_format import ASSISTANT, END, IGNORE, USER
 from pocketchat.checkpoint import resolve_tokenizer, tokenizer_record
+from pocketchat.data import TokenStream
+from pocketchat.lora import add_lora, merged_state_dict
 from pocketchat.model import GPT, GPTConfig
 from pocketchat.tokenizer import BPETokenizer
 
@@ -101,7 +109,14 @@ def main() -> None:
     ap.add_argument("--weight-decay", type=float, default=0.1)
     ap.add_argument("--eval-every", type=int, default=100)
     ap.add_argument("--seed", type=int, default=1337)
+    ap.add_argument("--replay-weight", type=float, default=0.0, help="share of each step's loss from pretraining text (0 = off)")
+    ap.add_argument("--replay-batch", type=int, default=8, help="pretraining windows per step when replay is on")
+    ap.add_argument("--replay-data", default="data/full/train.bin", help="pretraining text for replay (the training split)")
+    ap.add_argument("--lora-rank", type=int, default=0, help="train low-rank adapters instead of all weights (0 = off)")
+    ap.add_argument("--lora-alpha", type=float, default=32.0)
     args = ap.parse_args()
+    if not 0.0 <= args.replay_weight < 1.0:
+        ap.error("--replay-weight must be in [0, 1)")
 
     torch.manual_seed(args.seed)
     rng = np.random.default_rng(args.seed)
@@ -124,12 +139,27 @@ def main() -> None:
     total_steps = int(args.epochs * len(train) / per_step)
     print(f"{len(train)} train / {len(val)} val conversations, {total_steps} steps, reinit={args.reinit_chat_tokens}")
 
-    decay = [p for p in model.parameters() if p.dim() >= 2]
-    no_decay = [p for p in model.parameters() if p.dim() < 2]
-    opt = torch.optim.AdamW(
-        [{"params": decay, "weight_decay": args.weight_decay}, {"params": no_decay, "weight_decay": 0.0}],
-        lr=args.lr, betas=(0.9, 0.95), fused=device == "cuda",
-    )
+    replay = None
+    if args.replay_weight > 0:
+        replay = TokenStream(args.replay_data, cfg.seq_len, seed=args.seed)
+        print(f"replay: {args.replay_batch} pretraining windows per step, {args.replay_weight:.0%} of the loss")
+
+    if args.lora_rank > 0:
+        rows = [tok.special_tokens[name] for name in (USER, ASSISTANT, END)]
+        trainable = add_lora(model, args.lora_rank, args.lora_alpha, trainable_rows=rows)
+        adapters = [p for p in trainable if p is not model.tok_emb.weight]
+        groups = [{"params": adapters, "weight_decay": args.weight_decay},
+                  {"params": [model.tok_emb.weight], "weight_decay": 0.0}]
+        n_adapter = sum(p.numel() for p in adapters)
+        print(f"lora: rank {args.lora_rank}, {n_adapter / 1e6:.2f}M adapter parameters, chat-token rows trainable")
+    else:
+        trainable = list(model.parameters())
+        groups = [{"params": [p for p in trainable if p.dim() >= 2], "weight_decay": args.weight_decay},
+                  {"params": [p for p in trainable if p.dim() < 2], "weight_decay": 0.0}]
+    opt = torch.optim.AdamW(groups, lr=args.lr, betas=(0.9, 0.95), fused=device == "cuda")
+
+    def weights() -> dict:
+        return merged_state_dict(model) if args.lora_rank > 0 else model.state_dict()
 
     v0 = val_loss(model, val, 32, pad_id, device)
     log = [{"step": 0, "val_loss": v0}]
@@ -155,14 +185,22 @@ def main() -> None:
             n = int((y != IGNORE).sum())
             with torch.autocast("cuda" if device.startswith("cuda") else "cpu", dtype=torch.bfloat16, enabled=device == "cuda"):
                 _, loss = model(x, y)
-            (loss * n / n_total).backward()  # token-weighted mean over the whole step
+            ((1 - args.replay_weight) * loss * n / n_total).backward()  # token-weighted mean over the whole step
             step_loss += loss.item() * n / n_total
-        norm = torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
+        replay_loss = None
+        if replay is not None:
+            xr, yr = replay.batch(args.replay_batch, device)
+            with torch.autocast("cuda" if device.startswith("cuda") else "cpu", dtype=torch.bfloat16, enabled=device == "cuda"):
+                _, loss = model(xr, yr)
+            (args.replay_weight * loss).backward()
+            replay_loss = loss.item()
+        norm = torch.nn.utils.clip_grad_norm_(trainable, 1.0)
         opt.step()
         opt.zero_grad(set_to_none=True)
 
         if step % 20 == 0:
-            print(f"step {step:5d} | loss {step_loss:.3f} | lr {lr:.2e} | grad {norm:.2f} | {time.time() - t0:.0f}s")
+            extra = f" | replay {replay_loss:.3f}" if replay_loss is not None else ""
+            print(f"step {step:5d} | loss {step_loss:.3f}{extra} | lr {lr:.2e} | grad {norm:.2f} | {time.time() - t0:.0f}s")
         if step % args.eval_every == 0 or step == total_steps:
             v = val_loss(model, val, 32, pad_id, device)
             log.append({"step": step, "train_loss": step_loss, "val_loss": v, "lr": lr})
@@ -170,7 +208,7 @@ def main() -> None:
             if v < best:
                 best, mark = v, " (best)"
                 Path(args.out).parent.mkdir(parents=True, exist_ok=True)
-                torch.save({"config": {**cfg.to_dict(), "dropout": 0.0}, "model": model.state_dict(),
+                torch.save({"config": {**cfg.to_dict(), "dropout": 0.0}, "model": weights(),
                             "step": step, "val_loss": v, "tokenizer": tok_rec, "args": vars(args)}, args.out)
             print(f"  eval: val {v:.3f}{mark}")
 
