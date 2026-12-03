@@ -105,6 +105,19 @@ Fine-tuning teaches the format (answer, then stop); it does not add knowledge. A
 
 Without the paragraph the model does not know the answers. With it, the fine-tuned model copies the right span about one time in six, always inside a full sentence, so exact match stays at 0%. 18 paragraphs are near copies of pretraining text (`evals/qa_overlap.txt`); on them the scores are no better.
 
+### Fine-tuning without forgetting as much
+
+Chat fine-tuning raises perplexity on the pretraining validation set from 25.6 to 30.1. Two options of `scripts/sft.py` try to keep it down: `--replay-weight` keeps part of every step on pretraining text, and `--lora-rank` freezes the pretrained weights and trains small adapters instead. Same data and schedule as the published model:
+
+| Fine-tuning | Seeds | Pretraining perplexity | Chat validation loss | Answers that end |
+|---|---|---|---|---|
+| All weights (published) | 3 | 30.1 | 2.575 | 77% (67–83%) |
+| All weights, 10% replay | 3 | 28.1 | 2.569 | 77% (70–83%) |
+| All weights, 30% replay | 1 | 26.9 | 2.563 | 70% |
+| LoRA rank 16, lr 1e-3 | 1 | 29.2 | 2.617 | 90% |
+
+Replay works best here: at 30% the model forgets less than a third as much, and it gets slightly better at the conversations, not worse. LoRA forgets a little less than full fine-tuning but learns the chat format less well at this size. None of them keeps individual facts: " blood" after "The heart pumps" falls from 33.7% to between 2.1% and 11.6% in every run. Per-run numbers are in `evals/forget/`.
+
 ## Findings
 
 - **The "best" pretraining checkpoint was noise.** Validation during training used a different random sample of windows each time, and near the end consecutive values moved by a few hundredths. Measured on all fixed windows, the last step (3.2429) was better than the step marked as best (3.2514). Since then, validation uses fixed windows and fine-tuning starts from the last step (`pretrain_final.pt`).
@@ -113,7 +126,7 @@ Without the paragraph the model does not know the answers. With it, the fine-tun
 
 ## Limitations
 
-- One seed per experiment and one sample per question: differences of a few points between the two fine-tuning runs are not meaningful.
+- One seed per experiment (three for full fine-tuning with and without 10% replay) and one sample per question. Across seeds, the share of answers that end moves between 67% and 83% with no other change, so differences of that size are not meaningful.
 - Four of the 30 evaluation questions also appear as prompts in the fine-tuning data ("Why is the sky blue?" 11 times; "What is the capital of France?", "What causes earthquakes?", "What is the Pythagorean theorem?" once or twice; `scripts/check_eval_overlap.py`, `evals/eval_overlap.txt`). None appears in the validation conversations. The model still answers them wrong.
 - The tokenizer was trained on documents that also include the validation split.
 - Training samples windows with replacement, so about a third of the corpus was never seen.

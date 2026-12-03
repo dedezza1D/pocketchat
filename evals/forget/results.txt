@@ -1,0 +1,19 @@
+# Perplexity on the pretraining validation set (all 4,997 fixed windows), scripts/evaluate.py
+# pretrained model: 25.61; published chat model (seed 1337): 30.13
+checkpoints/forget/base_s1.pt: step 1000 | full val loss 3.4060 | perplexity 30.14 | 4997 windows
+checkpoints/forget/base_s2.pt: step 1000 | full val loss 3.4074 | perplexity 30.19 | 4997 windows
+checkpoints/forget/lora16.pt: step 1100 | full val loss 3.3743 | perplexity 29.20 | 4997 windows
+checkpoints/forget/replay10.pt: step 1000 | full val loss 3.3280 | perplexity 27.88 | 4997 windows
+checkpoints/forget/replay10_s1.pt: step 1632 | full val loss 3.3378 | perplexity 28.16 | 4997 windows
+checkpoints/forget/replay10_s2.pt: step 1600 | full val loss 3.3362 | perplexity 28.11 | 4997 windows
+checkpoints/forget/replay30.pt: step 1632 | full val loss 3.2934 | perplexity 26.93 | 4997 windows
+
+# Lowest assistant-token validation loss during fine-tuning (538 held-out conversations), scripts/sft.py
+sft_reinit (published, seed 1337): 2.5741 at step 1000
+base_s1: 2.5752 at step 1000
+base_s2: 2.5757 at step 1000
+replay10: 2.5679 at step 1000
+replay10_s1: 2.5694 at step 1632
+replay10_s2: 2.5696 at step 1600
+replay30: 2.5626 at step 1632
+lora16: 2.6174 at step 1100
