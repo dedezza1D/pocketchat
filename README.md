@@ -199,6 +199,6 @@ The code is released under the [MIT License](LICENSE). The datasets keep their o
 
 ## Data licenses
 
-FineWeb-Edu is released under ODC-By (attribution: Hugging Face). oasst1 is Apache-2.0 (attribution: OpenAssistant). databricks-dolly-15k is CC BY-SA 3.0 (attribution: Databricks). No outputs of commercial models were used for training. SQuAD v1.1 (CC BY-SA 4.0, attribution: Rajpurkar et al.) is used only for evaluation.
+FineWeb-Edu is released under ODC-By (attribution: Hugging Face). oasst1 is Apache-2.0 (attribution: OpenAssistant). databricks-dolly-15k is CC BY-SA 3.0 (attribution: Databricks). No outputs of commercial models were used for training. SQuAD v1.1 (CC BY-SA 4.0, attribution: Rajpurkar et al.) is used for evaluation, and its training split for the experimental reading fine-tune (`scripts/prepare_qa_sft.py`); no weights trained on it are published.
 
 The pretrained weights were trained only on FineWeb-Edu and are released under the MIT License, like the code. The chat weights were also trained on databricks-dolly-15k, so they are released under CC BY-SA 3.0, and modified versions must keep that license.
