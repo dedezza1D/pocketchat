@@ -102,8 +102,11 @@ Fine-tuning teaches the format (answer, then stop); it does not add knowledge. A
 |---|---|---|
 | Pretrained only | 0% / 0.4% | 0% / 3.4% |
 | Fine-tuned, chat-token rows reinitialized | 0% / 0.6% | 0% / 17.8% |
+| Fine-tuned to read (SQuAD training split plus the chat data, not published) | 0% / 0.6% | 20.2% / 24.6% |
 
 Without the paragraph the model does not know the answers. With it, the fine-tuned model copies the right span about one time in six, always inside a full sentence, so exact match stays at 0%. 18 paragraphs are near copies of pretraining text (`evals/qa_overlap.txt`); on them the scores are no better.
+
+A third model, fine-tuned from the pretrained one on SQuAD training paragraphs with short answers mixed with the chat conversations (`scripts/prepare_qa_sft.py`), answers in 3.3 words on average and gets 20.2% exactly right with the paragraph (F1 28.0%), and still about none without it (`evals/qa_sft_read.md`). It was trained and tested on the same kind of questions, so this measures SQuAD-style reading, not reading in general. On the 18 paragraphs that are near copies of pretraining text it gets 2 right, against 20.5% on the other 482.
 
 ### Fine-tuning without forgetting as much
 
