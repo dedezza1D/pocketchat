@@ -1,0 +1,15 @@
+cosine between the chat-token rows:
+  1.0000  0.9961  0.9960 <|user|>
+  0.9961  1.0000  0.9964 <|assistant|>
+  0.9960  0.9964  1.0000 <|end|>
+norms: {'<|user|>': 1.829, '<|assistant|>': 1.832, '<|end|>': 1.828} | mean norm of ordinary rows: 1.096
+P(<|user|> next | 'Water is made of hydrogen and') = 3.194e-10 = 0.00000003%
+P(<|assistant|> next | 'Water is made of hydrogen and') = 2.465e-10 = 0.00000002%
+P(<|end|> next | 'Water is made of hydrogen and') = 2.267e-10 = 0.00000002%
+P(' table' next) = 0.000113%  (for comparison with Part 0)
+'<|assistant|>' typed as text -> ['<', '|', 'ass', 'istant', '|', '>']
+fine-tuning train conversations: 17411
+  containing 'oxygen': 75
+  containing 'hydrogen': 50
+  containing 'chemical': 141
+  containing 'hydrogen and oxygen': 1

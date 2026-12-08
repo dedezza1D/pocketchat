@@ -1,0 +1,23 @@
+# uv run python scripts/sample.py --prompt 'The French Revolution' --n 1 --tokens 60 --temperature 0.8 --top-k 50 --seed S
+## seed 0
+The French Revolution, in which the French revolution was proclaimed an independent republic, the French were under the rule of the French. They were defeated by the French in 1791. Two months later, in the fall of 1793, French politicians from the French, including the French
+## seed 1
+The French Revolution
+The Revolution in the U.S. gave the British control of the country through the British Imperial General
+Kimball and the Hungarian Revolution. The British Army, known as the Pandyas, did not
+mainly make the British Empire and its military independence but
+## seed 2
+The French Revolution occurred in 1906, when the French Revolutionary War, and the French Revolution, is the most powerful one, with more than 50% of the French population. It is the last of the revolutionaries to arrive at this conclusion.
+The first revolutionary movement occurred in 1909
+## seed 3
+The French Revolution in the 19th century marked the beginning of the great war in European Europe and between 1790 and 1800.
+As they settled in the West Indies, European Europe became a world capital.
+In the early 20th century, the United States took a major part in the war
+## seed 4
+The French Revolution. The French Revolution, the British Parliament, the French Revolution, the French Revolution and the British Revolution were two of the most significant events in the history of the French Revolution. The French Revolution was inaugurated on 2 March 1796, which was the first time the French Revolution
+## seed 5
+The French Revolution in 1847. The French Revolution, which ended in 1842, had an effect on the French Republic in the United States, but it was not unified or unified. The French Revolution was inevitable. After the Revolution in 1849, it had an effect on the
+## seed 6
+The French Revolution. The French Revolution of 1761 - 1784, (1795-1846), (1809-1917), and the Revolution of 1762 - 1784 (1809-1849), was a war against France in the Middle East between the French
+## seed 7
+The French Revolution for the next two decades. The French Revolution is the only time that the French were not free to get any of their own money. In Paris, France was in a position to receive a high level of financial assistance from the French government, and a major financial assistance from the French government. French government

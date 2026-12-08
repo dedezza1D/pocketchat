@@ -1,0 +1,216 @@
+##### 1. PROMPT
+tokens: ['W', 'ater', ' is', ' made', ' of', ' hydrogen', ' and'] [87, 527, 311, 1021, 278, 6252, 287]
+Z = sum(exp(logit)) over 8192 tokens = 32909.17
+       ' oxygen' id  4550 logit   9.7645 exp   17405.40 p  52.8892%
+     ' hydrogen' id  6252 logit   7.6804 exp    2165.56 p   6.5804%
+       ' carbon' id  2810 logit   7.3925 exp    1623.77 p   4.9341%
+     ' nitrogen' id  7038 logit   7.0431 exp    1144.96 p   3.4791%
+        ' water' id   835 logit   7.0365 exp    1137.35 p   3.4560%
+          ' hel' id   736 logit   6.3724 exp     585.44 p   1.7790%
+        ' chlor' id  8123 logit   6.3488 exp     571.82 p   1.7376%
+         ' meth' id  7022 logit   5.8363 exp     342.50 p   1.0407%
+          ' the' id   261 logit   5.8347 exp     341.95 p   1.0391%
+           ' is' id   311 logit   5.7280 exp     307.34 p   0.9339%
+            ' a' id   257 logit   5.6844 exp     294.24 p   0.8941%
+       ' phosph' id  6989 logit   5.5919 exp     268.23 p   0.8151%
+  check hidden·E == logit: True
+  rank/prob of other words:
+        ' chair' not a single token: [' ch', 'air']
+        ' table' id  3452 logit  -3.2930 exp     0.0371 p 0.000113% rank 3523
+        ' music' id  2496 logit  -2.3723 exp     0.0933 p 0.000283% rank 2409
+        ' Paris' id  6146 logit  -3.9954 exp     0.0184 p 0.000056% rank 4501
+          ' dog' id  2350 logit  -2.2742 exp     0.1029 p 0.000313% rank 2308
+        ' house' id  1977 logit  -0.8801 exp     0.4147 p 0.001260% rank 1201
+        ' money' id  2325 logit  -0.5001 exp     0.6065 p 0.001843% rank 987
+         ' book' id  1673 logit  -6.2677 exp     0.0019 p 0.000006% rank 7028
+          ' car' id   932 logit   1.9608 exp     7.1053 p 0.021591% rank 181
+       ' school' id  1068 logit  -3.6804 exp     0.0252 p 0.000077% rank 4067
+        ' river' id  3913 logit  -0.8266 exp     0.4375 p 0.001330% rank 1172
+       ' helium' not a single token: [' hel', 'ium']
+         ' salt' id  5177 logit   2.9756 exp    19.6006 p 0.059560% rank 92
+         ' gold' id  3778 logit   1.5840 exp     4.8742 p 0.014811% rank 253
+         ' iron' id  4534 logit   4.3531 exp    77.7226 p 0.236173% rank 22
+
+##### 2. VARIATIONS
+  'Stars are made of hydrogen and': ' oxygen' 38.40%, ' hydrogen' 10.15%, ' carbon' 6.87%, ' hel' 4.60%, ' nitrogen' 2.66%, ' water' 1.70%
+  'The Sun is made of hydrogen and': ' oxygen' 41.08%, ' hel' 9.65%, ' hydrogen' 9.25%, ' carbon' 4.64%, ' nitrogen' 2.38%, ' water' 1.64%
+  'Ammonia is made of hydrogen and': ' oxygen' 43.90%, ' hydrogen' 5.06%, ' nitrogen' 3.39%, ' carbon' 2.86%, ' chlor' 2.34%, ' is' 2.05%
+  'Methane is made of hydrogen and': ' oxygen' 37.43%, ' carbon' 7.84%, ' hydrogen' 6.86%, ' meth' 6.69%, ' nitrogen' 6.33%, ' chlor' 2.02%
+  'Water is made of': ' a' 7.57%, ' water' 7.13%, ' the' 5.07%, ' ' 3.39%, ' organic' 2.69%, ' so' 1.76%
+  'hydrogen and': ' other' 5.80%, ' phosph' 4.57%, ' ' 3.95%, ' s' 2.72%, ' water' 2.55%, ' to' 2.46%
+  ' hydrogen and': ' oxygen' 12.15%, ' hydrogen' 4.50%, ' the' 2.48%, ' other' 2.25%, ' its' 1.67%, ' water' 1.62%
+  'Table salt is made of sodium and': ' sod' 21.33%, ' pot' 6.36%, ' calcium' 5.58%, ' is' 4.59%, ' chlor' 3.98%, ' water' 3.73%
+  'Air is mostly made of nitrogen and': ' is' 7.66%, ' oxygen' 7.00%, ' phosph' 4.93%, ' nitrogen' 3.77%, ' carbon' 3.72%, ' it' 3.47%
+  'Water is made of oxygen and': ' water' 9.64%, ' oxygen' 7.24%, ' carbon' 5.57%, ' is' 5.49%, ' the' 4.51%, ' it' 4.08%
+
+##### 3. EMBEDDINGS
+hidden first 8: [2.324, -1.347, 0.371, 2.043, -0.555, -2.19, 2.224, -0.608] norm 44.662
+    ' oxygen' first 8: [-0.012, -0.022, 0.053, 0.054, -0.026, -0.003, -0.034, 0.005] norm 1.044 dot(h) 9.7645 same-sign 308/512 first4-partial 0.1336
+  ' hydrogen' first 8: [-0.014, 0.034, -0.011, 0.007, 0.015, -0.011, -0.074, 0.063] norm 1.107 dot(h) 7.6804 same-sign 282/512 first4-partial -0.0683
+    ' carbon' first 8: [-0.036, 0.02, -0.008, -0.008, -0.019, 0.015, -0.042, 0.101] norm 0.931 dot(h) 7.3925 same-sign 294/512 first4-partial -0.1303
+  ' nitrogen' first 8: [-0.01, 0.007, 0.007, -0.013, 0.048, 0.017, -0.035, 0.049] norm 1.080 dot(h) 7.0431 same-sign 283/512 first4-partial -0.0565
+     ' water' first 8: [-0.046, 0.007, 0.053, 0.022, -0.019, 0.008, 0.057, 0.011] norm 0.838 dot(h) 7.0365 same-sign 300/512 first4-partial -0.0524
+     ' table' first 8: [-0.066, -0.052, -0.005, -0.063, -0.062, 0.027, -0.016, -0.035] norm 1.033 dot(h) -3.2930 same-sign 234/512 first4-partial -0.2135
+     ' music' first 8: [0.034, -0.007, 0.105, 0.004, -0.019, -0.057, 0.053, 0.027] norm 0.972 dot(h) -2.3723 same-sign 254/512 first4-partial 0.1354
+       ' dog' first 8: [-0.072, -0.043, 0.011, -0.01, 0.008, -0.031, -0.015, -0.006] norm 0.927 dot(h) -2.2742 same-sign 251/512 first4-partial -0.1239
+      ' book' first 8: [-0.065, -0.022, 0.022, -0.043, 0.052, 0.04, -0.007, 0.017] norm 0.903 dot(h) -6.2677 same-sign 233/512 first4-partial -0.2009
+pairwise dot / cosine:
+    ' oxygen'   1.09/ 1.00   0.64/ 0.55   0.46/ 0.47   0.62/ 0.55   0.24/ 0.27   0.20/ 0.18   0.26/ 0.26   0.25/ 0.26   0.20/ 0.21
+  ' hydrogen'   0.64/ 0.55   1.23/ 1.00   0.49/ 0.48   0.69/ 0.58   0.24/ 0.26   0.31/ 0.27   0.35/ 0.33   0.34/ 0.33   0.23/ 0.23
+    ' carbon'   0.46/ 0.47   0.49/ 0.48   0.87/ 1.00   0.48/ 0.48   0.14/ 0.18   0.19/ 0.19   0.18/ 0.20   0.18/ 0.21   0.13/ 0.15
+  ' nitrogen'   0.62/ 0.55   0.69/ 0.58   0.48/ 0.48   1.17/ 1.00   0.24/ 0.26   0.28/ 0.25   0.24/ 0.23   0.31/ 0.31   0.24/ 0.25
+     ' water'   0.24/ 0.27   0.24/ 0.26   0.14/ 0.18   0.24/ 0.26   0.70/ 1.00   0.07/ 0.08   0.14/ 0.17   0.06/ 0.08   0.05/ 0.07
+     ' table'   0.20/ 0.18   0.31/ 0.27   0.19/ 0.19   0.28/ 0.25   0.07/ 0.08   1.07/ 1.00   0.22/ 0.22   0.17/ 0.18   0.18/ 0.19
+     ' music'   0.26/ 0.26   0.35/ 0.33   0.18/ 0.20   0.24/ 0.23   0.14/ 0.17   0.22/ 0.22   0.95/ 1.00   0.21/ 0.24   0.18/ 0.21
+       ' dog'   0.25/ 0.26   0.34/ 0.33   0.18/ 0.21   0.31/ 0.31   0.06/ 0.08   0.17/ 0.18   0.21/ 0.24   0.86/ 1.00   0.21/ 0.25
+      ' book'   0.20/ 0.21   0.23/ 0.23   0.13/ 0.15   0.24/ 0.25   0.05/ 0.07   0.18/ 0.19   0.18/ 0.21   0.21/ 0.25   0.82/ 1.00
+   columns: [' oxygen', ' hydrogen', ' carbon', ' nitrogen', ' water', ' table', ' music', ' dog', ' book']
+nearest tokens by cosine to ' oxygen':
+    ' oxygen' 1.000
+    ' hydrogen' 0.555
+    ' nitrogen' 0.552
+    'ygen' 0.542
+    ' glucose' 0.501
+    ' breathing' 0.498
+    ' breat' 0.498
+    ' nutrients' 0.495
+    ' rand' 0.494
+    ' Ox' 0.493
+    ' Zeal' 0.484
+    '�' 0.483
+mean norm of all rows: 1.0963225364685059
+
+##### 4. TEMPERATURE
+  T=0.5: ' oxygen' 96.3797%, ' hydrogen' 1.4920%, ' carbon' 0.8388%, ' nitrogen' 0.4171%
+  T=0.7: ' oxygen' 84.7054%, ' hydrogen' 4.3141%, ' carbon' 2.8593%, ' nitrogen' 1.7358%
+  T=1.0: ' oxygen' 52.8892%, ' hydrogen' 6.5804%, ' carbon' 4.9341%, ' nitrogen' 3.4791%
+  T=2.0: ' oxygen' 3.5937%, ' hydrogen' 1.2676%, ' carbon' 1.0976%, ' nitrogen' 0.9217%
+
+##### 5. ATTENTION (last position over tokens)
+  block 1 head 1: W:8.5 ater:12.6 is:13.9 made:8.9 of:11.3 hydrogen:3.9 and:40.9  -> ' and'
+  block 1 head 2: W:5.3 ater:9.3 is:3.3 made:6.3 of:9.8 hydrogen:2.3 and:63.8  -> ' and'
+  block 1 head 3: W:23.8 ater:11.2 is:18.2 made:15.2 of:5.2 hydrogen:3.7 and:22.8  -> 'W'
+  block 1 head 4: W:18.4 ater:16.3 is:12.3 made:14.5 of:9.1 hydrogen:16.4 and:12.9  -> 'W'
+  block 1 head 5: W:11.9 ater:9.9 is:22.7 made:11.4 of:14.2 hydrogen:6.3 and:23.5  -> ' and'
+  block 1 head 6: W:23.3 ater:13.5 is:11.6 made:14.9 of:3.7 hydrogen:26.6 and:6.3  -> ' hydrogen'
+  block 1 head 7: W:4.8 ater:11.5 is:6.2 made:12.7 of:18.5 hydrogen:36.5 and:9.8  -> ' hydrogen'
+  block 1 head 8: W:13.6 ater:14.6 is:15.5 made:16.3 of:10.6 hydrogen:12.5 and:16.9  -> ' and'
+  block 2 head 1: W:4.6 ater:1.9 is:4.0 made:4.0 of:11.4 hydrogen:11.8 and:62.3  -> ' and'
+  block 2 head 2: W:6.5 ater:6.5 is:8.3 made:6.2 of:21.9 hydrogen:17.5 and:33.1  -> ' and'
+  block 2 head 3: W:10.1 ater:9.1 is:9.1 made:8.2 of:5.8 hydrogen:52.3 and:5.4  -> ' hydrogen'
+  block 2 head 4: W:10.9 ater:16.9 is:9.7 made:9.7 of:17.0 hydrogen:5.9 and:29.9  -> ' and'
+  block 2 head 5: W:8.5 ater:4.5 is:15.4 made:8.6 of:15.1 hydrogen:6.0 and:42.0  -> ' and'
+  block 2 head 6: W:5.8 ater:3.9 is:22.3 made:11.0 of:19.3 hydrogen:6.1 and:31.5  -> ' and'
+  block 2 head 7: W:1.3 ater:0.9 is:29.3 made:25.8 of:36.4 hydrogen:4.3 and:2.1  -> ' of'
+  block 2 head 8: W:1.3 ater:1.5 is:13.9 made:2.3 of:17.3 hydrogen:14.7 and:49.1  -> ' and'
+  block 3 head 1: W:2.6 ater:1.8 is:0.8 made:2.1 of:9.9 hydrogen:71.7 and:11.1  -> ' hydrogen'
+  block 3 head 2: W:4.7 ater:2.0 is:38.6 made:1.1 of:15.1 hydrogen:1.8 and:36.7  -> ' is'
+  block 3 head 3: W:5.2 ater:7.8 is:18.3 made:15.0 of:11.9 hydrogen:8.1 and:33.7  -> ' and'
+  block 3 head 4: W:7.0 ater:8.8 is:26.6 made:15.1 of:21.8 hydrogen:5.6 and:14.9  -> ' is'
+  block 3 head 5: W:0.3 ater:0.0 is:1.6 made:0.3 of:4.7 hydrogen:91.7 and:1.3  -> ' hydrogen'
+  block 3 head 6: W:3.9 ater:8.8 is:15.9 made:7.5 of:25.2 hydrogen:6.7 and:32.0  -> ' and'
+  block 3 head 7: W:14.1 ater:3.6 is:9.0 made:3.0 of:14.6 hydrogen:15.5 and:40.2  -> ' and'
+  block 3 head 8: W:7.5 ater:4.0 is:5.2 made:3.6 of:46.5 hydrogen:17.6 and:15.6  -> ' of'
+  block 4 head 1: W:1.9 ater:1.3 is:40.0 made:3.8 of:49.5 hydrogen:0.5 and:2.9  -> ' of'
+  block 4 head 2: W:8.5 ater:14.1 is:18.2 made:7.8 of:18.8 hydrogen:17.6 and:14.9  -> ' of'
+  block 4 head 3: W:7.4 ater:6.3 is:2.2 made:4.3 of:8.8 hydrogen:35.6 and:35.4  -> ' hydrogen'
+  block 4 head 4: W:6.8 ater:2.9 is:23.5 made:7.7 of:9.2 hydrogen:9.1 and:40.8  -> ' and'
+  block 4 head 5: W:19.6 ater:12.7 is:16.9 made:13.8 of:15.0 hydrogen:12.2 and:9.8  -> 'W'
+  block 4 head 6: W:3.2 ater:1.2 is:41.1 made:0.4 of:18.0 hydrogen:0.0 and:36.1  -> ' is'
+  block 4 head 7: W:5.4 ater:3.4 is:33.4 made:1.8 of:11.0 hydrogen:15.4 and:29.6  -> ' is'
+  block 4 head 8: W:6.6 ater:9.0 is:18.9 made:12.3 of:20.9 hydrogen:5.3 and:27.1  -> ' and'
+  block 5 head 1: W:7.9 ater:3.3 is:9.1 made:10.8 of:13.7 hydrogen:52.6 and:2.5  -> ' hydrogen'
+  block 5 head 2: W:2.7 ater:0.8 is:53.7 made:19.5 of:8.2 hydrogen:3.4 and:11.7  -> ' is'
+  block 5 head 3: W:8.9 ater:4.7 is:12.3 made:6.3 of:36.3 hydrogen:21.7 and:9.8  -> ' of'
+  block 5 head 4: W:4.0 ater:2.7 is:12.8 made:8.6 of:34.2 hydrogen:11.4 and:26.2  -> ' of'
+  block 5 head 5: W:6.8 ater:1.7 is:29.2 made:11.8 of:25.0 hydrogen:8.4 and:17.1  -> ' is'
+  block 5 head 6: W:0.0 ater:0.0 is:0.2 made:0.1 of:1.6 hydrogen:91.3 and:6.8  -> ' hydrogen'
+  block 5 head 7: W:7.6 ater:2.1 is:17.5 made:6.9 of:51.4 hydrogen:2.4 and:12.0  -> ' of'
+  block 5 head 8: W:0.3 ater:0.3 is:0.5 made:0.8 of:3.7 hydrogen:92.0 and:2.4  -> ' hydrogen'
+  block 6 head 1: W:5.9 ater:0.5 is:5.4 made:1.2 of:57.6 hydrogen:15.8 and:13.6  -> ' of'
+  block 6 head 2: W:6.0 ater:1.3 is:6.6 made:3.6 of:76.1 hydrogen:3.1 and:3.4  -> ' of'
+  block 6 head 3: W:33.4 ater:2.0 is:2.9 made:1.3 of:8.5 hydrogen:32.6 and:19.3  -> 'W'
+  block 6 head 4: W:0.0 ater:0.0 is:0.0 made:0.0 of:2.4 hydrogen:96.8 and:0.8  -> ' hydrogen'
+  block 6 head 5: W:34.5 ater:4.8 is:16.9 made:4.0 of:25.9 hydrogen:8.4 and:5.6  -> 'W'
+  block 6 head 6: W:1.3 ater:1.1 is:5.2 made:10.8 of:48.2 hydrogen:27.1 and:6.2  -> ' of'
+  block 6 head 7: W:55.3 ater:1.5 is:11.4 made:8.9 of:7.4 hydrogen:11.9 and:3.6  -> 'W'
+  block 6 head 8: W:20.7 ater:12.3 is:3.6 made:1.9 of:14.0 hydrogen:10.4 and:37.0  -> ' and'
+  block 7 head 1: W:31.3 ater:4.3 is:30.0 made:5.8 of:23.7 hydrogen:1.6 and:3.3  -> 'W'
+  block 7 head 2: W:0.1 ater:0.0 is:0.0 made:0.1 of:1.1 hydrogen:94.4 and:4.2  -> ' hydrogen'
+  block 7 head 3: W:3.8 ater:0.5 is:1.9 made:7.4 of:1.3 hydrogen:84.1 and:0.9  -> ' hydrogen'
+  block 7 head 4: W:20.5 ater:12.1 is:14.0 made:7.3 of:15.6 hydrogen:25.6 and:4.9  -> ' hydrogen'
+  block 7 head 5: W:23.4 ater:0.1 is:0.0 made:0.2 of:1.0 hydrogen:62.4 and:12.9  -> ' hydrogen'
+  block 7 head 6: W:22.8 ater:16.3 is:7.6 made:6.9 of:11.9 hydrogen:29.9 and:4.5  -> ' hydrogen'
+  block 7 head 7: W:98.3 ater:0.1 is:0.0 made:0.0 of:0.2 hydrogen:0.7 and:0.7  -> 'W'
+  block 7 head 8: W:98.6 ater:0.3 is:0.0 made:0.1 of:0.1 hydrogen:0.7 and:0.2  -> 'W'
+  block 8 head 1: W:6.0 ater:4.7 is:1.3 made:1.3 of:0.3 hydrogen:85.1 and:1.3  -> ' hydrogen'
+  block 8 head 2: W:30.7 ater:13.2 is:6.3 made:3.4 of:16.9 hydrogen:10.6 and:18.9  -> 'W'
+  block 8 head 3: W:67.5 ater:7.3 is:3.8 made:3.2 of:2.5 hydrogen:8.9 and:6.7  -> 'W'
+  block 8 head 4: W:58.5 ater:2.8 is:14.4 made:5.9 of:10.3 hydrogen:4.4 and:3.7  -> 'W'
+  block 8 head 5: W:22.9 ater:5.1 is:1.7 made:2.2 of:1.2 hydrogen:65.0 and:1.9  -> ' hydrogen'
+  block 8 head 6: W:43.2 ater:12.5 is:5.4 made:5.4 of:5.8 hydrogen:13.7 and:14.0  -> 'W'
+  block 8 head 7: W:72.2 ater:5.3 is:3.7 made:5.9 of:3.5 hydrogen:6.4 and:3.1  -> 'W'
+  block 8 head 8: W:27.6 ater:1.0 is:11.1 made:16.9 of:34.8 hydrogen:5.7 and:2.8  -> ' of'
+
+##### 6. TOKENIZER
+  'Water is made of hydrogen and oxygen' -> ['W', 'ater', ' is', ' made', ' of', ' hydrogen', ' and', ' oxygen']
+  'photosynthesis' -> ['ph', 'ot', 'osy', 'nt', 'hesis']
+  'electromagnetic' -> ['e', 'lect', 'rom', 'agn', 'etic']
+  'Austen' -> ['A', 'ust', 'en']
+  'lowest' -> ['low', 'est']
+  'hydrogen' -> ['hyd', 'rogen']
+  'Hydrogen' -> ['H', 'yd', 'rogen']
+  'oxygen' -> ['ox', 'ygen']
+  'helium' -> ['hel', 'ium']
+  'unbelievable' -> ['un', 'b', 'el', 'ie', 'v', 'able']
+  'chlorophyll' -> ['ch', 'lor', 'ophy', 'll']
+  'water' -> ['water']
+  'Water' -> ['W', 'ater']
+  first 12 merges:
+    ' ' + 't' -> ' t' (id 256)
+    ' ' + 'a' -> ' a' (id 257)
+    'h' + 'e' -> 'he' (id 258)
+    'i' + 'n' -> 'in' (id 259)
+    'r' + 'e' -> 're' (id 260)
+    ' t' + 'he' -> ' the' (id 261)
+    'o' + 'n' -> 'on' (id 262)
+    'e' + 'r' -> 'er' (id 263)
+    ' ' + 'o' -> ' o' (id 264)
+    'a' + 't' -> 'at' (id 265)
+    ' ' + 's' -> ' s' (id 266)
+    'e' + 'n' -> 'en' (id 267)
+  number of merges: 7932 vocab: 8192
+
+##### 7. CORPUS COUNTS (train.bin)
+ids: 6252 287 total tokens 482632263
+' hydrogen and' occurrences: 1021; ' hydrogen' occurrences: 14255
+       ' oxygen'    323  31.64%
+          ' hel'    185  18.12%
+       ' carbon'     68   6.66%
+         ' fuel'     25   2.45%
+             ' '     23   2.25%
+     ' nitrogen'     23   2.25%
+          ' the'     20   1.96%
+            ' a'     15   1.47%
+        ' other'     14   1.37%
+          ' one'     12   1.18%
+           ' am'     11   1.08%
+          ' hyd'     10   0.98%
+       ' liquid'     10   0.98%
+           ' de'     10   0.98%
+    ' electricity'      9   0.88%
+  (model with only ' hydrogen and' as context is in section 2)
+
+##### 8. SAMPLES
+  ['Water is made of hydrogen and' seed 100] 'Water is made of hydrogen and oxygen. The mixture is then divided into two groups: the hydrogen and oxygen.\n- Crystal Cell, 4/3 of '
+  ['Water is made of hydrogen and' seed 101] 'Water is made of hydrogen and oxygen.\nAre they in acidic, chloroformed water?\nIt’s possible that one of the following two hydrocarbons,'
+  ['Water is made of hydrogen and' seed 102] 'Water is made of hydrogen and oxygen in the water. As oxygen gets dissolved in the water, water gets oxygen-oxidized, then oxygen will form as carbon dioxide,'
+  ['Water is made of hydrogen and' seed 103] 'Water is made of hydrogen and hydrides; the water and the hydrillic acid is the main part of the water, which can occur in every cell of the body'
+  ['What is water made of?' seed 100] 'What is water made of? Water is formed by a mixture of two different types of water that is formulated in water. The water is separated by water molecules and can be added'
+  ['What is water made of?' seed 101] 'What is water made of? This is the same as what is a good thing about a building. Water is not an easy one for water to flow through. A good system,'
+  ['What is water made of?' seed 102] 'What is water made of? These are the steps you will take to make the water more water efficient.\nThe Best Water Packing\nThe best solution to water quality with'
+  ['What is water made of?' seed 103] 'What is water made of?Water made from the same material is equal to 2% of the volume of water. It consists of a mixture of water and water for up'
+  ['What is the capital of France?' seed 100] 'What is the capital of France??? 12. What is the value of a dollar??????????? 4. What is the'
+  ['What is the capital of France?' seed 101] 'What is the capital of France? This is the third year in the history of the country. However, it was in the last two years and it was not until the late fifties'
+  ['What is the capital of France?' seed 102] 'What is the capital of France? That the term “universal unification” is really an incomplete agreement on which the term is considered. The term for the French Revolution'
+  ['What is the capital of France?' seed 103] 'What is the capital of France? In order to understand the role and function of the Great Depression it is necessary to understand and understand the role of the Great Depression. It is'

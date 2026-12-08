@@ -1,0 +1,20 @@
+' Water' [' Water']
+' water' [' water']
+'water' ['water']
+'Water' ['W', 'ater']
+' photosynthesis' [' phot', 'osy', 'nt', 'hesis']
+' helium' [' hel', 'ium']
+' lowest' [' low', 'est']
+' unbelievable' [' un', 'b', 'el', 'ie', 'v', 'able']
+' hydrides' [' hyd', 'rid', 'es']
+' oxygen' [' oxygen']
+' hydrogen' [' hydrogen']
+'Water is made of hydrogen and oxygen.' ['W', 'ater', ' is', ' made', ' of', ' hydrogen', ' and', ' oxygen', '.']
+' hyd' ' hyd' 0.739946% rank 13 loss 4.906
+' hel' ' hel' 1.778958% rank 6 loss 4.029
+' oxygen' ' oxygen' 52.889238% rank 1 loss 0.637
+' table' ' table' 0.000113% rank 3523 loss 13.694
+ln 8192 = 9.010913347279288  special tokens: {'<|endoftext|>': 8188, '<|user|>': 8189, '<|assistant|>': 8190, '<|end|>': 8191}
+0.5 top: ' oxygen' [96.38, 1.49, 0.84, 0.42]
+1.0 top: ' oxygen' [52.89, 6.58, 4.93, 3.48]
+2.0 top: ' oxygen' [3.59, 1.27, 1.1, 0.92]

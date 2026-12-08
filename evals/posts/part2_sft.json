@@ -1,0 +1,147 @@
+{
+ "pretrain": {
+  "p_oxygen_text_Water": 0.5288923978805542,
+  "p_oxygen_text_Stars": 0.383963942527771,
+  "p_oxygen_chat_Water": 0.4827515184879303,
+  "p_end_after_answer": 0.0004094740143045783,
+  "answers_water_question": [
+   {
+    "seed": 1,
+    "ended": false,
+    "text": "�g20220220220220220220220220220220220282020-19182022-17202320172026-202320162054020232022-202420152029-2023201020520172027-2021202023\nDigital Literacy is the major contribution of educators to every child’s literacy, literacy, and literacy.Learn more about Educators<|endoftext|>|Time Level:||2|\n|Time Level:||3 - 5"
+   },
+   {
+    "seed": 2,
+    "ended": false,
+    "text": "Bytermediaturators-exemplaced?ܣirstname@example.org>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>"
+   },
+   {
+    "seed": 3,
+    "ended": false,
+    "text": ".nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame.nichame"
+   }
+  ]
+ },
+ "sft_keep": {
+  "p_oxygen_text_Water": 0.2846766412258148,
+  "p_oxygen_text_Stars": 0.16699789464473724,
+  "p_oxygen_chat_Water": 0.3338770568370819,
+  "p_end_after_answer": 0.21761582791805267,
+  "answers_water_question": [
+   {
+    "seed": 1,
+    "ended": true,
+    "text": "Pineapple is a decentralized fruit, meaning it's made of more than one kind of fruit, typically made with seeds. The fruit is often called a beehive. It's also known as a beehive."
+   },
+   {
+    "seed": 2,
+    "ended": true,
+    "text": "Turmeric is a spice used for the production of butter, butter and oil. It is used as a lubricant and is commonly used in the manufacture of creams and other products. It is commonly used as an additive to produce flour, butter, or any other liquid that has an odor."
+   },
+   {
+    "seed": 3,
+    "ended": true,
+    "text": "Built on a small roof, the water is made of thin steel and has a small sized structure. The sized structure is made of metal and is made of plastic or polyethylene.\n\nThe sized structure is made from bouquettes of various materials such as iron and steel. The sized structure is made of steel, which is also known as wood or alkaline."
+   }
+  ]
+ },
+ "sft_reinit": {
+  "p_oxygen_text_Water": 0.28763386607170105,
+  "p_oxygen_text_Stars": 0.15794400870800018,
+  "p_oxygen_chat_Water": 0.38195866346359253,
+  "p_end_after_answer": 0.2194317728281021,
+  "answers_water_question": [
+   {
+    "seed": 1,
+    "ended": true,
+    "text": "Pyrotoxin is a chemical substance that has been used in medicine for thousands of years. It's made from the natural ingredients of plants and animals, and it's a chemical element that helps protect us from diseases and injuries.\n\nIt's made from plant matter, which can be found in animal and plant foods, and it's also used to make various products like meat, eggs, seeds, and milk."
+   },
+   {
+    "seed": 2,
+    "ended": true,
+    "text": "Turkey is a sporting and cricket game where the players wear a spear or gloves of a leather knot. The gloves are used to chew and stir frying food on a board, which is then used to cook meat on a pouch."
+   },
+   {
+    "seed": 3,
+    "ended": true,
+    "text": "Oregano is a very versatile and high quality product made from 9% sulfur."
+   }
+  ]
+ },
+ "evals": {
+  "pretrain_baseline": {
+   "name": "pretrain_baseline",
+   "ckpt": "checkpoints/pretrain_final.pt",
+   "ended": 0.0,
+   "length": 200.0,
+   "repetition": 0.6587542087542088,
+   "settings": {
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "repetition_penalty": 1.1,
+    "max_new": 200,
+    "seed": 1337
+   }
+  },
+  "sft_keep": {
+   "name": "sft_keep",
+   "ckpt": "checkpoints/sft_keep.pt",
+   "ended": 0.7666666666666667,
+   "length": 106.16666666666667,
+   "repetition": 0.09338280656147763,
+   "settings": {
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "repetition_penalty": 1.1,
+    "max_new": 200,
+    "seed": 1337
+   }
+  },
+  "sft_reinit": {
+   "name": "sft_reinit",
+   "ckpt": "checkpoints/sft_reinit.pt",
+   "ended": 0.8,
+   "length": 99.16666666666667,
+   "repetition": 0.06725846478391025,
+   "settings": {
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "repetition_penalty": 1.1,
+    "max_new": 200,
+    "seed": 1337
+   }
+  }
+ },
+ "sft_val_loss": {
+  "keep": {
+   "start": 3.0953158389005178,
+   "best": 2.578970153806192,
+   "best_step": 1000,
+   "last": 2.5834086260122144
+  },
+  "reinit": {
+   "start": 2.959512930477869,
+   "best": 2.5741360221138057,
+   "best_step": 1000,
+   "last": 2.579926049308722
+  }
+ },
+ "sft_data": {
+  "oasst1": {
+   "conversations": 3669,
+   "kept": 3647,
+   "truncated": 1235,
+   "tokens": 1280585,
+   "trained_tokens": 1101342
+  },
+  "dolly": {
+   "conversations": 15011,
+   "kept": 14302,
+   "truncated": 557,
+   "tokens": 2364529,
+   "trained_tokens": 1242603
+  },
+  "val_examples": 538,
+  "train_examples": 17411
+ }
+}

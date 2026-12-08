@@ -1,0 +1,556 @@
+{
+ "settings": {
+  "n": 500,
+  "seed": 0,
+  "max_new": 48,
+  "format": "chat",
+  "decoding": "greedy",
+  "squad_revision": "7b6d24c440a36b6815f21b70d25016731768db1f"
+ },
+ "scores": {
+  "pretrain": {
+   "closed": {
+    "exact": 0.0,
+    "f1": 2.1,
+    "contains": 0.2,
+    "words": 29.7
+   },
+   "open": {
+    "exact": 0.0,
+    "f1": 2.8,
+    "contains": 3.8,
+    "words": 34.0
+   }
+  },
+  "chat": {
+   "closed": {
+    "exact": 0.0,
+    "f1": 3.5,
+    "contains": 0.6,
+    "words": 23.0
+   },
+   "open": {
+    "exact": 0.0,
+    "f1": 8.2,
+    "contains": 17.8,
+    "words": 22.8
+   }
+  },
+  "read": {
+   "closed": {
+    "exact": 0.0,
+    "f1": 3.3,
+    "contains": 0.4,
+    "words": 23.9
+   },
+   "open": {
+    "exact": 20.8,
+    "f1": 28.5,
+    "contains": 25.0,
+    "words": 3.3
+   }
+  }
+ },
+ "by_type": [
+  {
+   "kind": "When / What year",
+   "n": 52,
+   "exact": 44.2,
+   "f1": 51.9
+  },
+  {
+   "kind": "Who",
+   "n": 69,
+   "exact": 29.0,
+   "f1": 36.8
+  },
+  {
+   "kind": "How many / How much",
+   "n": 37,
+   "exact": 24.3,
+   "f1": 27.5
+  },
+  {
+   "kind": "How",
+   "n": 17,
+   "exact": 17.6,
+   "f1": 26.7
+  },
+  {
+   "kind": "What / Which / other",
+   "n": 296,
+   "exact": 15.9,
+   "f1": 24.5
+  },
+  {
+   "kind": "Why",
+   "n": 8,
+   "exact": 12.5,
+   "f1": 27.5
+  },
+  {
+   "kind": "Where",
+   "n": 21,
+   "exact": 4.8,
+   "f1": 4.8
+  }
+ ],
+ "copies": {
+  "n": 500,
+  "copied": 397,
+  "f1_zero": 304,
+  "f1_zero_copied": 232
+ },
+ "overlap": {
+  "n": 18,
+  "min_share_of_runs": 0.5,
+  "chat": {
+   "seen_exact": 0.0,
+   "seen_contains": 16.7,
+   "rest_exact": 0.0,
+   "rest_contains": 17.8,
+   "seen_exact_count": 0
+  },
+  "read": {
+   "seen_exact": 11.1,
+   "seen_contains": 11.1,
+   "rest_exact": 21.2,
+   "rest_contains": 25.5,
+   "seen_exact_count": 2
+  }
+ },
+ "examples": {
+  "tesla_1926": {
+   "id": "56e1239acd28a01900c67642",
+   "title": "Nikola_Tesla",
+   "context": "In 1926, Tesla commented on the ills of the social subservience of women and the struggle of women toward gender equality, and indicated that humanity's future would be run by \"Queen Bees.\" He believed that women would become the dominant sex in the future.",
+   "question": "When did he talk about his thoughts on gender?",
+   "references": [
+    "1926"
+   ],
+   "answers": {
+    "pretrain": {
+     "closed": {
+      "answer": "What is the difference between the two?",
+      "exact": 0.0,
+      "f1": 0.0
+     },
+     "open": {
+      "answer": "The question is, \"What is the gender of a woman?\" The answer is, \"What is the gender of a woman?\" The answer is, \"What is the gender of a woman?\" The answer is, \"What",
+      "exact": 0.0,
+      "f1": 0.0
+     }
+    },
+    "chat": {
+     "closed": {
+      "answer": "He talked about gender in the first place. He talked about gender in the first place. He talked about gender in the first place. He talked about gender in the first place. He talked about gender in the first",
+      "exact": 0.0,
+      "f1": 0.0
+     },
+     "open": {
+      "answer": "The answer to this question is \"Queen Bees.\"",
+      "exact": 0.0,
+      "f1": 0.0
+     }
+    },
+    "read": {
+     "closed": {
+      "answer": "His talk about his thoughts on gender.",
+      "exact": 0.0,
+      "f1": 0.0
+     },
+     "open": {
+      "answer": "1926",
+      "exact": 1.0,
+      "f1": 1.0
+     }
+    }
+   }
+  },
+  "seahawks": {
+   "id": "56bf34293aeaaa14008c9559",
+   "title": "Super_Bowl_50",
+   "context": "The Panthers beat the Seattle Seahawks in the divisional round, running up a 31–0 halftime lead and then holding off a furious second half comeback attempt to win 31–24, avenging their elimination from a year earlier. The Panthers then blew out the Arizona Cardinals in the NFC Championship Game, 49–15, racking up 487 yards and forcing seven turnovers.",
+   "question": "What was the team the Carolina Panthers played immediately prior to the NFC Championship game? ",
+   "references": [
+    "Seahawks",
+    "Seattle Seahawks",
+    "the Seattle Seahawks"
+   ],
+   "answers": {
+    "pretrain": {
+     "closed": {
+      "answer": "The team played the first time in the 19th century. The team played the first time in the 19th century. The team played the first time in the 19th century. The team played the first time in the",
+      "exact": 0.0,
+      "f1": 0.0
+     },
+     "open": {
+      "answer": "The team played the first two teams in the 1950s, and the team played the first two teams in the 1950s. The team played the first two teams in the 1950s, and the team played the",
+      "exact": 0.0,
+      "f1": 0.0
+     }
+    },
+    "chat": {
+     "closed": {
+      "answer": "The team was the first to play the Carolina Panthers.  The first team to play the Carolina Panthers was the Carolina Panthers.  The first team to play the Carolina Panthers was the Carolina Panthers",
+      "exact": 0.0,
+      "f1": 0.0
+     },
+     "open": {
+      "answer": "The Panthers beat the Seattle Seahawks in the divisional round, running up a 31–0 halftime lead and then holding off a furious third quarter. The Panthers then blew",
+      "exact": 0.0,
+      "f1": 0.16666666666666669
+     }
+    },
+    "read": {
+     "closed": {
+      "answer": "The team was the first team to play immediately prior to the NFC Championship.  The team was the first team to play immediately prior to the NFC Championship.  The team was the first team",
+      "exact": 0.0,
+      "f1": 0.0
+     },
+     "open": {
+      "answer": "the Seattle Seahawks",
+      "exact": 1.0,
+      "f1": 1.0
+     }
+    }
+   }
+  },
+  "goodell": {
+   "id": "56beafca3aeaaa14008c9207",
+   "title": "Super_Bowl_50",
+   "context": "In early 2012, NFL Commissioner Roger Goodell stated that the league planned to make the 50th Super Bowl \"spectacular\" and that it would be \"an important game for us as a league\".",
+   "question": "Who is the Commissioner of the National Football League?",
+   "references": [
+    "Goodell",
+    "Roger Goodell"
+   ],
+   "answers": {
+    "pretrain": {
+     "closed": {
+      "answer": "The Commissioner of the National Football League (NFL) is a member of the National Football League. He is the head of the National Football League. He is the head of the National",
+      "exact": 0.0,
+      "f1": 0.0
+     },
+     "open": {
+      "answer": "The Commissioner of the National Football League is a league that is the only league that has been established in the United States since 1970. The League is the only league that has been established in the",
+      "exact": 0.0,
+      "f1": 0.0
+     }
+    },
+    "chat": {
+     "closed": {
+      "answer": "The Commissioner of the National Football League (NFL) is the Commissioner of the National Football League (NFL) of the National Football League (NFL) of the",
+      "exact": 0.0,
+      "f1": 0.0
+     },
+     "open": {
+      "answer": "The Commissioner of the National Football League was a league plan for the 50th Super Bowl. It was a game for us as a league and was based on the 50th Super Bowl",
+      "exact": 0.0,
+      "f1": 0.0
+     }
+    },
+    "read": {
+     "closed": {
+      "answer": "The Commissioner of the National Football League (NFL) is the Commissioner of the National Football League (NFL) and is the Commissioner of the National Football League (N",
+      "exact": 0.0,
+      "f1": 0.0
+     },
+     "open": {
+      "answer": "Roger Goodell",
+      "exact": 1.0,
+      "f1": 1.0
+     }
+    }
+   }
+  },
+  "tesla_death": {
+   "id": "56df9e2838dc4217001520f9",
+   "title": "Nikola_Tesla",
+   "context": "Nikola Tesla (Serbian Cyrillic: Никола Тесла; 10 July 1856 – 7 January 1943) was a Serbian American inventor, electrical engineer, mechanical engineer, physicist, and futurist best known for his contributions to the design of the modern alternating current (AC) electricity supply system.",
+   "question": "In what year did Tesla die? ",
+   "references": [
+    "1943"
+   ],
+   "answers": {
+    "pretrain": {
+     "closed": {
+      "answer": "In what year did Tesla die?",
+      "exact": 0.0,
+      "f1": 0.0
+     },
+     "open": {
+      "answer": "The first question was asked in the following question: What was the current (AC) electricity supply system?",
+      "exact": 0.0,
+      "f1": 0.0
+     }
+    },
+    "chat": {
+     "closed": {
+      "answer": "Tesla was a small town in the United States that was known for its high-tech and high-tech industry.  It was a popular destination for people who were interested in the technology and technology of the time.",
+      "exact": 0.0,
+      "f1": 0.0
+     },
+     "open": {
+      "answer": "The answer to the question is \"The AC\"",
+      "exact": 0.0,
+      "f1": 0.0
+     }
+    },
+    "read": {
+     "closed": {
+      "answer": "Tesla was born in 1972.",
+      "exact": 0.0,
+      "f1": 0.0
+     },
+     "open": {
+      "answer": "1943",
+      "exact": 1.0,
+      "f1": 1.0
+     }
+    }
+   }
+  },
+  "matlin": {
+   "id": "56d7253b0d65d214001983d5",
+   "title": "Super_Bowl_50",
+   "context": "Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Sign Language (ASL) translation.",
+   "question": "What actor did sign language for the National Anthem at Superbowl 50?",
+   "references": [
+    "Marlee Matlin"
+   ],
+   "answers": {
+    "pretrain": {
+     "closed": {
+      "answer": "The actor was a very good person, and he was a very good person. He was a very good person, and he was a very good person. He was a very good person, and he was a very good person. He",
+      "exact": 0.0,
+      "f1": 0.0
+     },
+     "open": {
+      "answer": "The actor was a member of the National Anthem, and was a member of the National Anthem. The actor was a member of the National Anthem, and was a member of the National Anthem. The actor was",
+      "exact": 0.0,
+      "f1": 0.0
+     }
+    },
+    "chat": {
+     "closed": {
+      "answer": "The National Anthem was a group of 50 people who were born in the National Anthem.",
+      "exact": 0.0,
+      "f1": 0.0
+     },
+     "open": {
+      "answer": "Six-time Grammy was a British-American singer, singer, and singer.",
+      "exact": 0.0,
+      "f1": 0.0
+     }
+    },
+    "read": {
+     "closed": {
+      "answer": "The National Anthem",
+      "exact": 0.0,
+      "f1": 0.0
+     },
+     "open": {
+      "answer": "Lady Gaga",
+      "exact": 0.0,
+      "f1": 0.0
+     }
+    }
+   }
+  },
+  "luther_saints": {
+   "id": "56f8ce779b226e1400dd103d",
+   "title": "Martin_Luther",
+   "context": "Luther is honoured on 18 February with a commemoration in the Lutheran Calendar of Saints and in the Episcopal (United States) Calendar of Saints. In the Church of England's Calendar of Saints he is commemorated on 31 October.",
+   "question": "When is Luther commemorated in the Lutheran Calendar of Saints ?",
+   "references": [
+    "18 February"
+   ],
+   "answers": {
+    "pretrain": {
+     "closed": {
+      "answer": "The Lutheran Calendar of Saints :",
+      "exact": 0.0,
+      "f1": 0.0
+     },
+     "open": {
+      "answer": "The Lutheran Calendar of Saints  is the first of the three major calendars of Saints. The Lutheran Calendar of Saints is the first of the four major cal",
+      "exact": 0.0,
+      "f1": 0.0
+     }
+    },
+    "chat": {
+     "closed": {
+      "answer": "Luther is the name of the Lutheran Calendar of Saints.",
+      "exact": 0.0,
+      "f1": 0.0
+     },
+     "open": {
+      "answer": "Luther is honoured on 18 February with a commemoration in the Church of England's Calendar of Saints and in the Episcopal (United States) Calendar of Saints and",
+      "exact": 0.0,
+      "f1": 0.15384615384615385
+     }
+    },
+    "read": {
+     "closed": {
+      "answer": "Luther is the name of the Lutheran Calendar of Saints  and is the name of the Lutheran Calendar of Saints",
+      "exact": 0.0,
+      "f1": 0.0
+     },
+     "open": {
+      "answer": "31 October",
+      "exact": 0.0,
+      "f1": 0.0
+     }
+    }
+   }
+  },
+  "nobel": {
+   "id": "56e10aa5cd28a01900c674b5",
+   "title": "Nikola_Tesla",
+   "context": "In the years after these rumors, neither Tesla nor Edison won the prize (although Edison did receive one of 38 possible bids in 1915 and Tesla did receive one of 38 possible bids in 1937).",
+   "question": "In what year did Tesla receive a Nobel Prize bid?",
+   "references": [
+    "1937"
+   ],
+   "answers": {
+    "pretrain": {
+     "closed": {
+      "answer": "In what year did Tesla receive a Nobel Prize for his Nobel Prize?",
+      "exact": 0.0,
+      "f1": 0.0
+     },
+     "open": {
+      "answer": "In what year did Tesla receive a Nobel Prize in 1937?",
+      "exact": 0.0,
+      "f1": 0.18181818181818182
+     }
+    },
+    "chat": {
+     "closed": {
+      "answer": "Tesla received a Nobel Prize in 2014.",
+      "exact": 0.0,
+      "f1": 0.0
+     },
+     "open": {
+      "answer": "Tesla was awarded the Nobel Prize in 1915 for his work on the prize.",
+      "exact": 0.0,
+      "f1": 0.0
+     }
+    },
+    "read": {
+     "closed": {
+      "answer": "Tesla received a Nobel Prize in 2013 for his Nobel Prize in 2013.",
+      "exact": 0.0,
+      "f1": 0.0
+     },
+     "open": {
+      "answer": "1915",
+      "exact": 0.0,
+      "f1": 0.0
+     }
+    }
+   }
+  }
+ },
+ "video": {
+  "question": "In what year did Tesla die?",
+  "context": "Nikola Tesla (Serbian Cyrillic: Никола Тесла; 10 July 1856 – 7 January 1943) was a Serbian American inventor, electrical engineer, mechanical engineer, physicist, and futurist best known for his contributions to the design of the modern alternating current (AC) electricity supply system.",
+  "highlight": [
+   71,
+   75
+  ],
+  "device": "cuda",
+  "rows": [
+   {
+    "model": "chat",
+    "mode": "open",
+    "pieces": [
+     "The",
+     " answer",
+     " to",
+     " the",
+     " question",
+     " is",
+     " \"",
+     "The",
+     " AC",
+     "\""
+    ],
+    "ended": true,
+    "exact": 0.0
+   },
+   {
+    "model": "read",
+    "mode": "closed",
+    "pieces": [
+     "T",
+     "es",
+     "la",
+     " was",
+     " born",
+     " in",
+     " ",
+     "197",
+     "2",
+     ".",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " ",
+     " "
+    ],
+    "ended": false,
+    "exact": 0.0
+   },
+   {
+    "model": "read",
+    "mode": "open",
+    "pieces": [
+     "194",
+     "3"
+    ],
+    "ended": true,
+    "exact": 1.0
+   }
+  ],
+  "exact": {
+   "chat_open": 0.0,
+   "read_open": 20.8,
+   "read_closed": 0.0
+  }
+ }
+}

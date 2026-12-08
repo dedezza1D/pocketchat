@@ -1,0 +1,69 @@
+{
+ "question": "How many legs does a spider have?",
+ "answer": "A spider has eight legs.",
+ "settings": {
+  "temperature": 0.7,
+  "top_k": null,
+  "top_p": 0.9,
+  "repetition_penalty": 1.1
+ },
+ "plain_continuations": [
+  " The most common spider is a soft-bodied, lizzy spider. A spider can be caused by an allergic reaction to foods, drugs or other substances. Some people with",
+  " This is one of the most common reasons for a spider’s appearance. For example, when you hear a young lady ask if she wants to be a kid, you can tell her that they",
+  " 1) The needle to be extended, or not to be extended, may become more sliced. This is the most common form of spider (Cooley's Sem"
+ ],
+ "chat_before": [
+  "olesteromenesis.org.????\n- 3.1.1.1.2.2.2.2.2.2.3.3.2.2.3",
+  "olester.org:A spider has a number of legs and a number of legs.The spider is a spider with all the legs and spiders that are spider.About 1",
+  ".nicht.nicht.nicht.nicht.nicht.nicht.nicht.nicht.nicht.nicht.nicht.nicht.nicht.n"
+ ],
+ "chat_after": [
+  {
+   "answer": "A spider has 3 legs, which means it's an individual.",
+   "ended": true
+  },
+  {
+   "answer": "A spider has 4 legs.",
+   "ended": true
+  },
+  {
+   "answer": "Both legs and legs are not considered to be of any origin.",
+   "ended": true
+  }
+ ],
+ "end_chance": {
+  "before": 0.03,
+  "after": 31.41
+ },
+ "training_conversations": 17411,
+ "forgetting": [
+  {
+   "text": "The heart pumps",
+   "word": "blood",
+   "before": 33.7,
+   "after": 3.5,
+   "conversations_with_word": 153
+  },
+  {
+   "text": "Blood is pumped through the body by the",
+   "word": "heart",
+   "before": 5.5,
+   "after": 6.2,
+   "conversations_with_word": 196
+  },
+  {
+   "text": "The lungs fill with",
+   "word": "air",
+   "before": 8.3,
+   "after": 8.5,
+   "conversations_with_word": 377
+  },
+  {
+   "text": "Plants make their food from",
+   "word": "sunlight",
+   "before": 0.4,
+   "after": 0.4,
+   "conversations_with_word": 86
+  }
+ ]
+}
