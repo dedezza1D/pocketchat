@@ -75,6 +75,28 @@ def val_loss(model, data: ChatSet, batch_size: int, pad_id: int, device: str) ->
     return total / count
 
 
+def accumulate_gradients(model, micro, replay_batch, replay_weight: float, device: str) -> tuple[float, float | None]:
+    """Backpropagate one step: the token-weighted mean loss over the chat micro-batches times (1 - replay_weight),
+    plus the mean loss on the pretraining windows times replay_weight. Returns both losses."""
+    ac = dict(device_type="cuda" if device.startswith("cuda") else "cpu", dtype=torch.bfloat16, enabled=device == "cuda")
+    n_total = sum(int((y != IGNORE).sum()) for _, y in micro)
+    step_loss = 0.0
+    for x, y in micro:
+        n = int((y != IGNORE).sum())
+        with torch.autocast(**ac):
+            _, loss = model(x, y)
+        ((1 - replay_weight) * loss * n / n_total).backward()  # token-weighted mean over the whole step
+        step_loss += loss.item() * n / n_total
+    replay_loss = None
+    if replay_batch is not None:
+        xr, yr = replay_batch
+        with torch.autocast(**ac):
+            _, loss = model(xr, yr)
+        (replay_weight * loss).backward()
+        replay_loss = loss.item()
+    return step_loss, replay_loss
+
+
 def reinit_chat_rows(model: GPT, tok: BPETokenizer, seed: int) -> None:
     """Replace the chat-token rows with fresh rows that look like an ordinary token.
 
@@ -179,21 +201,8 @@ def main() -> None:
                 order, cursor = rng.permutation(len(train)), 0
             micro.append(train.batch(order[cursor : cursor + args.batch_size], pad_id, device))
             cursor += args.batch_size
-        n_total = sum(int((y != IGNORE).sum()) for _, y in micro)
-        step_loss = 0.0
-        for x, y in micro:
-            n = int((y != IGNORE).sum())
-            with torch.autocast("cuda" if device.startswith("cuda") else "cpu", dtype=torch.bfloat16, enabled=device == "cuda"):
-                _, loss = model(x, y)
-            ((1 - args.replay_weight) * loss * n / n_total).backward()  # token-weighted mean over the whole step
-            step_loss += loss.item() * n / n_total
-        replay_loss = None
-        if replay is not None:
-            xr, yr = replay.batch(args.replay_batch, device)
-            with torch.autocast("cuda" if device.startswith("cuda") else "cpu", dtype=torch.bfloat16, enabled=device == "cuda"):
-                _, loss = model(xr, yr)
-            (args.replay_weight * loss).backward()
-            replay_loss = loss.item()
+        replay_batch = replay.batch(args.replay_batch, device) if replay is not None else None
+        step_loss, replay_loss = accumulate_gradients(model, micro, replay_batch, args.replay_weight, device)
         norm = torch.nn.utils.clip_grad_norm_(trainable, 1.0)
         opt.step()
         opt.zero_grad(set_to_none=True)

@@ -16,7 +16,7 @@ import torch
 import torch.nn.functional as F
 
 from pocketchat.chat_format import IGNORE, encode_conversation, prompt_ids, to_example
-from pocketchat.checkpoint import check_data_tokenizer, tokenizer_record, write_data_record
+from pocketchat.checkpoint import check_data_tokenizer, load_model, tokenizer_record, write_data_record
 from pocketchat.data import write_tokens
 from pocketchat.model import GPT, GPTConfig, apply_rope, rope_tables
 from pocketchat import qa
@@ -166,6 +166,19 @@ def test_resumed_training_ends_with_the_same_weights(tmp_path):
         torch.testing.assert_close(b["model"][name], tensor, rtol=1e-5, atol=1e-6, msg=name)
 
 
+def test_pretraining_snapshots_every_n_steps_load_as_models(tmp_path):
+    tok = BPETokenizer.train([TEXT], vocab_size=300, special_tokens=["<|endoftext|>"])
+    tok.save(tmp_path / "tok.json")
+    ids = np.array(tok.encode(TEXT * 6), dtype=np.int64)
+    write_tokens(tmp_path / "train.bin", ids)
+    write_tokens(tmp_path / "val.bin", ids[:300])
+    run_pretrain(tmp_path, tmp_path, tmp_path / "tok.json", tmp_path / "s.pt", "--max-steps", "5", "--snapshot-every", "2")
+    assert sorted(p.name for p in tmp_path.glob("s_step*.pt")) == ["s_step2.pt", "s_step4.pt"]
+    snap = torch.load(tmp_path / "s_step4.pt", map_location="cpu")
+    assert snap["step"] == 4 and snap["tokenizer"] == tokenizer_record(tmp_path / "tok.json")
+    load_model(tmp_path / "s_step4.pt", "cpu")
+
+
 # T4 ------------------------------------------------------------------------------------------------
 def test_learning_rate_warmup_cosine_and_floor():
     peak, floor = 1e-3, 1e-4
@@ -204,6 +217,30 @@ def test_chat_batches_pad_on_the_right_and_loss_is_weighted_by_trained_tokens(tm
             total += F.cross_entropy(logits[0], t, ignore_index=IGNORE, reduction="sum").item()
             count += int((t != IGNORE).sum())
     assert sft.val_loss(model, data, batch_size=2, pad_id=39, device="cpu") == pytest.approx(total / count, rel=1e-5)
+
+
+def test_replay_loss_takes_its_share_of_the_step():
+    model = tiny_gpt(40, seq_len=16)
+    torch.manual_seed(1)
+    micro = []
+    for n in (5, 9):
+        x, y = torch.randint(0, 40, (2, n)), torch.randint(0, 40, (2, n))
+        y[:, : n // 2] = IGNORE
+        micro.append((x, y))
+    replay = (torch.randint(0, 40, (3, 16)), torch.randint(0, 40, (3, 16)))
+    w = 0.3
+    chat, _ = sft.accumulate_gradients(model, micro, replay, w, "cpu")
+    got = {k: p.grad.clone() for k, p in model.named_parameters()}
+
+    model.zero_grad()
+    total = sum(F.cross_entropy(model(x)[0].flatten(0, 1), y.flatten(), ignore_index=IGNORE, reduction="sum")
+                for x, y in micro)
+    count = sum(int((y != IGNORE).sum()) for _, y in micro)
+    rep = F.cross_entropy(model(replay[0])[0].flatten(0, 1), replay[1].flatten())
+    ((1 - w) * total / count + w * rep).backward()
+    assert chat == pytest.approx(total.item() / count, rel=1e-5)
+    for k, p in model.named_parameters():
+        torch.testing.assert_close(got[k], p.grad, rtol=1e-5, atol=1e-6, msg=k)
 
 
 # T6 ------------------------------------------------------------------------------------------------
