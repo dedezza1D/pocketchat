@@ -1,16 +1,19 @@
 """Summarize eval_qa.py results as Markdown, split by how much of each paragraph pretraining saw.
 
-    uv run python scripts/report_qa.py evals/qa_pretrain.json evals/qa_sft_keep.json evals/qa_sft_reinit.json
+    uv run python scripts/report_qa.py evals/qa_pretrain.json evals/qa_sft_keep.json evals/qa_sft_reinit.json \
+        evals/qa_sft_read.json > evals/qa_report.md
 
 The split uses evals/qa_overlap.json (scripts/check_qa_overlap.py): "unseen" paragraphs share
-less than 10% of their 13-token runs with the pretraining data, "near copies" share 50% or more.
+less than 10% of their 13-token runs with the pretraining data, "near copies" share 50% or more,
+and "rest" is every paragraph below 50%.
 """
 
 import argparse
 import json
 from pathlib import Path
 
-GROUPS = {"all": (0.0, 1.01), "unseen (< 10%)": (0.0, 0.1), "near copies (>= 50%)": (0.5, 1.01)}
+GROUPS = {"all": (0.0, 1.01), "unseen (< 10%)": (0.0, 0.1), "rest (< 50%)": (0.0, 0.5),
+          "near copies (>= 50%)": (0.5, 1.01)}
 
 
 def group_scores(answers: list[dict], shares: dict, mode: str, low: float, high: float) -> dict:

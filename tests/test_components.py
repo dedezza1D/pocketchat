@@ -447,6 +447,8 @@ def test_qa_report_splits_scores_by_pretraining_overlap():
     assert unseen == {"n": 1, "exact": 1.0, "f1": 1.0, "contains": 1.0}
     copies = report_qa.group_scores(answers, shares, "open", 0.5, 1.01)
     assert copies["n"] == 2 and copies["f1"] == pytest.approx(0.25) and copies["contains"] == pytest.approx(0.5)
+    rest = report_qa.group_scores(answers, shares, "open", 0.0, 0.5)
+    assert rest == {"n": 1, "exact": 1.0, "f1": 1.0, "contains": 1.0}
     assert report_qa.group_scores(answers, shares, "closed", 0.5, 1.01) == {"n": 0}
 
 
