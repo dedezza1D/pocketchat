@@ -4,14 +4,14 @@
 
 | Mode | Exact | F1 | Contains | Words per answer |
 |---|---|---|---|---|
-| closed book | 0.0% | 3.6% | 0.6% | 22.9 |
-| open book | 0.0% | 8.0% | 17.8% | 22.5 |
+| closed book | 0.0% | 3.5% | 0.6% | 23.0 |
+| open book | 0.0% | 8.2% | 17.8% | 22.8 |
 
 The first 20 questions in each mode:
 
 **closed · Q:** What was Tesla's brother's name?
 
-**A:** Tesla
+**A:** Tesla was a Frenchman who was a Frenchman who was a Frenchman who was a Frenchman who was a Frenchman who was a Frenchman who was a Frenchman who was a Frenchman who was a Frenchman who
 
 *references: Dane · exact 0 · f1 0.00 · contains 0*
 
@@ -35,7 +35,7 @@ The first 20 questions in each mode:
 
 **closed · Q:** What is similar to literacy that a teacher would teach?
 
-**A:** The difference is that literacy is a process of learning and understanding the world.  It is a process of learning and understanding the world.  It is a process of learning and understanding the world.  It is a process of learning and
+**A:** The difference is that literacy is a process of learning and understanding the world.
 
 *references: numeracy · exact 0 · f1 0.00 · contains 0*
 
@@ -171,7 +171,7 @@ The first 20 questions in each mode:
 
 **open · Q:** What was Tesla's brother's name?
 
-**A:** Tesla was the fourth of five children.
+**A:** Tesla was the third of five children.
 
 *references: Dane · exact 0 · f1 0.00 · contains 0*
 
@@ -203,9 +203,7 @@ The first 20 questions in each mode:
 
 **open · Q:** What act sets the term for judging the boundaries of sanity to which individuals wishing to sit on the SP must adhere?
 
-**A:** The following are qualifications apply to being an MSP:
-
-1.
+**A:** The following are qualifications apply to being an MSP. These qualifications apply to being an MSP. These qualifications apply to being an MSP.
 
 *references: Mental Health (Care and Treatment) (Scotland) Act 2003 · exact 0 · f1 0.00 · contains 0*
 
@@ -295,7 +293,7 @@ The first 20 questions in each mode:
 
 **open · Q:** What theory best explains gravity?
 
-**A:** The theory that states that gravity is not a force, but rather a force, but rather a force, that is not a force. The force is the force that is being observed in the universe, and the gravitational force is
+**A:** The theory that states that gravity is not a force, but rather a force, but rather a force, that is the result of gravity. The gravitational force is the result of gravity, which is the force that is
 
 *references: general relativity · exact 0 · f1 0.00 · contains 0*
 
@@ -312,7 +310,7 @@ The first 20 questions in each mode:
 
 **open · Q:** What well-known archeologist believed the Amazon didn't have many inhabitants?
 
-**A:** The Amazon rainforest was only a small group of archeologists.
+**A:** The Amazon rainforest was only a small group of archeologists. The Amazon rainforest was only a small group of archeologists.
 
 *references: Betty Meggers · exact 0 · f1 0.00 · contains 0*
 

@@ -4,8 +4,8 @@
 
 | Mode | Exact | F1 | Contains | Words per answer |
 |---|---|---|---|---|
-| closed book | 0.0% | 2.1% | 0.4% | 29.3 |
-| open book | 0.0% | 2.7% | 3.4% | 34.0 |
+| closed book | 0.0% | 2.1% | 0.2% | 29.7 |
+| open book | 0.0% | 2.8% | 3.8% | 34.0 |
 
 The first 20 questions in each mode:
 
@@ -43,7 +43,7 @@ The first 20 questions in each mode:
 
 **closed · Q:** What act sets the term for judging the boundaries of sanity to which individuals wishing to sit on the SP must adhere?
 
-**A:** The term is used to describe the term of a person who is not a judge or judge. The term is used to describe the person who is not a judge or judge. The term is used to describe the person who is not a judge
+**A:** The term is used to describe the term of a person who is not a judge or judge, but who is not a judge or judge. The term is used to describe the term of a judge or judge, or a judge, who is
 
 *references: Mental Health (Care and Treatment) (Scotland) Act 2003 · exact 0 · f1 0.00 · contains 0*
 
@@ -91,7 +91,7 @@ The first 20 questions in each mode:
 
 **closed · Q:** How many touchdowns did Newton have in 2015?
 
-**A:** The answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes.
+**A:** The answer is 1.5 times the number of touchdowns that have been observed in the past 20 years. The answer is 1.5 times the number of touchdowns that have been observed in the past 20
 
 *references: 45 · exact 0 · f1 0.00 · contains 0*
 
@@ -283,7 +283,7 @@ The first 20 questions in each mode:
 
 **open · Q:** Where were Luther's hymns included?
 
-**A:** The first songs were written in the first choral hymn, the second song, the third song, the third song, the third song, the third song, the third song, the third song, the third song, the
+**A:** The first songs were written in the 1520s, and the second songs were written in the 1520s. The first songs were written in the 1520s, and the second songs
 
 *references: early Lutheran hymnals / hymnals · exact 0 · f1 0.00 · contains 0*
 
@@ -291,7 +291,7 @@ The first 20 questions in each mode:
 
 **open · Q:** What theory best explains gravity?
 
-**A:** The theory of gravity is not a theory, but a theory. It is a theory that is based on the theory of gravity. It is a theory that is based on the theory of gravity. It is a theory that is
+**A:** The theory of gravity is not a theory, but a theory. It is a theory, and it is a theory. It is a theory, and it is a theory. It is a theory, and it is a theory. It
 
 *references: general relativity · exact 0 · f1 0.00 · contains 0*
 
@@ -307,7 +307,7 @@ The first 20 questions in each mode:
 
 **open · Q:** What well-known archeologist believed the Amazon didn't have many inhabitants?
 
-**A:** The Amazon was a small, archeological site, and it was a large, archeological site. It was a large, archeological site, with a population density of 1.5 million people. It was a
+**A:** The Amazon was a small, archeological site, and it was a large, archeological site. It was a large, archeological site, with a large, archeological site, and a large, arche
 
 *references: Betty Meggers · exact 0 · f1 0.00 · contains 0*
 
@@ -315,7 +315,7 @@ The first 20 questions in each mode:
 
 **open · Q:** Who does history view as accountable for the error Philip I made and Luther's advice in the matter?
 
-**A:** Philip was a man of great importance, and he was a man of great importance. He was a man of great importance, and he was a man of great importance. He was a man of great importance, and he was a man
+**A:** Philip was a man of great interest, and he was a man of great interest. He was a man of great interest, and he was a man of great interest. He was a man of great interest, and he was a man
 
 *references: Luther / holds Luther accountable / one of the worst mistakes Luther made, · exact 0 · f1 0.05 · contains 0*
 

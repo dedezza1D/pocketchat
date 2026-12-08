@@ -11,15 +11,15 @@
  "summary": {
   "closed": {
    "exact": 0.0,
-   "f1": 0.020931261385754144,
-   "contains": 0.004,
-   "words": 29.298
+   "f1": 0.020710349975491805,
+   "contains": 0.002,
+   "words": 29.682
   },
   "open": {
    "exact": 0.0,
-   "f1": 0.02664728282371385,
-   "contains": 0.034,
-   "words": 34.048
+   "f1": 0.02794853083041979,
+   "contains": 0.038,
+   "words": 33.99
   }
  },
  "answers": [
@@ -79,7 +79,7 @@
    "references": [
     "Mental Health (Care and Treatment) (Scotland) Act 2003"
    ],
-   "answer": "The term is used to describe the term of a person who is not a judge or judge. The term is used to describe the person who is not a judge or judge. The term is used to describe the person who is not a judge",
+   "answer": "The term is used to describe the term of a person who is not a judge or judge, but who is not a judge or judge. The term is used to describe the term of a judge or judge, or a judge, who is",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -155,7 +155,7 @@
    "references": [
     "45"
    ],
-   "answer": "The answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes.",
+   "answer": "The answer is 1.5 times the number of touchdowns that have been observed in the past 20 years. The answer is 1.5 times the number of touchdowns that have been observed in the past 20",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -360,7 +360,7 @@
     "headwaiter",
     "the headwaiter"
    ],
-   "answer": "What did he do with the dinner? What did he do with the dinner? What did he do with the dinner? What did he do with the dinner? What did he do with the dinner? What did he",
+   "answer": "What was the purpose of the meal? What was the purpose of the meal? What was the purpose of the meal? What was the purpose of the meal? What was the purpose of the meal? What was the purpose of the meal?",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -411,7 +411,7 @@
     "one hundred",
     "one hundred colleges and universities"
    ],
-   "answer": "The UMC is a nonprofit organization that provides funding to the U.S. Department of Education, the U.S. Department of Education, and the U.S. Department of Education. UMC is a nonprof",
+   "answer": "The UMC is a nonprofit organization that provides funding to the U.S. Department of Education, the U.S. Department of Education, and the U.S. Department of Education. The UMC is a nonpro",
    "exact": 0.0,
    "f1": 0.06896551724137931,
    "contains": 0.0
@@ -462,7 +462,7 @@
     "his sons and grandsons.",
     "sons and grandsons"
    ],
-   "answer": "The question is not whether the question is a question of the origin of the word \"she\" or \"she\" or \"she\" or \"she\" or \"she\" or \"she\" or \"s",
+   "answer": "The question is, what is the question? What is the question? What is the question? What is the question? What is the question? What is the question? What is the question? What is the question? What is the question",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -475,7 +475,7 @@
     "7th century",
     "the 7th century"
    ],
-   "answer": "The first two are the two most important. They are the two most important. They are the two most important. They are the two most important. They are the two most important. They are the two most important. They are the two",
+   "answer": "The first two are the two most important. The second is the one that is the most important. The third is the one that is the most important. The third is the one that is the most important. The third is the one that",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -586,7 +586,7 @@
    "references": [
     "the Official Report"
    ],
-   "answer": "The question is a question that is not a question of parliamentary debates. It is a question of parliamentary debates. It is a question of parliamentary debates. It is a question of parliamentary deb",
+   "answer": "The question is, what is parliamentary debates? What is parliamentary debates? What is parliamentary debates? What is parliamentary debates? What is parliamentary debates? What is parliament",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -749,7 +749,7 @@
    "references": [
     "2006"
    ],
-   "answer": "In what year did the Jameel Gallery of Islamic Art opened?",
+   "answer": "The Jameel Gallery of Islamic Art opened in 2005. It was the first of its kind in the world. It was the first of its kind in the world. It was the first of its kind in the world",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -761,7 +761,7 @@
    "references": [
     "Warszawa"
    ],
-   "answer": "Warsaw is a country in Poland, and Warsaw is a country in Poland. Warsaw is a country in Poland, and Warsaw is a country in Poland. Warsaw is a country",
+   "answer": "Warsaw is a country in Poland, and it is a country in Poland. It is a country in Poland, and it is a country in Poland. It is a country in Poland, and it is a",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -798,7 +798,7 @@
    "references": [
     "United States"
    ],
-   "answer": "What country is this statistic for?",
+   "answer": "What country is it? What country is it? What country is it? What country is it? What country is it? What country is it? What country is it? What country is it? What country is it? What country is",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -924,7 +924,7 @@
     "Destiny of the Doctor",
     "The 2013 series"
    ],
-   "answer": "What is the difference between the two? What is the difference between the two? What is the difference between the two? What is the difference between the two? What is the difference between the two? What is the difference between the two?",
+   "answer": "What is the difference between a two-way, two-way, two-way, two-way, two-way, two-way, two-way, two-way, two-way, two-way, two-",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -1026,7 +1026,7 @@
     "Grey Street",
     "Mosley Street"
    ],
-   "answer": "Theatre Royal's replacement was the first of its kind in the world. It was the first of its kind in the world. It was the first of its kind in the world. It was the first of its kind in the",
+   "answer": "Theatre Royal's replacement was the first of its kind in the world. It was the first of its kind in the world, and it was the first of its kind in the world. It was the first of its kind in",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -1178,7 +1178,7 @@
     "1985",
     "since 1985"
    ],
-   "answer": "The UMC has been exploring a possible merger with two other denominations. The UMC has been exploring a possible merger with two other denominations. The UMC has been exploring a possible",
+   "answer": "The UMC has been exploring a possible merger with two other denominations, and the UMC has been exploring a possible merger with two other denominations. The UMC has been exploring a",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -1203,7 +1203,7 @@
    "references": [
     "books, films, radio, TV, music, live theater, comics and video games"
    ],
-   "answer": "Tesla is a popular media platform that is used by many",
+   "answer": "Tesla is a popular media platform that is used to",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -1242,7 +1242,7 @@
     "composite number",
     "primes"
    ],
-   "answer": "1 = 1. 2 = 1. 2 = 1. 3 = 1. 4 = 1. 5 = 1. 6 = 1. 7 = 1.",
+   "answer": "1 = 1, 2 = 1, 3 = 1, 4 = 1, 5 = 1, 6 = 1, 7 = 1, 8 = 1,",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -1842,7 +1842,7 @@
    "references": [
     "socially"
    ],
-   "answer": "The answer is that the means of production should be owned by the producer. The producer should be able to produce the goods and services that they produce. The producer should be able to produce the goods and services that they produce",
+   "answer": "The answer is that the means of production should be owned by the people. The means of production should be owned by the people. The means of production should be owned by the people. The means of production should be owned",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -1866,7 +1866,7 @@
    "references": [
     "Emperor Chengzong"
    ],
-   "answer": "The question was: What was Temur Khan's name? What was Temur Khan's name? What was Temur Khan's name? What was Temur Khan's name? What was Temur Khan's name",
+   "answer": "The question was: What was Temur Khan's name? What was the name of the name? What was the name of the name? What was the name of the name? What was the name of the name? What was the",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -1955,9 +1955,9 @@
     "Church of Santa Maria Novella in Florence, Italy",
     "Florence, Italy"
    ],
-   "answer": "The oldest pharmacy is located in the United States. It is located in the United States. It is located in the United States. It is located in the United States. It is located in the United States. It is located in the",
+   "answer": "The oldest pharmacy, the oldest pharmacy, was founded in 1711 by the French physician, John H. W. Bush. The pharmacy was founded in 1711 by the French physician, John H.",
    "exact": 0.0,
-   "f1": 0.04651162790697674,
+   "f1": 0.06060606060606061,
    "contains": 0.0
   },
   {
@@ -2006,7 +2006,7 @@
     "chastity",
     "his chastity"
    ],
-   "answer": "Tesla was a very popular and very popular personality. He was a very popular personality. He was a very popular personality. He was a very popular personality. He was a very popular personality. He was a",
+   "answer": "Tesla was a very popular and very popular form of entertainment. He was a very popular form of entertainment. He was a very popular form of entertainment. He was a very popular form of entertainment",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -2055,7 +2055,7 @@
    "references": [
     "1986"
    ],
-   "answer": "The question was asked by the European Commission, and the question was asked by the European Commission, and the question was asked by the European Commission, and the question was asked by the European Commission, and the question was asked by the European Commission",
+   "answer": "The question is: What is the difference between the two?",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -2094,9 +2094,9 @@
     "arms",
     "history of arms"
    ],
-   "answer": "The museum of the Polish Army portrayed the history of the Polish Army. The museum was built in 1898 by the Polish Army, and the museum was built in 1899. The museum was built in",
+   "answer": "The Museum of the Polish Army portrayed the history of the Polish Army during the 19th century. The museum was built in 1895 and was the site of the first museum in Poland. The museum was built",
    "exact": 0.0,
-   "f1": 0.13333333333333333,
+   "f1": 0.12903225806451613,
    "contains": 0.0
   },
   {
@@ -2131,7 +2131,7 @@
    "references": [
     "higher returns"
    ],
-   "answer": "The question is: What is the difference between the two? What is the difference between the two? What is the difference between the two? What is the difference between the two? What is the difference between the two? What is the difference",
+   "answer": "The question is, what is the difference between the two? What is the difference between the two? What is the difference between the two? What is the difference between the two? What is the difference between the two? What is the difference",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -2544,9 +2544,9 @@
     "5.3%",
     "accepted 5.3% of applicants"
    ],
-   "answer": "The applicant admission rate for class of 2019 is 1.5%. The applicant admission rate for class of 2019 is 1.5%. The applicant admission rate for class of",
+   "answer": "The applicant admission rate for class 2019 is 0.03. The applicant admission rate for class 2019 is 0.03. The applicant admission rate for class 2019 is",
    "exact": 0.0,
-   "f1": 0.07142857142857142,
+   "f1": 0.0,
    "contains": 0.0
   },
   {
@@ -2584,7 +2584,7 @@
     "Legislative Assembly",
     "the Legislative Assembly"
    ],
-   "answer": "What is the lower house of the Victorian parliament called?",
+   "answer": "The lower house of the Victorian parliament was called the Victorian parliament. The parliament was called the Victorian parliament. The Victorian parliament was called the Victorian parliament. The Victorian parliament was called",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -2597,7 +2597,7 @@
     "Lord Loudoun",
     "Major General Louis-Joseph de Montcalm"
    ],
-   "answer": "The question is: What did the French Revolution do? What did the French Revolution do? What did the French Revolution do? What did the French Revolution do? What did the French Revolution do? What did the French Revolution do? What did",
+   "answer": "The question: What was the French Revolution? What was the French Revolution? What was the French Revolution? What was the French Revolution? What was the French Revolution? What was the French Revolution? What was the French Revolution? What was the",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -2673,7 +2673,7 @@
     "domestic legislation of the Scottish Parliament",
     "domestic legislation of the Scottish Parliament."
    ],
-   "answer": "MPs are unable to vote on their own. They are unable to vote on their own. They are unable to vote on their own. They are unable to vote on their own. They are unable to vote on their own. They",
+   "answer": "MPs are unable to vote on a question. They are unable to vote on a question. They are unable to vote on a question. They are unable to vote on a question. They are unable to vote on a question. They",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -2777,7 +2777,7 @@
     "\"On the Computational Complexity of Algorithms\"",
     "On the Computational Complexity of Algorithms"
    ],
-   "answer": "The question is, what is the difference between the two? What is the difference between the two? What is the difference between the two? What is the difference between the two? What is the difference between the two? What is the difference",
+   "answer": "The question is, what is the difference between the two? The answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -2816,9 +2816,9 @@
     "Turkish defenders",
     "a unit of Turkish defenders"
    ],
-   "answer": "The question is not whether Bukhara was a Mongolian city or a Mongolian city. The question is whether Bukhara was a Mongolian city or a Mongolian city. The",
+   "answer": "The question is, what did the Mongols take the rest of the city? What did the Mongols take the rest of the city? What did the Mongols take the rest of the city? What did the Mong",
    "exact": 0.0,
-   "f1": 0.0,
+   "f1": 0.06666666666666668,
    "contains": 0.0
   },
   {
@@ -2894,7 +2894,7 @@
     "deadly explosives",
     "explosives"
    ],
-   "answer": "The question is, what is the answer? What is the answer? What is the answer? What is the answer? What is the answer? What is the answer? What is the answer? What is the answer? What is the answer",
+   "answer": "The question is, what is the difference between the two? What is the difference between the two? What is the difference between the two? What is the difference between the two? What is the difference between the two? What is the difference",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -2981,7 +2981,7 @@
     "Johann von Staupitz",
     "Johann von Staupitz,"
    ],
-   "answer": "What is the difference between the two? What is the difference between the two? What is the difference between the two? What is the difference between the two? What is the difference between the two? What is the difference between the two?",
+   "answer": "The question is: What is the meaning of the word \u201cluther\u201d? What is the meaning of the word \u201cluther\u201d? What is the meaning of the word \u201cluther\u201d? What is the meaning of",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -3032,7 +3032,7 @@
     "fire",
     "the classical element fire"
    ],
-   "answer": "The answer is that Philo is not the only one who has a problem with the air. He is not the only one who has problems with the air. He is the only one who has problems with the air. He is the only",
+   "answer": "The answer is that Philo is not the only one who has a problem with the air. He is not the only one who has a problem with the air. He is the only one who has a problem with the air. He is",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -3057,7 +3057,7 @@
    "references": [
     "overseas"
    ],
-   "answer": "Tesla was a major investment in the United States and was a major investment in the United States. It was a major investment in the United States and was a major investment in the United States. Tesla was a major investment in",
+   "answer": "Tesla was a major investment in the United States and was a major investment in the United States. Tesla was a major investment in the United States and was a major investment in the United States. Tesla was a major",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -3070,7 +3070,7 @@
     "fifty",
     "over fifty"
    ],
-   "answer": "The question is, what is the difference between violence and violence? What is the difference between violence and violence? What is the difference between violence and violence? What is the difference between violence and violence? What is the difference between violence and violence",
+   "answer": "The question is, how many people are in the same household in the same household? How many people are in the same household? How many people are in the same household? How many people are in the same household? How many people are",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -3107,7 +3107,7 @@
    "references": [
     "Charles Darwin"
    ],
-   "answer": "The theory of faunal succession was developed 100 years before the theory of faunal succession was developed 100 years before the theory of faunal succession was developed 100 years after the theory of faunal",
+   "answer": "The theory of faunal succession was developed 100 years before the theory of faunal succession was developed 100 years after the theory of faunal succession was developed 100 years after the theory of faunal",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -3233,9 +3233,9 @@
     "New Orleans' Mercedes-Benz Superdome, Miami's Sun Life Stadium, and the San Francisco Bay Area's Levi's Stadium",
     "New Orleans' Mercedes-Benz Superdome, Miami's Sun Life Stadium, and the San Francisco Bay Area's Levi's Stadium."
    ],
-   "answer": "The NFL decided to play the NFL in the game. The NFL decided to play the NFL in the game. The NFL decided to play the NFL in the game. The NF",
+   "answer": "The NFL decided to make a new NFL game. The NFL decided to make a new NFL game. The NFL decided to make a new NFL game. The NFL decided to",
    "exact": 0.0,
-   "f1": 0.0,
+   "f1": 0.05128205128205127,
    "contains": 0.0
   },
   {
@@ -3283,7 +3283,7 @@
    "references": [
     "chum salmon"
    ],
-   "answer": "What is the oncorhynchus?",
+   "answer": "The oncorhynchus is a very common name for the species of the genus of the genus of the genus of the genus of the genus of the genus of the genus of the genus",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -3593,7 +3593,7 @@
    "references": [
     "universal ruler"
    ],
-   "answer": "The title G\u00fcr Khan is a very popular name for the title of the title. It is a very popular name for the title of the title. It is a very popular name for the title of the title. It is a",
+   "answer": "The title G\u00fcr Khan is a very popular name in the United States. It is a very popular name in the United States. It is a very popular name in the United States. It is a very popular name in the United",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -3691,7 +3691,7 @@
     "NFL Experience",
     "The annual NFL Experience"
    ],
-   "answer": "The Moscone Center hosts the Moscone Center host, the Moscone Center host, and the Moscone Center hosts the Moscone Center host. The Moscone Center hosts the Moscone Center",
+   "answer": "The Moscone Center hosts a large number of Moscone Center hosts, including the Moscone Center hosts, the Moscone Center hosts a large number of Moscone Center hosts, including the M",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -3792,9 +3792,9 @@
     "Book of Genesis",
     "Genesis"
    ],
-   "answer": "The Bible is a collection of books that are written in the Bible. The Bible is a collection of books that are written in the Bible. The Bible is a collection of books that are written in the Bible. The Bible is a collection of",
+   "answer": "The story of Apollo 8\u2019s journey from the moon to the moon is a story of the Apollo 8 crew of Apollo 8. The story of Apollo 8\u2019s journey from the moon to",
    "exact": 0.0,
-   "f1": 0.05405405405405406,
+   "f1": 0.06896551724137931,
    "contains": 0.0
   },
   {
@@ -3932,10 +3932,10 @@
     "career-low 67.9 passer rating,",
     "nine"
    ],
-   "answer": "The number of interceptions that Peyton Manning had by end of the year was 17. The number of interceptions that Peyton Manning had by end of the year was 17. The number of inter",
+   "answer": "The number of interceptions that Peyton Manning had by end of the year was 1,050. The number of interceptions that Peyton Manning had by end of the year was 1,0",
    "exact": 0.0,
-   "f1": 0.06666666666666667,
-   "contains": 1.0
+   "f1": 0.0,
+   "contains": 0.0
   },
   {
    "mode": "closed",
@@ -3972,7 +3972,7 @@
     "soluble components",
     "soluble components (molecules)"
    ],
-   "answer": "The body immune system is a system of cells that is responsible for the immune system. The body is responsible for the immune system. The body is responsible for the immune system. The body is responsible for the immune system. The body is responsible",
+   "answer": "The body immune system is a system of cells that is responsible for the body\u2019s defense against infection. The body is responsible for the immune system\u2019s defense against infection. The immune system is responsible for the immune system\u2019s defense against infection. The",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -4077,7 +4077,7 @@
    "references": [
     "$1.2 billion"
    ],
-   "answer": "The cost of the stadium was $1.25, which was $1.25, which was $1.25. The cost of the stadium was $1.25. The cost of the stadium was",
+   "answer": "The cost of the stadium was $1.25, which was $1.25, which was $1.25, which was $1.25, which was $1.25, which was $1.25,",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -4129,7 +4129,7 @@
    "references": [
     "Spain"
    ],
-   "answer": "The answer is no. The answer is no. The answer is no. The answer is no. The answer is no. The answer is no. The answer is no. The answer is no. The answer is no. The answer is",
+   "answer": "The question is, what is the question of the American Revolution? What is the question of the American Revolution? What is the question of the American Revolution? What is the question of the American Revolution? What is the question of the American Revolution",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -4215,7 +4215,7 @@
     "operators",
     "quantized"
    ],
-   "answer": "The answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes.",
+   "answer": "The answer to this question is the following:",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -4330,7 +4330,7 @@
     "the European Court",
     "the European Court of Justice"
    ],
-   "answer": "The question is not whether the EU is a member of the European Union. It is not whether the EU is a member of the European Union. It is whether the EU is a member of the European Union. It is not whether the EU",
+   "answer": "The question is not whether the EU is a member of the European Union. It is not whether the EU is a member of the European Union. It is not whether the EU is a member of the European Union. It is not whether the",
    "exact": 0.0,
    "f1": 0.10526315789473684,
    "contains": 0.0
@@ -4457,7 +4457,7 @@
     "MHC I",
     "MHC I (major histocompatibility complex)"
    ],
-   "answer": "If you have a cell-surface marker, you have a cell-surface marker that is not a cell-surface marker. If you have a cell-surface marker that is not a cell-sur",
+   "answer": "The question is: What is the cell-surface marker? What is the cell-surface marker? What is the cell-surface marker? What is the cell-surface marker? What is the cell",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -4497,7 +4497,7 @@
     "Cretaceous\u2013Paleogene extinction event",
     "dinosaurs"
    ],
-   "answer": "The answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes.",
+   "answer": "The answer is that the expansion of the Amazon rainforest has created a new climate. The Amazon rainforest has created a new climate. The Amazon rainforest has created a new climate. The Amazon rainforest has created a",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -4672,7 +4672,7 @@
    "references": [
     "Afranji"
    ],
-   "answer": "What was the name of the castle?",
+   "answer": "The name of the castle was the name of the castle. The name of the castle was the name of the castle. The name of the castle was the name of the castle. The name of the castle",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -4697,7 +4697,7 @@
    "references": [
     "small"
    ],
-   "answer": "The answer is that the earthquakes are caused by the earthquakes that hit the California coast of California. The most common cause of the earthquakes is the loss of the California coast of California. The most common cause of the magnitude of",
+   "answer": "The answer is that the earthquakes are the most likely to hit the state. The most likely is that the earthquake is the most likely to hit the state. The most likely is that the earthquake is the most likely to hit the state.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -4722,7 +4722,7 @@
    "references": [
     "42%"
    ],
-   "answer": "The question asked: What was the impact of the study on the student\u2019s academic performance? What was the impact of the study on student performance? What was the impact of the study on student performance? What was the impact of the study on",
+   "answer": "The question asked: What was the impact of the study on the student\u2019s ability to work? What was the impact of the study on the student\u2019s ability to work? What was the impact of the study on the student\u2019s ability to work",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -4786,9 +4786,9 @@
     "up to half",
     "up to half the carbon fixed by the Calvin cycle"
    ],
-   "answer": "The carbon dioxide is the most carbon-intensive carbon in the atmosphere. It is the most carbon-intensive carbon in the atmosphere. It is the most carbon-intensive carbon in the atmosphere. It is the most carbon-int",
+   "answer": "The carbon dioxide is a carbon-neutral carbon-neutral carbon-neutral carbon-neutral carbon-neutral carbon-neutral carbon-neutral carbon-neutral carbon-ne",
    "exact": 0.0,
-   "f1": 0.058823529411764705,
+   "f1": 0.1,
    "contains": 0.0
   },
   {
@@ -4914,7 +4914,7 @@
     "1964",
     "1964 and 1965"
    ],
-   "answer": "The boilerplate CSMs are a type of boilerplate. They are a type of boilerplate that is used to make boilerplates. They are a type of boil",
+   "answer": "The boilerplate CSMs are a type of boilerplate. They are a type of boilerplate. They are a type of boilerplate. They are a type of bo",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -4990,9 +4990,9 @@
     "27%",
     "27% ownership stake"
    ],
-   "answer": "In 2009, Disney signed a contract with Disney to sell the stake in Hulu. Disney signed a contract with Disney to sell the stake in Hulu.",
+   "answer": "In 2009, Disney signed a contract with Disney to sell the stake in Hulu. Disney signed a contract with Disney to sell the stake in Hulu. Disney signed a contract with Dis",
    "exact": 0.0,
-   "f1": 0.08,
+   "f1": 0.06666666666666667,
    "contains": 0.0
   },
   {
@@ -5015,7 +5015,7 @@
     "1041",
     "in 1041"
    ],
-   "answer": "The answer is that Edward was a man of great wealth and wealth. He was a man of great wealth and wealth. He was a man of great wealth and wealth. He was a man of great wealth and wealth. He was a man",
+   "answer": "The answer is that Edward was a man of great wealth, and he was a man of great wealth. He was a man of great wealth, and he was a man of great wealth. He was a man of great wealth, and he",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -5066,7 +5066,7 @@
     "a restaurant",
     "restaurant"
    ],
-   "answer": "The question is not what is located on the site of The Weaving House but what is located on the site of The Weaving House?",
+   "answer": "The question is not what is located on the site of The Weaving House. It is located on the site of The Weaving House. It is located on the site of The Weaving House. It is located on the site of The",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -5091,7 +5091,7 @@
     "Cornell",
     "strong rivalry against Cornell"
    ],
-   "answer": "The first question is: What is the role of the Harvard Crimson hockey team?",
+   "answer": "The first question is, \u201cWhat is the difference between the two?\u201d",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -5284,9 +5284,9 @@
     "rare and desired",
     "rare and desired skills"
    ],
-   "answer": "What are the types of skills that are used in the market?",
+   "answer": "What is the market bid? What is the market bid? What is the market bid? What is the market bid? What is the market bid? What is the market bid? What is the market bid",
    "exact": 0.0,
-   "f1": 0.14285714285714288,
+   "f1": 0.0,
    "contains": 0.0
   },
   {
@@ -5296,7 +5296,7 @@
    "references": [
     "PSPACE"
    ],
-   "answer": "The answer is the following:",
+   "answer": "The value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of the value of",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -5322,7 +5322,7 @@
     "[256kn + 1, 256k(n + 1) \u2212 1]",
     "[256kn + 1, 256k(n + 1) \u2212 1]."
    ],
-   "answer": "In what interval are the primes that are found in the interval? What is the difference between the two?",
+   "answer": "In what interval are the most important primes in the universe? What is the most important primes in the universe? What is the most important primes in the universe? What is the most important primes in the universe? What",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -5387,7 +5387,7 @@
     "expulsion",
     "offer a higher quality of education"
    ],
-   "answer": "The question is whether the school system is inherently unequal and not necessarily unequal. The question is whether the school system is inherently unequal and not unequal. The question is whether the school system",
+   "answer": "The question is whether the school system is a good enough system for the Australian public school system but not for the Australian public school system. The question is whether the school system is a good enough system for the Australian public school system but not for",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -5440,7 +5440,7 @@
    "references": [
     "(p \u2212 1)! + 1"
    ],
-   "answer": "The answer to this question is the number of pairs of pairs of pairs of pairs of pairs of pairs of pairs of pairs of pairs of pairs of pairs of pairs of pairs of",
+   "answer": "The number of pairs of pairs of pairs of pairs of pairs of pairs of pairs of pairs of pairs of pairs of pairs of pairs of pairs of pairs of pairs of",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -5707,7 +5707,7 @@
     "third",
     "third place"
    ],
-   "answer": "In the 1970s, ABC was the first network to be used in the 1970s. ABC was the first network to be used in the 1970s. ABC was the first network to be used",
+   "answer": "In the 1970s, the ABC was the first network to be used in the 1970s. ABC was the first network to be used in the 1970s. ABC was the first network to be",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -5770,7 +5770,7 @@
    "references": [
     "John B. Goodenough"
    ],
-   "answer": "What is the lithium-ion battery?",
+   "answer": "What is the lithium-ion battery? What is the lithium-ion battery? What is the lithium-ion battery? What is the lithium-ion battery? What is the lithium-ion",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -5809,7 +5809,7 @@
     "Goodell",
     "Roger Goodell"
    ],
-   "answer": "The Commissioner of the National Football League (NFL) is a professional football league. He is the first person to play football in the United States. He is the first person to play football in",
+   "answer": "The Commissioner of the National Football League (NFL) is a member of the National Football League. He is the head of the National Football League. He is the head of the National",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -5847,7 +5847,7 @@
     "Alexandre Yersin",
     "French-Swiss bacteriologist Alexandre Yersin"
    ],
-   "answer": "What is the difference between the two species?",
+   "answer": "What is the difference between the two?",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -5872,7 +5872,7 @@
     "orbit the Moon",
     "to orbit the Moon"
    ],
-   "answer": "The answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes.",
+   "answer": "The answer is yes, but the answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -5986,7 +5986,7 @@
     "Fiorello La Guardia",
     "New York City mayor Fiorello La Guardia"
    ],
-   "answer": "Tesla's eulogy is a form of the \"superman\" or \"superman\". It is a form of the \"superman\" or \"superman\". It is a",
+   "answer": "Tesla's eulogy is a form of the \"superman\" or \"superman\". The term \"superman\" is used to describe the \"superman\" or \"s",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -6036,7 +6036,7 @@
    "references": [
     "James Hutton"
    ],
-   "answer": "What is the origin of the term geology?",
+   "answer": "What is the origin of the term geology? What is the origin of the term geology? What is the origin of the term geology? What is the origin of the term geology? What is the origin of the term ge",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -6100,7 +6100,7 @@
     "Emmanuel Sanders",
     "Sanders"
    ],
-   "answer": "The question is: What is the question of the failure of the first pass? What is the failure of the second pass? What is the failure of the second pass? What is the failure of the second pass? What is the failure of",
+   "answer": "The question is: What is the problem? What is the problem? What is the problem? What is the problem? What is the problem? What is the problem? What is the problem? What is the problem? What is the problem",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -6213,7 +6213,7 @@
    "references": [
     "five"
    ],
-   "answer": "The IPCC is a global network of networks of networks that are connected to the Internet. The network is a network of networks that is connected to the Internet. The network is a network of networks that is connected to the Internet. The network",
+   "answer": "The IPCC is a global network of computers that is used to communicate with each other. The IPCC is a global network of computers that is used to communicate with each other. The IPCC is a global network of computers that is used",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -6556,7 +6556,7 @@
     "early Lutheran hymnals",
     "hymnals"
    ],
-   "answer": "The first songs were written in the first choral hymn, the second song, the third song, the third song, the third song, the third song, the third song, the third song, the third song, the",
+   "answer": "The first songs were written in the 1520s, and the second songs were written in the 1520s. The first songs were written in the 1520s, and the second songs",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -6568,7 +6568,7 @@
    "references": [
     "general relativity"
    ],
-   "answer": "The theory of gravity is not a theory, but a theory. It is a theory that is based on the theory of gravity. It is a theory that is based on the theory of gravity. It is a theory that is",
+   "answer": "The theory of gravity is not a theory, but a theory. It is a theory, and it is a theory. It is a theory, and it is a theory. It is a theory, and it is a theory. It",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -6593,7 +6593,7 @@
    "references": [
     "Betty Meggers"
    ],
-   "answer": "The Amazon was a small, archeological site, and it was a large, archeological site. It was a large, archeological site, with a population density of 1.5 million people. It was a",
+   "answer": "The Amazon was a small, archeological site, and it was a large, archeological site. It was a large, archeological site, with a large, archeological site, and a large, arche",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -6607,7 +6607,7 @@
     "holds Luther accountable",
     "one of the worst mistakes Luther made,"
    ],
-   "answer": "Philip was a man of great importance, and he was a man of great importance. He was a man of great importance, and he was a man of great importance. He was a man of great importance, and he was a man",
+   "answer": "Philip was a man of great interest, and he was a man of great interest. He was a man of great interest, and he was a man of great interest. He was a man of great interest, and he was a man",
    "exact": 0.0,
    "f1": 0.04761904761904762,
    "contains": 0.0
@@ -6632,9 +6632,9 @@
     "interacting and working directly with students",
     "more time interacting and working directly with students"
    ],
-   "answer": "The supportive teachers spend more time doing than the teachers spend more time doing. They are more likely to be able to do more than the teachers spend more time doing. They are more likely to be able to do more than the teachers spend",
+   "answer": "The supportive teachers spend more time doing, and the teacher is more likely to be able to do more. The teacher is more likely to be able to do more, and the teacher is more likely to be able to do more. The",
    "exact": 0.0,
-   "f1": 0.0816326530612245,
+   "f1": 0.13043478260869565,
    "contains": 0.0
   },
   {
@@ -6759,9 +6759,9 @@
     "one hundred",
     "one hundred colleges and universities"
    ],
-   "answer": "The UMC established and is affiliated with approximately 1,000 colleges and universities in the United States. The UMC established and is affiliated with approximately 1,000 colleges and universities in",
+   "answer": "The UMC established and is affiliated with approximately 1,000 colleges and universities in the United States. The UMC is affiliated with approximately 1,000 colleges and universities in the United",
    "exact": 0.0,
-   "f1": 0.1935483870967742,
+   "f1": 0.19999999999999998,
    "contains": 0.0
   },
   {
@@ -6771,7 +6771,7 @@
    "references": [
     "when they improve society as a whole"
    ],
-   "answer": "The answer is that inequalities in wealth are not just the result of the inequalities of wealth. Inequalities in wealth are not just the result of the inequalities of wealth. Inequalities",
+   "answer": "The answer is that inequalities in wealth are not just the result of the inequalities of wealth. The problem is that inequalities in wealth are not just the result of the inequalities of wealth.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -6796,9 +6796,9 @@
     "hash tables",
     "hash tables and pseudorandom number generators"
    ],
-   "answer": "The application for prime numbers is a very simple application. It is a very simple application for a number of applications. It is a very simple application for a number of applications. It is a very simple application for a number of applications.",
+   "answer": "The application for prime numbers is a very simple application. It is a very simple application, and it is very simple. It is a very simple application, and it is very simple. It is very simple, and it is very simple",
    "exact": 0.0,
-   "f1": 0.048780487804878044,
+   "f1": 0.046511627906976744,
    "contains": 0.0
   },
   {
@@ -6922,9 +6922,9 @@
     "a substantial portion of Central Asia and China",
     "substantial portion of Central Asia and China"
    ],
-   "answer": "The Mongol Empire was a powerful force in the region. It was the largest empire in the world, and it was the largest empire in the world. It was the largest empire in the world, and it was the",
+   "answer": "The Mongol Empire was a political and economic center of the Mongol Empire. It was a political and economic center of the Mongol Empire. It was a political and economic center of the Mongol Empire. It was",
    "exact": 0.0,
-   "f1": 0.05555555555555555,
+   "f1": 0.10810810810810811,
    "contains": 0.0
   },
   {
@@ -7121,9 +7121,9 @@
    "references": [
     "exceeds any given number"
    ],
-   "answer": "The harmonic series diverges when a number is greater than the number of primes. The harmonic series diverges when a number is greater than the number of primes. The harmonic series diverges when a number",
+   "answer": "The harmonic series diverges when a number is multiplied by the number of primes. The harmonic series diverges when a number is multiplied by the number of primes. The harmonic series diver",
    "exact": 0.0,
-   "f1": 0.06451612903225806,
+   "f1": 0.06896551724137932,
    "contains": 0.0
   },
   {
@@ -7134,7 +7134,7 @@
     "18",
     "22-yard"
    ],
-   "answer": "The pass on the first drive was 1 yard. The first drive was 1 yard. The second drive was 1 yard. The third drive was 1 yard. The third drive was 1 yard.",
+   "answer": "The pass on the first drive was 1 yard. The first drive was 1 yard. The second drive was 1 yard. The second drive was 1 yard. The third drive was 1 yard.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -7172,9 +7172,9 @@
     "gradient of potentials.",
     "macrophysical considerations that yield forces as arising from a macroscopic statistical average of microstates"
    ],
-   "answer": "The forces are the forces that are caused by the gradients of microscopic potentials. The forces are the forces that are caused by the gradients of microscopic potentials. The forces are the forces that are caused by the gradients",
+   "answer": "The most obvious is that the forces are not the same as the forces. The forces are the same as the forces. The forces are the same as the forces. The forces are the same as the forces. The forces are the same as",
    "exact": 0.0,
-   "f1": 0.13953488372093023,
+   "f1": 0.14285714285714288,
    "contains": 0.0
   },
   {
@@ -7223,9 +7223,9 @@
    "references": [
     "to \"exterminate\" all non-Dalek beings"
    ],
-   "answer": "The Daleks are the first humans to be identified as the first humans to be identified. They are the first humans to be identified as the first humans to be identified. They are the first humans to be identified as the first humans to",
+   "answer": "The Daleks are the most important mission of the Daleks. They are the first mission of the Daleks to be launched in 1963. They are the first mission of the Daleks to be launched in",
    "exact": 0.0,
-   "f1": 0.047619047619047616,
+   "f1": 0.06060606060606061,
    "contains": 0.0
   },
   {
@@ -7247,7 +7247,7 @@
    "references": [
     "water"
    ],
-   "answer": "The answer is that the oxygen is produced by the reaction of the hydrogen and oxygen with the oxygen. The oxygen is then transferred to the oxygen by the reaction of the oxygen with the oxygen. The oxygen is then transferred to the oxygen",
+   "answer": "The answer is that the oxygen is the most important element in the body. The oxygen is the most important element in the body. The oxygen is the most important element in the body. The oxygen is the most important element in the body.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -7272,7 +7272,7 @@
     "Destiny of the Doctor",
     "The 2013 series"
    ],
-   "answer": "The first two are the most popular and most popular. The first is the 2001 series, which was produced by the 2001 series, and the second is the 2001 series. The second is the 2001 series",
+   "answer": "The first two are the most popular and most popular. The first is the 2001 series, which was produced in 2001, and the second is the 2001 series. The second is the 2001 series, which",
    "exact": 0.0,
    "f1": 0.06896551724137931,
    "contains": 0.0
@@ -7323,7 +7323,7 @@
     "a river",
     "river"
    ],
-   "answer": "The question is, what kind of water body is rumored to be rumored to be rumored to be rumored to be rumored to be rumored to be rumored to be rumored",
+   "answer": "The question is, what is the origin of the rumored water body? What is the origin of the rumored water body? What is the origin of the rumored water body? What is the origin of the rum",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -7772,7 +7772,7 @@
     "90",
     "90\u00b0"
    ],
-   "answer": "The pistons are connected to the cranks and cranks, and the pistons are connected to the cranks. The pistons are connected to the cranks and cranks, and the p",
+   "answer": "The piston is a piston, and the piston is a piston. The piston is a piston, and the piston is a piston. The piston is a",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -7785,9 +7785,9 @@
     "it is open to all irrespective of age, literacy level and has materials relevant to people of all walks of life",
     "open to all irrespective of age, literacy level"
    ],
-   "answer": "The public library is a university in which the public library is located. The public library is located in the city of Nairobi, where the public library is located. The public library is located in the city of Nairobi",
+   "answer": "The public library is a university in the United States. It is a university in the United States. It is a university in the United States. It is a university in the United States. It is a university in the United States. It",
    "exact": 0.0,
-   "f1": 0.11538461538461538,
+   "f1": 0.07547169811320754,
    "contains": 0.0
   },
   {
@@ -7902,7 +7902,7 @@
     "17",
     "17 seconds"
    ],
-   "answer": "The Broncos were the first to win the game. They were the first to win the game. They were the first to win the game. They were the first to win the game. They were the first to win the game",
+   "answer": "The Broncos were the first to win the game. They were the first to win the game, and the second to win the game. The Broncos were the first to win the game. They were the first to",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -7915,7 +7915,7 @@
     "30%",
     "up to 30%"
    ],
-   "answer": "The percentage of girls in prostration is 1.5%. The percentage of girls in prostration is 1.5%. The percentage of girls in prostration is 1.5%. The percentage of",
+   "answer": "The number of girls in the coastal areas of Kenya is 1.5 million. The number of girls in the coastal areas of the coastal areas is 1.5 million. The number of girls in the coastal areas is 1",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -7928,7 +7928,7 @@
     "depending on each party's strength in Parliament",
     "each party's strength in Parliament"
    ],
-   "answer": "The question was asked by the president to determine whether the cabinet would be appointed by the president. The question was asked by the president to determine whether the cabinet would be appointed by the president. The president would then be appointed by the",
+   "answer": "The question was asked by the president, who would be appointed by the president. The question was asked by the president, who would be appointed by the president. The president would be appointed by the president, who would be appointed by the president",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -7940,7 +7940,7 @@
    "references": [
     "mountainous areas"
    ],
-   "answer": "The narrow gauge rail lines were built in Victoria in 1850 and 1860. The rail lines were built in Victoria in 1850 and 1860. The rail lines were built in Victoria in",
+   "answer": "The narrow gauge rail lines were built in Victoria in 1850. The rail lines were built in Victoria in 1850. The rail lines were built in Victoria in 1850. The rail lines were built",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -8052,7 +8052,7 @@
    "references": [
     "abolish the state of Israel"
    ],
-   "answer": "The goal of Islamist groups like Hezbollah and Hamas is to create a democratic and democratic society that is based on the principles of Islam. The goal of Islamist groups like Hezbollah and Ham",
+   "answer": "The goal of Islamist groups like Hezbollah and Hamas is to create a democratic and democratic society. The democratic movement is a democratic movement that is based on the belief that Islam is a democratic society",
    "exact": 0.0,
    "f1": 0.058823529411764705,
    "contains": 0.0
@@ -8064,7 +8064,7 @@
    "references": [
     "bunker"
    ],
-   "answer": "The term coal supply bin is used to describe the process of burning coal. The term coal is used to describe the process of burning coal, and the process of burning coal is called the \u201cfuel\u201d or \u201cfuel\u201d. The",
+   "answer": "The term coal supply bin is used to describe the process of burning coal. The term coal is used to describe the process of burning coal, and the process of burning coal is called a coal supply bin. The term coal is used",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -8090,9 +8090,9 @@
     "Super Bowl XX",
     "XX"
    ],
-   "answer": "The first Super Bowl was a game played by the Chicago Bears in Super Bowls XXI and XXIV. The second Super Bowl was a game played by the Chicago Bears in Super Bowls",
+   "answer": "The first Super Bowl was a 3rd and 4th Super Bowl. The second Super Bowl was a 3rd and 4th Super Bowl. The third Super Bowl was a",
    "exact": 0.0,
-   "f1": 0.13333333333333333,
+   "f1": 0.16,
    "contains": 0.0
   },
   {
@@ -8354,7 +8354,7 @@
     "chastity",
     "his chastity"
    ],
-   "answer": "Tesla was a very good friend. He was a great friend, and he was a great friend. He was a great friend, and he was a great friend. He was a great friend, and he was a great friend.",
+   "answer": "Tesla was a very good friend. He was a very good friend. He was a very good friend. He was a very good friend. He was a very good friend. He was a very good friend. He was a very",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -8366,7 +8366,7 @@
    "references": [
     "1962"
    ],
-   "answer": "The question is not whether the president's office is a \"social and political action\" or whether the president's office is a \"social and political action.\" The question is whether the president's office is a \"social and political",
+   "answer": "The question is not whether the president's office is a \"social and political action\" or whether the president's office is a \"social and political action\" or whether the president's office is a \"social and political action\"",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -8454,7 +8454,7 @@
    "references": [
     "Planet of Giants"
    ],
-   "answer": "Simpson's first Doctor Who score was the first Doctor Who score. He was the first Doctor Who scorener. He was the first Doctor Who scorener. He was the first Doctor Who scorener. He",
+   "answer": "Simpson was a famous composer and player, and he was a very popular composer. He was a very popular composer and was a very popular composer. He was a very popular composer",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -8479,7 +8479,7 @@
    "references": [
     "higher returns"
    ],
-   "answer": "The above question is not the answer to the question. The answer to the question is the following:",
+   "answer": "The above question is not the answer. The answer is not the answer. The answer is not the answer. The answer is not the answer. The answer is not the answer. The answer is not the answer. The answer is not the",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -8570,7 +8570,7 @@
     "Seattle Seahawks",
     "the Seattle Seahawks"
    ],
-   "answer": "The team played the first two teams in the 1950s and 1960s. The team played the first two teams in the 1960s and 1960s. The team played the first two teams in the",
+   "answer": "The team played the first two teams in the 1950s, and the team played the first two teams in the 1950s. The team played the first two teams in the 1950s, and the team played the",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -8658,7 +8658,7 @@
    "references": [
     "US Library of Congress"
    ],
-   "answer": "The first book of the book was the first book of the book. It was written by a Dutch Revolt, a Dutch Revolt, and was written by a Dutch Revolt. The first book was the first book of the book.",
+   "answer": "The first book of the book was the first book of the book. It was written by a Dutch Revolt, a Dutch Revolt, and was written by a Dutch Revolt. The first book was the first book of the book,",
    "exact": 0.0,
    "f1": 0.058823529411764705,
    "contains": 0.0
@@ -8709,7 +8709,7 @@
    "references": [
     "1952"
    ],
-   "answer": "The FCC's first report was released in 1953. The FCC's first report was released in 1954. The FCC's first report was released in 1955. The FCC's first report was released in",
+   "answer": "The FCC's first report was released in 1953. The FCC's first report was released in 1953. The FCC's first report was released in 1954. The FCC's first report was released in",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -8735,7 +8735,7 @@
     "Derek Jacobi",
     "John Simm"
    ],
-   "answer": "The Master was a female incarnation. The Master was a male incarnation. The Master was a male incarnation. The Master was a male incarnation. The Master was a male incarn",
+   "answer": "The Master was a female incarnation. The Master was a female incarnation. The Master was a female incarnation. The Master was a female incarnation. The Master was a female incarn",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -8748,9 +8748,9 @@
     "Financial crisis of 2007\u201308",
     "the Financial crisis of 2007\u201308"
    ],
-   "answer": "The most recent example of financial fault lines is the \"financial crisis\" of 2007\u201308. The financial crisis of 2007\u201308 is the most recent example of financial fault lines. The financial crisis of",
+   "answer": "The most recent example of financial fault lines is the \"financial crisis\" of 2007\u201308. The \"financial crisis\" of 2007\u201308 is the \"financial crisis\" of 200",
    "exact": 0.0,
-   "f1": 0.25806451612903225,
+   "f1": 0.32,
    "contains": 1.0
   },
   {
@@ -8865,9 +8865,9 @@
     "in the chloroplasts of C4 plants",
     "in the chloroplasts of C4 plants,"
    ],
-   "answer": "The chloroplast peripheral reticulum is a small vesicle that is found in the inner stroma of the cell. It is found in the inner stroma of the cell, and is found in the inner",
+   "answer": "The chloroplast peripheral reticulum is a small vesicle that is found in the inner stroma of the cell. The membrane is a small vesicle that is found in the inner stroma of the",
    "exact": 0.0,
-   "f1": 0.125,
+   "f1": 0.13333333333333333,
    "contains": 0.0
   },
   {
@@ -9021,9 +9021,9 @@
     "domestic legislation of the Scottish Parliament",
     "domestic legislation of the Scottish Parliament."
    ],
-   "answer": "The question is not whether the UK Government is able to vote on the UK Parliament. The UK Government is able to vote on the UK Parliament and the UK Parliament. The UK Government is able to vote on the UK Parliament and the UK Parliament",
+   "answer": "MPs are unable to vote on the UK Parliament. They are unable to vote on the UK Parliament. They are unable to vote on the UK Parliament. They are unable to vote on the UK Parliament. They are unable to vote on",
    "exact": 0.0,
-   "f1": 0.047619047619047616,
+   "f1": 0.046511627906976744,
    "contains": 0.0
   },
   {
@@ -9085,7 +9085,7 @@
     "University Athletic Association (UAA)",
     "the University Athletic Association"
    ],
-   "answer": "The Maroons are apart of the NCAA. The Maroons are apart of the NCAA. The Maroons are apart of the NCAA. The Maroons are apart of the NCAA.",
+   "answer": "The Maroons are apart of the NCAA. The Maroons are apart of the NCAA. The NCAA is the only NCAA to play the NCAA. The NCAA is the only",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -9242,7 +9242,7 @@
     "deadly explosives",
     "explosives"
    ],
-   "answer": "The question is, what is the difference between the two? The answer is simple: The answer is simple: The answer is simple: The answer is simple: The answer is simple: The answer is simple: The answer is simple: The",
+   "answer": "The question is, what is the difference between the two? The answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes. The answer is yes.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -9255,7 +9255,7 @@
     "colloblasts",
     "retractable tentacles fringed with tentilla"
    ],
-   "answer": "Cydippids use to capture their prey, but they do not use their prey to capture prey. They are also used to capture prey, but they do not use their prey to capture prey. They are",
+   "answer": "Cydippids use to capture their prey, but they are not. They are not used for food, but are used for food, and are used for food. Cydippids are used for food, but they are used",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -9341,7 +9341,7 @@
    "references": [
     "Philip Roth"
    ],
-   "answer": "The Pulitzer Prize is a novelist who was born in 1872 in the United States. He was a prominent writer and writer of the 19th century. He was a prominent writer and editor of the",
+   "answer": "The Pulitzer Prize is a novelist who was born in 1895 in the United States. He was a prominent writer and writer of the 1920s and 1930s. He was a prominent writer",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -9393,7 +9393,7 @@
     "a sheath",
     "a sheath into which it can be withdrawn"
    ],
-   "answer": "The long tentacles on the pleurbrachia are protected by the tentacles on the pleurbrachia. The pleurbrachia are protected by the tentacles on the pleurbra",
+   "answer": "The long tentacles on the pleurbrachia are protected by the tentacles of the pleurbrachia. The pleurbrachia are protected by the tentacles of the pleurbra",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -9467,10 +9467,10 @@
    "references": [
     "Southern Methodist University"
    ],
-   "answer": "The George W. Bush Library is a large library of the South Central Jurisdiction. The library is a large library of the South Central Jurisdiction. The library is a large library of the South Central J",
+   "answer": "The George W. Bush Library is a 16-year lease of 36 acres (1,000 m2) at the Southern Methodist University. The library is a 16-year lease of 36 acres (1,",
    "exact": 0.0,
-   "f1": 0.0,
-   "contains": 0.0
+   "f1": 0.2222222222222222,
+   "contains": 1.0
   },
   {
    "mode": "open",
@@ -9532,7 +9532,7 @@
    "references": [
     "Emperor Charles V"
    ],
-   "answer": "The assembly was a meeting of the Holy Roman Empire. It was a meeting of the Holy Roman Empire. It was a meeting of the Holy Roman Empire. It was a meeting of the Holy Roman Empire. It was a meeting of the",
+   "answer": "The assembly was a meeting of the Holy Roman Empire. The assembly was a meeting of the Holy Roman Empire. The assembly was a meeting of the Holy Roman Empire. The assembly was a meeting of the Holy Roman Empire.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -9556,7 +9556,7 @@
    "references": [
     "store"
    ],
-   "answer": "The town of Fresno was a small town in the 19th century. It was a small town in the 19th century. It was a small town in the 19th century. It was a small town in the",
+   "answer": "The Fresno Station was a small town in the 19th century. It was a small town in the 19th century. It was a small town in the 19th century. It was a small town in the",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -9606,9 +9606,9 @@
     "The Lodger",
     "The Time of the Doctor"
    ],
-   "answer": "The Eleventh Doctor is a \"fifth doctor\" in the 21st Century. It is a \"fifth doctor\" in the 21st Century. It is a \"fif",
+   "answer": "The Eleventh Doctor is a \"fifth doctor\" in the 21st Century. The Eleventh Doctor is a \"fifth doctor\" in the 21st Century.",
    "exact": 0.0,
-   "f1": 0.09523809523809525,
+   "f1": 0.10526315789473684,
    "contains": 0.0
   },
   {
@@ -9728,7 +9728,7 @@
    "references": [
     "Milton Friedman Institute"
    ],
-   "answer": "The university's 2008-2019 budget was $1.5 billion. The university's budget was $1.5 billion. The university's budget was $1.5 billion. The university's budget was $1.5",
+   "answer": "The university's 2008-2009 budget was $1.5 billion. The university's budget was $1.5 billion. The university's budget was $1.5 billion. The university's budget was $1.5",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -9803,7 +9803,7 @@
    "references": [
     "William Rainey Harper"
    ],
-   "answer": "The first president of the University of Chicago was John D. Rockefeller, who was the first president of the University of Chicago. He was the first president of the University of Chicago, and was the first president of the",
+   "answer": "The first president of the University of Chicago was John D. Rockefeller, the first president of the University of Chicago. He was the first president of the University of Chicago, and the first president of the University of Chicago",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -9892,7 +9892,7 @@
    "references": [
     "Romanesque"
    ],
-   "answer": "The Norman architecture idiom is a style of architecture that is characterized by a variety of features. The Norman architecture idiom is a style of architecture that is characterized by a variety of features. The Norman",
+   "answer": "The Norman architecture idiom is a style of architecture that is characterized by a variety of features. The Norman architecture idiom is a style of architecture that is characterized by a variety of features, including the style of",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -9929,7 +9929,7 @@
    "references": [
     "Henry Cole wing"
    ],
-   "answer": "The museum's exhibition is a collection of exhibitions of the Royal College of Science. The exhibition is a collection of exhibitions of the Royal College of Science. The exhibition is a collection of exhibitions of the Royal College of",
+   "answer": "The museum's exhibition is a collection of exhibitions of the Royal College of Science. The exhibition is a collection of exhibitions of the Royal College of Science, the Royal College of Science, the Royal College of Science, the Royal",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -9941,7 +9941,7 @@
    "references": [
     "universal ruler"
    ],
-   "answer": "The title G\u00fcr Khan is a title used by the rulers of the Qara Khan. The title G\u00fcr Khan is a title used by the rulers of the Qara Khan. The title G\u00fc",
+   "answer": "The title G\u00fcr Khan is a title used by the rulers of the Naimans. The title G\u00fcr Khan is a title used by the rulers of the Naimans. The title G\u00fcr Kh",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -10026,7 +10026,7 @@
    "references": [
     "2005"
    ],
-   "answer": "The 2017-2017 season is the most important time of the year. The 2017-2017 season is the most important time of the year. The 2017-2017 season is the most important time of",
+   "answer": "The 2017-2017 season is the 2017-2017 season. The 2017-2017 season is the 2017-2017 season. The 2017-2017 season is the 201",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -10064,7 +10064,7 @@
    "references": [
     "1271"
    ],
-   "answer": "Khan's position was not in the Mongolian language, but in the Mongolian language. Khan's position was not in the Mongolian language, but in the Mongolian language. Khan",
+   "answer": "Khan's position was not in the Mongolian language, but in the Mongolian language. The Mongolian language was a mixture of the Mongolian and Mongolian languages. The Mong",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -10140,7 +10140,7 @@
     "Book of Genesis",
     "Genesis"
    ],
-   "answer": "The Bible story was written by a man named John Lewis, who was a man of great interest in the Bible. Lewis was a man of great interest in the Bible, and was a man of great interest in the Bible",
+   "answer": "The Bible story was written by a man named John Locke, who was a man of great interest in the Bible. Locke was a man of great interest in the Bible, and he was a man of great interest in the",
    "exact": 0.0,
    "f1": 0.05555555555555555,
    "contains": 0.0
@@ -10165,7 +10165,7 @@
     "a hemicycle",
     "hemicycle"
    ],
-   "answer": "The seating arrangement of the debating chamber is the same as the other arrangement of the debating chamber. The debating chamber is the same as the other arrangement of the debating chamber. The deb",
+   "answer": "The seating arrangement of the debating chamber is the same as the seating arrangement of the debating chamber. The debating chamber is the same as the debating chamber. The debating chamber is",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -10215,7 +10215,7 @@
     "1,320 kilometres",
     "1,320 kilometres (820 miles)"
    ],
-   "answer": "The Rhine measurement changed to 1,230 kilometres (732 miles) (1,230 miles) (1,230 miles) (1,230 miles) (1,230 miles) (",
+   "answer": "The Rhine measurement changed to 1,230 kilometres (732 miles) (1,030 miles) (1,030 miles) (1,030 miles) (1,030 miles) (",
    "exact": 0.0,
    "f1": 0.2,
    "contains": 0.0
@@ -10252,7 +10252,7 @@
    "references": [
     "5,792"
    ],
-   "answer": "In the fall quarter, 2014, the college was 6.9% of the total. The college was 6.9% of the total. The college was 6.9% of the total. The college was",
+   "answer": "In the fall quarter, 2014, the college was 6.5% of the total. The college was 6.5% of the total. The college was 6.5% of the total. The college was",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -10280,9 +10280,9 @@
     "career-low 67.9 passer rating,",
     "nine"
    ],
-   "answer": "The number of 17 interceptions that Peyton Manning had had by end of the year was 1,025 yards. The number of 17 interceptions that Peyton Manning had had by end",
+   "answer": "The number of 17 interceptions that Peyton Manning had had by end of the year was 1,019 yards and 1,019 yards. The number of 17 interceptions that Pe",
    "exact": 0.0,
-   "f1": 0.07142857142857142,
+   "f1": 0.07692307692307693,
    "contains": 1.0
   },
   {
@@ -10386,7 +10386,7 @@
     "ectrical fire",
     "electrical fire"
    ],
-   "answer": "The plugs-out test was conducted in the 1967-86 period, and the 1967-86 period was the same. The 1967-86 period was the same as the 1967",
+   "answer": "The plugs-out test was conducted in the 1967-86 period, and the 1967-86 period was the 1967-86 period. The 1967-86 period was the",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -10465,7 +10465,7 @@
    "references": [
     "Huguon"
    ],
-   "answer": "The Gate of the Gate was the Gate of the Gate, which was the Gate of the Gate, and which was the Gate of the Gate. The Gate of the Gate was the Gate",
+   "answer": "The Gate of the Gate was the Gate of the Gate, which was the Gate of the Gate, and which was the Gate of the Gate, which was the Gate of the Gate, which",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -10526,7 +10526,7 @@
    "references": [
     "three"
    ],
-   "answer": "The number of daughters in the family was 1,000, and the number of daughters was 1,000. The number of daughters in the family was 1,000, and the number of d",
+   "answer": "The number of sons was 1,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -10563,7 +10563,7 @@
     "operators",
     "quantized"
    ],
-   "answer": "The answer is that the results of the Schrodinger equation are not necessarily the same as the results of the Schrodinger equation. The results of the Schrodinger equation are not necessarily the same as the",
+   "answer": "The answer is that the results of the Schrodinger equation are not necessarily the same. The answer is that the results of the Schrodinger equation are not necessarily the same. The result of the Schrodinger",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -10588,7 +10588,7 @@
    "references": [
     "1234"
    ],
-   "answer": "The Jin dynasty ended in the Yuan dynasty. The Jin dynasty ended in the Yuan dynasty. The Jin dynasty ended in the Yuan dynasty. The Jin dynasty ended in the Y",
+   "answer": "The Jin dynasty ended in 1250, and the Jin dynasty ended in 1250. The Jin dynasty ended in 1250, and the Jin dynasty ended in 125",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -10626,7 +10626,7 @@
    "references": [
     "seven"
    ],
-   "answer": "The student activities office is located in the University of Chicago, where the student activities office is located. The student activities office is located in the University of Chicago, where the student activities office is located. The student activities office is located in the",
+   "answer": "The student activities office is located in the University of Chicago, where the student activities are located. The student activities office is located in the University of Chicago, where the student activities are located. The student activities office is located in the University of",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -10678,9 +10678,9 @@
     "the European Court",
     "the European Court of Justice"
    ],
-   "answer": "The following questions are asked in the following question:",
+   "answer": "The following questions are asked in the following question: What is the role of the European Union? What is the role of the European Union? What is the role of the European Union? What is the role of the European Union? What is",
    "exact": 0.0,
-   "f1": 0.0,
+   "f1": 0.10810810810810813,
    "contains": 0.0
   },
   {
@@ -10704,7 +10704,7 @@
     "Selznick",
     "Selznick library"
    ],
-   "answer": "The Selmur Productions catalogue is a collection of the Selmur Productions catalog that is the most widely distributed collection of the Selmur Productions. The catalogue is",
+   "answer": "The Selmur Productions catalogue is a collection of the Selmur Productions catalog that is the most widely used catalogue in the world. The catalogue is a collection of the",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -10754,9 +10754,9 @@
     "knight winning a bout",
     "traditional salute of a knight winning a bout"
    ],
-   "answer": "The style of Luther's salute was not the same as the style of Luther's salute at the end of his speech. The style of Luther's salute was not the same as the style of L",
+   "answer": "The style of Luther's salute was not the same as the style of Luther's salute. Instead, he was the same as the style of Luther's salute. The style of Luther's",
    "exact": 0.0,
-   "f1": 0.11764705882352941,
+   "f1": 0.13333333333333333,
    "contains": 0.0
   },
   {
@@ -10767,7 +10767,7 @@
     "vacuum",
     "water pump"
    ],
-   "answer": "The first steam powered device was a steam powered device. It was used to produce steam powered steam. It was used to produce steam powered steam. It was used to produce steam powered",
+   "answer": "The first steam powered device was a steam powered device, which was used to produce steam. The steam powered device was used to produce steam powered steam. The steam powered device was used",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -10832,7 +10832,7 @@
     "power steering",
     "power windows"
    ],
-   "answer": "Name an extra that was added to the production of the compactor. Name an extra that was added to the production of the compactor. Name an extra that was added to the production of the compactor.",
+   "answer": "The first question asked by the Toyota Corona Mark II was, \u201cWhat is the difference between the two?\u201d The answer was \u201cWhat is the difference between the two?\u201d The answer was \u201cWhat is the difference between the two?\u201d",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -10983,7 +10983,7 @@
    "references": [
     "Wang Zhen"
    ],
-   "answer": "The question is, what was the title of the book? The answer is, what was the title of the book? The answer is, what was the title of the book? The answer is, what was the title of the book?",
+   "answer": "The question is, what was the title of the book? The question is, what was the title of the book? The question is, what was the title of the book? The question is, what was the title of the book?",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -11070,7 +11070,7 @@
    "references": [
     "42%"
    ],
-   "answer": "The average teacher reported a 2000 study of 1,000 students. The average teacher reported a 2000 study of 1,000 students. The average teacher reported a 2000 study of 1,000 students.",
+   "answer": "The average teacher reported a 1.5% increase in the average worker\u2019s stress levels. The average teacher reported a 1.5% increase in the average worker\u2019s stress levels. The average teacher reported a 1.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -11107,7 +11107,7 @@
     "\"Decision Time\"",
     "Decision Time"
    ],
-   "answer": "The word \"sounding\" is used to describe the sounding of a ball. The sounding of the ball is called \"sounding\". The sounding of the ball is called \"sounding\". The sounding of",
+   "answer": "The word \"sounding\" is used to describe the sounding of a ball. The sounding of a ball is called \"sounding\". The sounding of a ball is called \"sounding\". The sounding of",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -11134,9 +11134,9 @@
     "up to half",
     "up to half the carbon fixed by the Calvin cycle"
    ],
-   "answer": "CO2 is a chemical element that is produced by the reaction of carbon dioxide and carbon dioxide. The carbon dioxide is produced by the reaction of carbon dioxide and carbon dioxide. The carbon dioxide is produced by the reaction of carbon dioxide and carbon dioxide",
+   "answer": "CO2 is a chemical that is produced by the cell. It is a chemical that is produced by the cell. It is a chemical that is produced by the cell. It is a chemical that is produced by the cell. It is a",
    "exact": 0.0,
-   "f1": 0.0851063829787234,
+   "f1": 0.047619047619047616,
    "contains": 0.0
   },
   {
@@ -11249,9 +11249,9 @@
     "nonfunctional",
     "nonfunctional pseudogenes"
    ],
-   "answer": "The most abundant and abundant in the mitochondrion is the chloroplast. The most abundant is the chloroplast, which is the most abundant in the mitochondrion. The most abundant",
+   "answer": "The most common type of mitochondrial gene is the family of genes that are involved in the mitochondrial DNA. The most common type of mitochondrial gene is the family of genes that are involved in the mitoch",
    "exact": 0.0,
-   "f1": 0.08333333333333334,
+   "f1": 0.05714285714285715,
    "contains": 0.0
   },
   {
@@ -11288,7 +11288,7 @@
    "references": [
     "Maurus Servius Honoratus"
    ],
-   "answer": "The Rhine was a part of the Rhine that was part of the Rhine. The Rhine was a part of the Rhine that was part of the Rhine. The Rhine was a",
+   "answer": "The Rhine was a part of the Rhine that was the site of the Rhine. The Rhine was a part of the Rhine that was the site of the Rhine. The Rhine",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -11350,7 +11350,7 @@
    "references": [
     "the most rigorous, intense"
    ],
-   "answer": "UChicago is a country with a high percentage of students in the United States. It is a country with a high percentage of students in the United States. UChicago is a country with a high percentage of students in the",
+   "answer": "UChicago is a country with a high percentage of students in the United States. The UChicago is a country with a high percentage of students in the United States. UChicago is a country with a high percentage",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -11375,7 +11375,7 @@
    "references": [
     "Peanuts"
    ],
-   "answer": "The first time ABC was acquired by the ABC, ABC was acquired by the ABC. ABC was acquired by the ABC, and ABC was acquired by the ABC. ABC was acqu",
+   "answer": "The first time ABC was acquired, ABC was acquired. ABC was acquired in 2000, and ABC was acquired in 2000. ABC was acquired in 2000, and A",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -11388,7 +11388,7 @@
     "sold",
     "sold two years later"
    ],
-   "answer": "The first thing that happened to the people was the fact that they had to pay the price for the goods. The people were not able to pay the price for the goods. They were not able to pay the price for the goods. They",
+   "answer": "The first thing that happened to the people was the fact that they were torn down. The people were torn down. The people were torn down. The people were torn down. The people were torn down. The people",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -11514,9 +11514,9 @@
     "stronger",
     "stronger in the Scottish Parliament than in other parliamentary systems"
    ],
-   "answer": "The committees are the most important and most important of all the members of the Scottish Parliament. They are the most important members of the Scottish Parliament, and the most important of all the members of the Scottish Parliament. They",
+   "answer": "The committees are the most important and most important of all the organisations in the Scottish Parliament. They are the most important and most important of all the organisations in the Scottish Parliament. They are the most important",
    "exact": 0.0,
-   "f1": 0.09999999999999999,
+   "f1": 0.20512820512820512,
    "contains": 0.0
   },
   {
@@ -11761,7 +11761,7 @@
     "1979",
     "June 1979"
    ],
-   "answer": "The 7 Lincoln Square was completed in 1979. The 7 Lincoln Square was completed in 1979. The 7 Lincoln Square was completed in 1979. The 7 Lincoln Squ",
+   "answer": "The 7 Lincoln Square was built in 1979. The 7 Lincoln Square was built in 1979. The 7 Lincoln Square was built in 1979. The 7 Lincoln Squ",
    "exact": 0.0,
    "f1": 0.07999999999999999,
    "contains": 1.0
@@ -11840,9 +11840,9 @@
     "constant velocity was associated with a lack of net force",
     "lack of net force"
    ],
-   "answer": "The question is, what is the constant velocity? The answer is, the constant velocity is the constant velocity. The constant velocity is the constant velocity. The constant",
+   "answer": "The question is, what is the difference between constant velocity and constant velocity? The answer is, the constant velocity is the same as the constant velocity. The constant velocity",
    "exact": 0.0,
-   "f1": 0.14285714285714285,
+   "f1": 0.1290322580645161,
    "contains": 0.0
   },
   {
@@ -11904,9 +11904,9 @@
     "share recordings",
     "to share recordings and other media"
    ],
-   "answer": "Sky Q is a mobile application that uses a mobile phone to connect to the internet. It is a mobile application that uses a mobile phone to connect to the internet. The mobile application uses a mobile phone to connect to the internet. The",
+   "answer": "Sky Q is a wireless network that connects to the internet. The wireless network is a wireless network that connects to the internet. The wireless network is a wireless network that connects to the internet. The",
    "exact": 0.0,
-   "f1": 0.05,
+   "f1": 0.06060606060606061,
    "contains": 0.0
   },
   {
@@ -11916,7 +11916,7 @@
    "references": [
     "1991"
    ],
-   "answer": "The gallery is a collection of artwork from the 19th century to the present. The gallery is a collection of artwork from the 19th century to the present. The gallery is a collection of artwork from",
+   "answer": "The gallery is a collection of artwork from the 19th century to the 20th century. The gallery is a collection of artwork from the 19th century to the 20th century. The gallery is",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -11993,7 +11993,7 @@
     "suburbs",
     "unincorporated suburbs"
    ],
-   "answer": "The city's lack of public access to the city limits the city's ability to provide services to residents in the city. The city's lack of public access to the city limits the city's ability to provide services to residents in the city.",
+   "answer": "The city's lack of public access to the city's public services is a problem. The city's public services are not available to the public, and the public services are not available to the public. The city's public services are not available",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -12006,9 +12006,9 @@
     "Oneida Carry",
     "forts Shirley had erected at the Oneida Carry"
    ],
-   "answer": "The British had a strong resistance to the French. The British had a strong resistance to the French. The British had a strong resistance to the French. The British had a strong resistance to the French. The British had a strong resistance to the",
+   "answer": "The British had a strong resistance to the British, and the British had a strong resistance to the British. The British had a strong resistance to the British, and the British had a strong resistance to the British. The British had a strong resistance",
    "exact": 0.0,
-   "f1": 0.05555555555555555,
+   "f1": 0.05405405405405406,
    "contains": 0.0
   },
   {
@@ -12018,9 +12018,9 @@
    "references": [
     "with or without intermediate forwarding nodes"
    ],
-   "answer": "The packet mode communication is a protocol that is used to communicate with a network. The packet mode is used to communicate with a network. The packet mode is used to communicate with a network. The packet mode is used to",
+   "answer": "The packet mode communication is a protocol that is used to communicate with a network. The packet mode is a protocol that is used to communicate with a network. The packet mode is a protocol that is used to communicate with a network",
    "exact": 0.0,
-   "f1": 0.05128205128205128,
+   "f1": 0.05,
    "contains": 0.0
   },
   {
@@ -12106,7 +12106,7 @@
    "references": [
     "7,000"
    ],
-   "answer": "The 1630s were the most devastating and devastating events in Newcastle. The most devastating events were the 1630s, the 1630s, the 1630",
+   "answer": "The 1630s were the most devastating and most devastating of all. The 1630s were the most devastating of all. The 1630s were the most devastating of",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -12169,10 +12169,10 @@
    "references": [
     "1900"
    ],
-   "answer": "The article published in the 1900s was published in the journal \"The Problem of Increasing Human Energy,\" published in the 1900s. The article was published in the journal \"The Problem of Inc",
+   "answer": "The article published in 1900 was published in the journal \"The Problem of Increasing Human Energy,\" published in 1900. The article was published in 1900, and the article was published in 1900",
    "exact": 0.0,
-   "f1": 0.0,
-   "contains": 0.0
+   "f1": 0.07142857142857142,
+   "contains": 1.0
   },
   {
    "mode": "open",
@@ -12182,7 +12182,7 @@
     "Arizona Cardinals",
     "the Arizona Cardinals"
    ],
-   "answer": "The NFL Championship Game was a 10-year-old boy who was a 10-year-old boy. He was a 10-year-old boy who was a 10-year-old boy. He was a 10",
+   "answer": "The NFC champs were the first to win the NFL Championship Game and the first to win the NFL Championship Game. The NFL Championship Game",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -12232,7 +12232,7 @@
    "references": [
     "chromoplasts"
    ],
-   "answer": "Amyloplasts are a group of proteins that are responsible for the formation of the chromosomes. They are the building blocks of DNA. They are the building blocks of DNA. They are the building blocks of DNA. They are the",
+   "answer": "Amyloplasts are a group of proteins that are responsible for the formation of the chromosomes. They are the building blocks of the DNA. They are the building blocks of DNA. They are the building blocks of DNA. They are",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -12396,7 +12396,7 @@
    "references": [
     "Watt"
    ],
-   "answer": "The steam engine was the most efficient of the steam engine. It was the most efficient of the steam engine. The steam engine was the most efficient of the steam engine. The steam engine was the most efficient of",
+   "answer": "The steam engine was the most efficient of the steam engine. The steam engine was the most efficient of the steam engine. The steam engine was the most efficient of the steam engine. The steam engine was the",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -12612,7 +12612,7 @@
     "Prince Albert",
     "Queen Victoria"
    ],
-   "answer": "The first British monarch was the British monarch, the second British monarch, who was the first British monarch to be elected. The second British monarch was the British monarch, the third British monarch, who was the",
+   "answer": "The first British monarch was the British monarch, the second British monarch, the third British monarch, the third British monarch, the third British monarch, the third British monarch, the third British monarch, the",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -12702,7 +12702,7 @@
    "references": [
     "Tesla Electric Light & Manufacturing"
    ],
-   "answer": "The company was the first company to have a firm name, the company's name, and the company's name. The company's name was changed to the company's name, the company's name, the company's name, the company's",
+   "answer": "The company was the first company to have a company in the United States. The company was the first company to have a company in the United States. The company was the first company to have a company in the United States. The company was",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0

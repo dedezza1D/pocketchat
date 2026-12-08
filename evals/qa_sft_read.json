@@ -11,15 +11,15 @@
  "summary": {
   "closed": {
    "exact": 0.0,
-   "f1": 0.034898945358580645,
-   "contains": 0.006,
-   "words": 23.834
+   "f1": 0.03348329830463814,
+   "contains": 0.004,
+   "words": 23.89
   },
   "open": {
-   "exact": 0.202,
-   "f1": 0.27986319899218354,
-   "contains": 0.246,
-   "words": 3.304
+   "exact": 0.208,
+   "f1": 0.28547022159920615,
+   "contains": 0.25,
+   "words": 3.294
   }
  },
  "answers": [
@@ -143,7 +143,7 @@
     "does not faithfully summarize the full WGI report",
     "understates the uncertainty associated with climate models"
    ],
-   "answer": "Lindzen criticized the Summary for Policymakers as a way to understand the nature of the issue. He also criticized the impact of the Summary on the issue, which was a popular topic in the 1980s",
+   "answer": "Lindzen criticized the Summary for Policymakers as a way to understand the nature of the issue. He also criticized the impact of the Summary on the issue, which was a popular topic in the 1990s",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -208,7 +208,7 @@
     "early Lutheran hymnals",
     "hymnals"
    ],
-   "answer": "Luther's hymns included: \n\n- The Lord of the Rings: \n- The Lord of the Rings: \n- The Lord of the Rings: \n- The Lord of the Rings: \n-",
+   "answer": "Luther's hymns were written in the 15th century, and were often used as a reference to the work of the Germanic people. The hymns were often used as a reference to the work of the German",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -220,7 +220,7 @@
    "references": [
     "general relativity"
    ],
-   "answer": "Gravity is a theory that states that the gravitational force between two objects is the same, and that gravity is the same.",
+   "answer": "Gravity is a theory that states that the gravitational force between the two objects is the same, and that gravity is the same.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -245,7 +245,7 @@
    "references": [
     "Betty Meggers"
    ],
-   "answer": "The Amazon was a small, archeological site in the 17th century. It was a popular spot for archaeologists and archaeologists. It was a popular spot for archaeologists and archaeologists, and it was a popular spot",
+   "answer": "The Amazon was a small, archeological site in the 17th century. It was a popular spot for archaeological research and archaeology. It was also a popular spot for archaeological research and archaeology.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -284,9 +284,9 @@
     "interacting and working directly with students",
     "more time interacting and working directly with students"
    ],
-   "answer": "Remember that the most important thing is to be able to do what is right for you. It is important to be able to do what is right for you and to be able to do what is right for you.",
+   "answer": "Career teachers spend more time doing what they do. They are more likely to be doing what they do. They are more likely to be doing what they do. They are more likely to be doing what they do. They are more",
    "exact": 0.0,
-   "f1": 0.04347826086956522,
+   "f1": 0.08,
    "contains": 0.0
   },
   {
@@ -360,7 +360,7 @@
     "headwaiter",
     "the headwaiter"
    ],
-   "answer": "His dinner was a great way to get to know the rest of the world. He was a great way to get to know the rest of the world and to get to know the rest of the world.",
+   "answer": "His dinner was a great way to get to know the world and to enjoy the world. He was a great way to get to know the world and to enjoy the world.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -737,7 +737,7 @@
    "references": [
     "Jacques Lefevre"
    ],
-   "answer": "Bishop of the 15th century was a French pro-reform Roman Catholic of the 15th century.  The Roman Catholic Church was founded in 1511 and was founded in 1511.  The Roman Catholic",
+   "answer": "Bishop of the 15th century was a French pro-reform Roman Catholic of the 15th century.  The Roman Catholic Church was founded in 1511 and was a member of the Catholic Church of the 15th",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -773,7 +773,7 @@
    "references": [
     "exceeds any given number"
    ],
-   "answer": "The harmonic series diverges when a harmonic series diverges.",
+   "answer": "The harmonic series diverges when a harmonic series is used to create a series of harmonic characters.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -836,7 +836,7 @@
    "references": [
     "economic growth"
    ],
-   "answer": "European imperialism was focused on what is now the world. It was based on the idea of a country that was not a country, but rather a country that was not a country. It was based on the idea of a",
+   "answer": "European imperialism was focused on what is now the world. The term \"European imperialism\" was used to describe the rise of the United States and the rise of the United States. The term was used to",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -899,10 +899,10 @@
    "references": [
     "water"
    ],
-   "answer": "The most common method to produce oxygen is to use aqueous solution of water or water.  The water is then heated to a higher temperature, which is then used to produce oxygen.  The water is then heated to a",
+   "answer": "Oxygen is a process of being able to produce oxygen through a process of oxidation.  It is a process of being able to produce oxygen through a process of oxidation.  It is a process of being able to",
    "exact": 0.0,
-   "f1": 0.05714285714285715,
-   "contains": 1.0
+   "f1": 0.0,
+   "contains": 0.0
   },
   {
    "mode": "closed",
@@ -1039,9 +1039,9 @@
     "blinding flashes of light",
     "visions"
    ],
-   "answer": "Tesla was a very popular and very popular form of work that was used to help people with Disabilities. It was a popular form of work that was used to help people with Disabilities. It was also a popular form of work",
+   "answer": "Tesla was a very popular and very popular form of work that was used to help people with their health. It was a very popular form of work that was very popular in the United States. It was a very popular form of work",
    "exact": 0.0,
-   "f1": 0.04651162790697674,
+   "f1": 0.045454545454545456,
    "contains": 0.0
   },
   {
@@ -1112,7 +1112,7 @@
    "references": [
     "France Antarctique"
    ],
-   "answer": "The Brazilian colony was called the Brazilian colony.",
+   "answer": "The Brazilian colony of Brazil is called the Brazilian colony of Brazil.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -1541,9 +1541,9 @@
     "more specialized medications",
     "stock a larger range of medications, including more specialized medications"
    ],
-   "answer": "There are many advantages of hospital pharmacies, but some of the most common are:\n\n1. The patient's body is made up of a large number of blood vessels, which are used to treat various diseases. This helps to reduce",
+   "answer": "There are many advantages of hospital pharmacies, but some of the most common are:\n\n1. The patient's body is made up of a large number of blood vessels, which are used to treat various diseases. This is called the",
    "exact": 0.0,
-   "f1": 0.125,
+   "f1": 0.1276595744680851,
    "contains": 0.0
   },
   {
@@ -1729,7 +1729,7 @@
     "Hashimoto's thyroiditis",
     "rheumatoid arthritis"
    ],
-   "answer": "A common autoimmune disease, also known as autoimmune disease, is a condition that can be caused by a variety of factors, including:\n\n1. The immune system is designed to fight against the disease",
+   "answer": "A common autoimmune disease, also known as autoimmune disease, is a condition that can be caused by a variety of factors, including:\n\n1. The immune system is designed to fight off infections\n2",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -1866,7 +1866,7 @@
    "references": [
     "Emperor Chengzong"
    ],
-   "answer": "Hamadan Khan's Chinese-style name was Hanumani.",
+   "answer": "Hamadan Khan's Chinese-style name was Han Shiite",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -1891,7 +1891,7 @@
    "references": [
     "Peter Howell"
    ],
-   "answer": "The song \"The Best\" was played by the BBC.",
+   "answer": "The song \"The Best\" was played in the 1970s by the BBC.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -1903,7 +1903,7 @@
    "references": [
     "Venus"
    ],
-   "answer": "The S-IVB mission was named for a spacecraft that landed on the S-IVB planet Titan.",
+   "answer": "The S-IVB mission was named for a spacecraft that was able to land on the S-IVB planet.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -1942,7 +1942,7 @@
     "previously separated specialties",
     "previously separated specialties, especially among large firms"
    ],
-   "answer": "The modern trend is towards integration of what is not a single function or function. It is a way to create a new function that is not a single function or function that is not a single function.",
+   "answer": "The modern trend is towards integration of what is not a single function or function. It is a way to create a new function that is not a single function, and it is not a single function.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -2030,9 +2030,9 @@
    "references": [
     "Middle Rhine Valley"
    ],
-   "answer": "The Rhine is a socialist and socialist movement that was founded in 1939. It was founded in 1939 and was a socialist movement that was based in the United States.  The Rhine was founded",
+   "answer": "The Rhine is a socialist and sociopolitical movement that was founded in 1939. It was founded in 1939 and was a major movement in the United States.  The Rhine was a",
    "exact": 0.0,
-   "f1": 0.0625,
+   "f1": 0.07142857142857142,
    "contains": 0.0
   },
   {
@@ -2106,7 +2106,7 @@
    "references": [
     "Planet of Giants"
    ],
-   "answer": "Simpson's first Doctor Who score was a popular science fiction novel that was released in 1999.",
+   "answer": "Simpson's first Doctor Who score was a popular science fiction novel that was released in 2007.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -2131,7 +2131,7 @@
    "references": [
     "higher returns"
    ],
-   "answer": "The large fortunes generate a variety of characters, including the following:\n- The Battle of the Bastards\n- The Battle of the Bastards\n- The Battle of the Bastards\n- The Battle of the B",
+   "answer": "The large fortunes generate a variety of characters, including the following:\n\n1. The Battle of the Bastards\n2. The Battle of the Bastards\n3. The Battle of the Bastards\n4.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -2182,7 +2182,7 @@
    "references": [
     "lipids and proteins"
    ],
-   "answer": "Plastoglobuli is made from a variety of materials including:\n- silica\n- silica\n- silica\n- silica",
+   "answer": "Plastoglobuli is made from a variety of materials, including:\n- Copper\n- Copper\n- Copper\n- Copper\n- Copper\n- Copper\n-",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -2208,7 +2208,7 @@
     "Falcons",
     "the Atlanta Falcons"
    ],
-   "answer": "The Denver Broncos played in 2002, 2002, 2003, 2004, 2005, 2007, 2008, 2009, 2009, 2009",
+   "answer": "The Denver Broncos played in 2002, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2009",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -2234,7 +2234,7 @@
    "references": [
     "St John the Baptist"
    ],
-   "answer": "Rodin was not donated by the artist",
+   "answer": "Rodin was not donated by the artist.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -2400,9 +2400,9 @@
     "Financial crisis of 2007\u201308",
     "the Financial crisis of 2007\u201308"
    ],
-   "answer": "The most recent example of financial fault lines is the 2022 financial crisis.  The 2022 financial crisis was a major financial crisis that was caused by a combination of economic crises, economic crises, and economic crises",
+   "answer": "The most recent example of financial fault lines is the 2022 financial crisis.  The 2022 financial crisis is a major financial crisis that is caused by a combination of economic factors such as the financial crisis, the financial crisis,",
    "exact": 0.0,
-   "f1": 0.1714285714285714,
+   "f1": 0.16666666666666666,
    "contains": 0.0
   },
   {
@@ -2439,9 +2439,9 @@
     "hypersensitive response of plants against pathogen attack",
     "the immune system"
    ],
-   "answer": "The reactive forms of oxygen produce in organisms.",
+   "answer": "The reactive forms of oxygen produce in organisms.  The most common form of oxygen is the oxygen from the environment.  The most common form of oxygen is the oxygen from the environment.  The oxygen from the environment is then used to",
    "exact": 0.0,
-   "f1": 0.5714285714285714,
+   "f1": 0.20512820512820512,
    "contains": 0.0
   },
   {
@@ -2597,7 +2597,7 @@
     "Lord Loudoun",
     "Major General Louis-Joseph de Montcalm"
    ],
-   "answer": "New France reinforced the French Revolution in 1756.",
+   "answer": "New France reinforced the 1756 revolution in 1756.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -2724,9 +2724,9 @@
     "isotope",
     "isotope ratios of radioactive elements"
    ],
-   "answer": "The most common type of ratios used in geochronologic studies is the following: \n-",
+   "answer": "Colorado, California, and Washington are used in geochronologic and thermochronologic studies.",
    "exact": 0.0,
-   "f1": 0.25000000000000006,
+   "f1": 0.0,
    "contains": 0.0
   },
   {
@@ -3032,7 +3032,7 @@
     "fire",
     "the classical element fire"
    ],
-   "answer": "Philo was incorrectly assumed to be the air that was being used to make air, but he did not believe that it was the air that was being used to make air.",
+   "answer": "Philo was correctly assumed to be the air that was being used to make air, and he was not the only one who was able to make air.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -3045,7 +3045,7 @@
     "a sheath",
     "a sheath into which it can be withdrawn"
    ],
-   "answer": "The long tentacles on the pleurbrachia are protected by the following laws:\n\n1. The tentacle is a small, rounded, and rounded structure that is 1 inch long and",
+   "answer": "The long tentacles on the pleurbrachia are protected by the tentacles.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -3057,7 +3057,7 @@
    "references": [
     "overseas"
    ],
-   "answer": "Tesla was a company that was founded in 1972. It was founded in 1972 and was the first company to be founded in 1972.",
+   "answer": "Tesla was a company that was founded in 1972. It was founded in 1972 and was the first company to be founded in 1972. Tesla was founded in 1972 and was a major contribut",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -3107,7 +3107,7 @@
    "references": [
     "Charles Darwin"
    ],
-   "answer": "The principle of faunal succession was developed by the German mathematician, mathematician, and mathematician. The theory of the theory of evolution was developed by the German mathematician, mathem",
+   "answer": "The principle of faunal succession was developed by the Federated Bowl, which was a popular theory that states that the Federated Bowl is the most important and most important of all time. The",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -3148,9 +3148,9 @@
     "OAPEC proclaimed the embargo that curbed exports to various countries",
     "OAPEC proclaimed the embargo that curbed exports to various countries and blocked all oil deliveries to the US as a \"principal hostile country"
    ],
-   "answer": "OPEC was created to provide oil to the United States as a way to reduce oil production and reduce oil production.",
+   "answer": "OPEC is a large oil company that is owned by the United States. It is a large company that is owned by the United States. OPEC is owned by the United States.",
    "exact": 0.0,
-   "f1": 0.25641025641025644,
+   "f1": 0.0851063829787234,
    "contains": 0.0
   },
   {
@@ -3172,7 +3172,7 @@
    "references": [
     "public service"
    ],
-   "answer": "ABC is a popular and popular song that is often used to describe the world of the sun. It is a popular song that is often used to describe the sun and the sun. It is also a popular song that is often used to",
+   "answer": "ABC is a popular and popular song that is often used to describe the world. It is a popular song that is often used in a variety of genres, including cinema, piano, and piano.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -3245,7 +3245,7 @@
    "references": [
     "Aristotle"
    ],
-   "answer": "A philosophical discussion of force is a philosophical discussion of force. It is a philosophical discussion of force, which is a philosophical discussion of force. It is a philosophical discussion of force, which is",
+   "answer": "A philosophical discussion of force is a philosophical discussion of the nature of force. It is a philosophical discussion of the nature of force, which is a philosophical discussion of the nature of force. It is a",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -3271,9 +3271,9 @@
     "go home and change",
     "to go home and change her dress"
    ],
-   "answer": "He was a man of the 20th century who was a great influence on the American economy. He was a great influence on the economy and the economy. He was a great influence on the economy and the economy.",
+   "answer": "He was a man of the 20th century who was a great influence on the American economy. He was a great influence on the economy, and he was a great influence on the economy.",
    "exact": 0.0,
-   "f1": 0.0606060606060606,
+   "f1": 0.06666666666666668,
    "contains": 0.0
   },
   {
@@ -3404,7 +3404,7 @@
    "references": [
     "1927"
    ],
-   "answer": "A zoological garden was established in the Praga Park in 1899.",
+   "answer": "A zoological garden was established in the Praga Park in 1972.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -3416,7 +3416,7 @@
    "references": [
     "a telephone repeater or amplifier"
    ],
-   "answer": "Tesla was a popular and popular brand for its high-end productivity. It was a popular brand for its high-end productivity, high-end productivity, and high-end productivity. Tesla was also",
+   "answer": "Tesla was a 3D model of a 3D model of a 3D model of a 3D model of a 3D model of a 3D model of a 3D model of a",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -3493,7 +3493,7 @@
     "2 millimeters",
     "2 millimeters (0.079 in)"
    ],
-   "answer": "The length of the length depends on the type of ower.  The length of the length depends on the type of ower.  The length of the length depends on the type of ower.  The length of",
+   "answer": "Cilia can be a very difficult gastrointestinal issue.  It can be caused by a variety of factors, including:\n\n1. The gastrointestinal system: The gastrointestinal",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -3618,7 +3618,7 @@
     "Buckland Valley",
     "Buckland Valley near Bright"
    ],
-   "answer": "The 1857 riot was a riot that occurred in the United States between the 1857 and 1857. The 1857 riot was a riot that occurred in the United States between the 1857 and",
+   "answer": "The 1857 riot was a riot that was held in the United States.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -3716,7 +3716,7 @@
    "references": [
     "1271"
    ],
-   "answer": "The Yuan dynasty was a dynasty in the 16th century. It was a dynasty that was based on the Yuan dynasty.",
+   "answer": "The Yuan dynasty was a dynasty in the 12th century.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -4010,7 +4010,7 @@
    "references": [
     "$474 million"
    ],
-   "answer": "China's investment in Kenya is 1.5 million tonnes.",
+   "answer": "China's investment in Kenya is 1.5 million people.",
    "exact": 0.0,
    "f1": 0.2,
    "contains": 0.0
@@ -4065,9 +4065,9 @@
     "greatest antisemite of his time",
     "the greatest antisemite of his time,"
    ],
-   "answer": "Sasse proclaimed Luther to be the \"Luther of the Rings\" and \"Luther of the Rings\"",
+   "answer": "Sasse proclaimed Luther to be the \"Luther of the Savage\" and \"Luther of the Savage\" in the 15th century.",
    "exact": 0.0,
-   "f1": 0.11764705882352941,
+   "f1": 0.1,
    "contains": 0.0
   },
   {
@@ -4093,7 +4093,7 @@
     "through the wilderness of the Maine district and down the Chaudi\u00e8re River to attack the city of Quebec",
     "wilderness of the Maine district and down the Chaudi\u00e8re River"
    ],
-   "answer": "Shirley was a British expedition that took place in the 17th century.  The expedition was a British expedition that took place in the 17th century.  The expedition was a British expedition that took",
+   "answer": "Shirley was a British expedition that took place in the 17th century.  The expedition was a British expedition that took place in 1752.  The expedition was a British expedition that took place",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -4129,7 +4129,7 @@
    "references": [
     "Spain"
    ],
-   "answer": "The Revolutionary War was a time of great change in Florida. The war was a time of great change in Florida, and the United States was a time of great change in Florida.",
+   "answer": "The Revolutionary War was a time of great change in Florida. The war was a time of great change in Florida, and the United States was a time of great change in Florida. The war was a time of great change in Florida,",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -4215,7 +4215,7 @@
     "operators",
     "quantized"
    ],
-   "answer": "The most common measurement for Schrodinger equations is the \"S\" or \"S\" value. The \"S\" value is the sum of the values of the two values of the two values of the two values of the two",
+   "answer": "The most common measurement for Schrodinger equations is the \"S\" or \"S\" value. The S is the sum of the values of the two values of the two values of the two values of the two values of the",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -4302,7 +4302,7 @@
    "references": [
     "1894"
    ],
-   "answer": "The question of whether Tesla turn his attention to invisible radiant energy is a complex and complex topic that has been debated by many scientists and scientists for centuries. However, it is important to note that Tesla turn",
+   "answer": "Despite the fact that Tesla turn his attention to invisible radiant energy, Tesla has been able to understand the world and its history. He has been able to understand the world and its history, and he has",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -4330,9 +4330,9 @@
     "the European Court",
     "the European Court of Justice"
    ],
-   "answer": "European Union Law (EU) was established in 1945 by the United States Congress. The EU was established in 1945 and was the first European Union law to be established in 1945.",
+   "answer": "European Union Law (EU) was developed by the United States of America in the 1970s. The EU was developed by the United States of America in the 1970s. The EU was developed by",
    "exact": 0.0,
-   "f1": 0.06666666666666667,
+   "f1": 0.12903225806451613,
    "contains": 0.0
   },
   {
@@ -4392,9 +4392,9 @@
    "references": [
     "Manakin Town"
    ],
-   "answer": "The Huguenots were a small town in the Huguenots that was founded in 1620. They were a small town that was built in the year 1620. They were a small town that",
+   "answer": "The Huguenots were a small town in the Huguenots, located in the south of the Huguenots, and were a popular destination for the Huguenots. The Hugu",
    "exact": 0.0,
-   "f1": 0.07142857142857144,
+   "f1": 0.09999999999999999,
    "contains": 0.0
   },
   {
@@ -4522,7 +4522,7 @@
    "references": [
     "Ogedei"
    ],
-   "answer": "Kaidu was born on 4th March 1945. He was a member of the British Empire and was a member of the British Empire. He was a member of the British Empire and was a member of the British Empire.",
+   "answer": "Kaidu was born in 1945. He was a British born in 1945. He was a British born in 1945. He was a British born in 1945.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -4534,7 +4534,7 @@
    "references": [
     "black caiman"
    ],
-   "answer": "The Amazon rainforest is a species of amphibian, which is a species of amphibian. The Amazon rainforest is a species of amphibian, which is a species of amphibian.",
+   "answer": "The Amazon rainforest is a species of amphibian, a species of amphibian, and a species of amphibian. The Amazon rainforest is a species of amphibian, a species of",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -4672,7 +4672,7 @@
    "references": [
     "Afranji"
    ],
-   "answer": "The name Norman castle is a famous example of the Norman castle. It was built in 1622 by the French and the Normans. It was built in 1622 by the French and",
+   "answer": "The name Norman castle is a small town in the United States of America. It is located in the United States of America. It is located in the United States of America. It is located in the United States of America.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -4710,7 +4710,7 @@
     "influential",
     "very influential"
    ],
-   "answer": "An enthusiastic teacher is a student who is not a student, but a student who is not a student. They are not a student, but a student who is not a student. They are not a student, but a",
+   "answer": "An enthusiastic teacher is a student who is not a student, but a student who is not a student. They are not a student, but a student who is not a student. They are a student who is not a",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -4850,9 +4850,9 @@
     "the A1",
     "the A1 (Gateshead Newcastle Western Bypass)"
    ],
-   "answer": "The Newcastle road stretches from Edinburgh to London. The stretches from Edinburgh to London are iconic and the most popular are the iconic Newcastle.",
+   "answer": "The Newcastle road stretches from Edinburgh to London, and the London road stretches from Edinburgh to London.",
    "exact": 0.0,
-   "f1": 0.08000000000000002,
+   "f1": 0.1,
    "contains": 0.0
   },
   {
@@ -4862,7 +4862,7 @@
    "references": [
     "physically strike him"
    ],
-   "answer": "The particle was a small, lightweight, and fast-paced, and it was designed to be a powerful and efficient way to communicate with other users. It was designed to be a powerful and efficient way to communicate with other users,",
+   "answer": "The particle was a small, lightweight, and fast-paced, and it was designed to be a powerful and efficient way to control the speed of light. It was designed to be a powerful and efficient way to control the speed of",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -4887,9 +4887,9 @@
     "accidental introduction of Beroe",
     "introduction of Beroe"
    ],
-   "answer": "The Black Sea was a large, highly populated, and highly populated region in the United States. It was a large, diverse and diverse region that was home to many different types of mnemiopsis. The region was",
+   "answer": "The Black Sea was a large, highly populated, and highly populated region in the United States. It was a large, diverse and diverse region, with many diverse and diverse cultures. The Black Sea was a diverse and diverse region,",
    "exact": 0.0,
-   "f1": 0.0588235294117647,
+   "f1": 0.0,
    "contains": 0.0
   },
   {
@@ -4964,7 +4964,7 @@
    "references": [
     "gold"
    ],
-   "answer": "The color of Super Bowl 50 is blue, green, green, blue, and blue.",
+   "answer": "The color of Super Bowl 50 is a color of a color of a color of a color of a color of a color of a color of a color of a color of a color of a color of a color of a color",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -4990,9 +4990,9 @@
     "27%",
     "27% ownership stake"
    ],
-   "answer": "Disney reached an agreement to buy what percentage stake in Hulu.",
+   "answer": "Disney reached an agreement to buy what percentage of stake in Hulu.",
    "exact": 0.0,
-   "f1": 0.15384615384615383,
+   "f1": 0.14285714285714288,
    "contains": 0.0
   },
   {
@@ -5002,9 +5002,9 @@
    "references": [
     "the most rigorous, intense"
    ],
-   "answer": "There are many different ways to learn a language, but the most common way to learn is by using a combination of both.  The most common way to learn is by using a combination of both.  The most common way to learn is",
+   "answer": "There are many different ways to learn a language, but the most common way to learn is to use a language.  The most common way to learn is to use a language that is not native to the United States.  The most common",
    "exact": 0.0,
-   "f1": 0.05,
+   "f1": 0.05128205128205128,
    "contains": 0.0
   },
   {
@@ -5066,7 +5066,7 @@
     "a restaurant",
     "restaurant"
    ],
-   "answer": "The Weaving House is located on the site of The Weaving House in the city of New York. It is located on the site of the New York City Bridge, which is the largest city in the United States. The building is",
+   "answer": "The Weaving House is located on the site of The Weaving House in the city of New York. It is located in the city of New York City.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -5091,7 +5091,7 @@
     "Cornell",
     "strong rivalry against Cornell"
    ],
-   "answer": "The primary rival of the Harvard Crimson hockey team is the Harvard Crimson Hockey team.",
+   "answer": "The primary rival of the Harvard Crimson hockey team is the Hoover Dam.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -5387,9 +5387,9 @@
     "expulsion",
     "offer a higher quality of education"
    ],
-   "answer": "The power of private schools is not available to all public schools but is used to provide a safe and supportive environment for children and adults.",
+   "answer": "The power of private schools is not available to all public schools but is used to provide a wide range of educational experiences.  The power of private schools is used to provide a wide range of educational experiences, including:\n\n1. The ability",
    "exact": 0.0,
-   "f1": 0.06896551724137931,
+   "f1": 0.047619047619047616,
    "contains": 0.0
   },
   {
@@ -5400,7 +5400,7 @@
     "Colbert",
     "The Late Show with Stephen Colbert"
    ],
-   "answer": "The first comedy series of the 50's was \"The Best Song\" by the BBC. The first comedy series was \"The Best Song\" by the BBC.",
+   "answer": "The first comedy series of 50's was \"The Best Song of the Song of the Song of the Song of the Song of the Song of the Song of the Song of the S",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -5568,7 +5568,7 @@
    "references": [
     "1991"
    ],
-   "answer": "The gallery of Indian art opened in 2006.",
+   "answer": "The gallery of Indian art opened in 2001.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -5682,7 +5682,7 @@
    "references": [
     "life expectancy"
    ],
-   "answer": "The increase in the number of people who are in a state of high income earns a significant portion of the income that is earned from the state.",
+   "answer": "The increase in the number of people who are in a state of high income earns a significant increase in the number of people who are in a state of high income earns.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -5746,7 +5746,7 @@
     "a six membraned chloroplast",
     "six membraned chloroplast"
    ],
-   "answer": "Tertiary endosymbiosis of haptophyte chloroplasts is a complex process that involves the use of a combination of the following methods:\n\n1. The process of identifying and identifying the species of hapt",
+   "answer": "Tertiary endosymbiosis of haptophyte chloroplasts is a complex and complex process that requires a combination of several factors, including the following:\n\n1. The presence of a specific endosymbiosis,",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -5896,7 +5896,7 @@
    "references": [
     "1926"
    ],
-   "answer": "His talk about his thoughts on gender and his thoughts on gender.",
+   "answer": "His talk about his thoughts on gender.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -6036,7 +6036,7 @@
    "references": [
     "James Hutton"
    ],
-   "answer": "The first modern geologist to be considered a modern geologist is a geologist. He is known for his work in geology and geology, and his work has been considered the first modern geologist to be considered a modern geologist",
+   "answer": "The first modern geologist to be considered a modern geologist is a geologist. He is known for his work in geology and geology, and he is known for his work in geology and geology.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -6048,7 +6048,7 @@
    "references": [
     "Watt"
    ],
-   "answer": "The notion of a steam engine's duty is a question that has been debated by many historians and philosophers for centuries. The question of whether a steam engine's duty is a matter of debate and debate",
+   "answer": "The notion of a steam engine's duty is a question that has been debated by many historians and philosophers. The question of a steam engine's duty is a subject of debate and debate, and it",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -6061,9 +6061,9 @@
     "complexity",
     "complexity measure"
    ],
-   "answer": "Sure, here are some general predictions for general measure of general measure:\n\n1. Theorem: Theorem is a measure of the number of differential genes in a population, and the number of genes in a population",
+   "answer": "Sure, here are some general predictions for general measure of general measure:\n\n-",
    "exact": 0.0,
-   "f1": 0.0625,
+   "f1": 0.14285714285714285,
    "contains": 0.0
   },
   {
@@ -6162,7 +6162,7 @@
    "references": [
     "the Welsh"
    ],
-   "answer": "Ralph was the first person to be at war with the United States. He was the first person to be at war with the United States.",
+   "answer": "Ralph was the first person to be at war with the United States. He was the first person to be at war with the United States. He was the first person to be at war with the United States.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -6213,7 +6213,7 @@
    "references": [
     "five"
    ],
-   "answer": "The IPCC has been the subject of a lot of debate among scientists and scientists since the 2010s. The IPCC has been the subject of a lot of debate among scientists and scientists since the 2010s. The IP",
+   "answer": "The IPCC has been a global leader in the development of new technologies and technologies for the protection of the environment. The IPCC has been a global leader in the development of new technologies and technologies for the protection of the environment.",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -6329,9 +6329,9 @@
     "criminal investigations",
     "grant a consent search"
    ],
-   "answer": "The civil disobedience is a type of government that is designed to protect and protect people from harm. It is a type of government that is designed to protect people from harm and protect them from harm. It is a type of government",
+   "answer": "The civil disobedience is a type of government that is designed to protect and protect people from harm. It is a type of government that is designed to protect people from harm, such as death, damage, and death. It is",
    "exact": 0.0,
-   "f1": 0.11764705882352941,
+   "f1": 0.12244897959183675,
    "contains": 0.0
   },
   {
@@ -7259,7 +7259,7 @@
    "references": [
     "The Waters of Mars"
    ],
-   "answer": "\"The Doctor Dances\"",
+   "answer": "\"The Girl in the Fireplace\"",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -7448,7 +7448,7 @@
    "references": [
     "Jason Bourne"
    ],
-   "answer": "the Super Bowl",
+   "answer": "Declaration of the Pets and the debut trailer",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -7639,7 +7639,7 @@
    "references": [
     "2011"
    ],
-   "answer": "2009",
+   "answer": "2003",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -7977,7 +7977,7 @@
     "environmental factors",
     "environmental factors like light color and intensity"
    ],
-   "answer": "humans",
+   "answer": "humans are highly dynamic",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -8077,10 +8077,10 @@
     "Hashimoto's thyroiditis",
     "rheumatoid arthritis"
    ],
-   "answer": "Hashimoto's thyroiditis, rheumatoid arthritis, diabetes mellitus type 1, and systemic lupus erythematosus",
+   "answer": "Disorders of the immune system",
    "exact": 0.0,
-   "f1": 0.2857142857142857,
-   "contains": 1.0
+   "f1": 0.0,
+   "contains": 0.0
   },
   {
    "mode": "open",
@@ -8442,10 +8442,10 @@
     "arms",
     "history of arms"
    ],
-   "answer": "the history of arms",
-   "exact": 1.0,
-   "f1": 1.0,
-   "contains": 1.0
+   "answer": "a collection of works whose origin ranges in time from antiquity till the present epoch as well as one of the best collections of paintings in the country",
+   "exact": 0.0,
+   "f1": 0.07407407407407407,
+   "contains": 0.0
   },
   {
    "mode": "open",
@@ -8812,10 +8812,10 @@
    "references": [
     "English"
    ],
-   "answer": "Latin",
-   "exact": 0.0,
-   "f1": 0.0,
-   "contains": 0.0
+   "answer": "English",
+   "exact": 1.0,
+   "f1": 1.0,
+   "contains": 1.0
   },
   {
    "mode": "open",
@@ -9267,7 +9267,7 @@
    "references": [
     "The Bachelorette"
    ],
-   "answer": "The Bachelor",
+   "answer": "ABC Saturday mornings",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -9380,10 +9380,10 @@
     "fire",
     "the classical element fire"
    ],
-   "answer": "a gas",
-   "exact": 0.0,
-   "f1": 0.0,
-   "contains": 0.0
+   "answer": "a fire",
+   "exact": 1.0,
+   "f1": 1.0,
+   "contains": 1.0
   },
   {
    "mode": "open",
@@ -9828,10 +9828,10 @@
    "references": [
     "holy priesthood"
    ],
-   "answer": "the only source of divinely revealed knowledge from God",
-   "exact": 0.0,
-   "f1": 0.0,
-   "contains": 0.0
+   "answer": "a holy priesthood",
+   "exact": 1.0,
+   "f1": 1.0,
+   "contains": 1.0
   },
   {
    "mode": "open",
@@ -10177,7 +10177,7 @@
    "references": [
     "Nederrijn"
    ],
-   "answer": "the Rhine",
+   "answer": "Wijk",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -10320,7 +10320,7 @@
     "soluble components",
     "soluble components (molecules)"
    ],
-   "answer": "cellular",
+   "answer": "phagocytes",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -10650,7 +10650,7 @@
    "references": [
     "1894"
    ],
-   "answer": "he tried to photograph Mark Twain illuminated by a Geissler tube",
+   "answer": "hearted",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -11414,7 +11414,7 @@
     "a restaurant",
     "restaurant"
    ],
-   "answer": "the site of a weaving school from the late 16th century to about 1830",
+   "answer": "the water",
    "exact": 0.0,
    "f1": 0.0,
    "contains": 0.0
@@ -11865,10 +11865,10 @@
    "references": [
     "gauge bosons"
    ],
-   "answer": "the fundamental electroweak interaction",
-   "exact": 0.0,
-   "f1": 0.0,
-   "contains": 0.0
+   "answer": "gauge bosons",
+   "exact": 1.0,
+   "f1": 1.0,
+   "contains": 1.0
   },
   {
    "mode": "open",
@@ -12220,9 +12220,9 @@
     "orbit the Moon",
     "to orbit the Moon"
    ],
-   "answer": "display the D mission to the next mission in March 1969",
+   "answer": "D mission to the next mission in March 1969",
    "exact": 0.0,
-   "f1": 0.16666666666666666,
+   "f1": 0.18181818181818182,
    "contains": 0.0
   },
   {

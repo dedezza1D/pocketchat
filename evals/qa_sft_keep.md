@@ -4,14 +4,14 @@
 
 | Mode | Exact | F1 | Contains | Words per answer |
 |---|---|---|---|---|
-| closed book | 0.0% | 3.6% | 1.4% | 24.1 |
-| open book | 0.0% | 7.7% | 15.8% | 23.8 |
+| closed book | 0.0% | 3.7% | 1.6% | 24.2 |
+| open book | 0.0% | 7.7% | 16.6% | 23.8 |
 
 The first 20 questions in each mode:
 
 **closed · Q:** What was Tesla's brother's name?
 
-**A:** Tesla's brother's name was Tesla's brother's name
+**A:** Tesla's name was Tesla's brother's name
 
 *references: Dane · exact 0 · f1 0.00 · contains 0*
 
@@ -59,7 +59,7 @@ The first 20 questions in each mode:
 
 **closed · Q:** Who is largely considered the first United Methodist theologian?
 
-**A:** The first United Methodist theologian, who was born in 1542, was a Germanic philosopher who was known for his philosophical and philosophical ideas. He was a Germanic philosopher who
+**A:** Theologian, philosopher, philosopher, philosopher, philosopher, philosopher, philosopher, philosopher, philosopher, philosopher, philosopher, philosopher,
 
 *references: Albert C. Outler · exact 0 · f1 0.00 · contains 0*
 
@@ -83,7 +83,9 @@ The first 20 questions in each mode:
 
 **closed · Q:** What did Lindzen criticize about the Summary for Policymakers?
 
-**A:** The Summary for Policymakers was a popular book by Lindzen. It was written by Lindzen and published in 1969. It was published in 1969 and was published in 1969. It was published
+**A:** Lindzen criticized the Summary for Policymakers for the following reasons:
+
+1. The Economist: The Economist was a political scientist who was able to explain the economic policies of the United States and the economy. He
 
 *references: does not faithfully summarize the full WGI report / understates the uncertainty associated with climate models · exact 0 · f1 0.00 · contains 0*
 
@@ -107,7 +109,7 @@ The first 20 questions in each mode:
 
 **closed · Q:** Which army attacked and destroyed this colony?
 
-**A:** The British attacked the colony in 1942 and 1943.
+**A:** The British attacked the colony in 1942.
 
 *references: Spanish · exact 0 · f1 0.00 · contains 0*
 
@@ -123,7 +125,7 @@ The first 20 questions in each mode:
 
 **closed · Q:** Where were Luther's hymns included?
 
-**A:** Luther's hymns were written by the Germanic philosopher, Luther, who was a Germanic philosopher. Luther's hymns were written by the Germanic philosopher, L
+**A:** Luther's hymns were written in the 15th century, and were often used to refer to the 15th century, when he wrote the first book of the Bible.
 
 *references: early Lutheran hymnals / hymnals · exact 0 · f1 0.00 · contains 0*
 
@@ -298,7 +300,7 @@ Proponents: John Wesley
 
 **open · Q:** What theory best explains gravity?
 
-**A:** The theory that states that gravity is not a force, but rather a force, but rather a force, that is not a force. The gravitational force is the force that is being observed in the universe, and the gravit
+**A:** The theory that states that gravity is the theory that states that gravity is the result of gravity. The theory that states that gravity is the result of gravity, and the gravitational field is the result of gravity
 
 *references: general relativity · exact 0 · f1 0.00 · contains 0*
 

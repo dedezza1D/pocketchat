@@ -4,8 +4,8 @@
 
 | Mode | Exact | F1 | Contains | Words per answer |
 |---|---|---|---|---|
-| closed book | 0.0% | 3.5% | 0.6% | 23.8 |
-| open book | 20.2% | 28.0% | 24.6% | 3.3 |
+| closed book | 0.0% | 3.3% | 0.4% | 23.9 |
+| open book | 20.8% | 28.5% | 25.0% | 3.3 |
 
 The first 20 questions in each mode:
 
@@ -83,7 +83,7 @@ The first 20 questions in each mode:
 
 **closed · Q:** What did Lindzen criticize about the Summary for Policymakers?
 
-**A:** Lindzen criticized the Summary for Policymakers as a way to understand the nature of the issue. He also criticized the impact of the Summary on the issue, which was a popular topic in the 1980s
+**A:** Lindzen criticized the Summary for Policymakers as a way to understand the nature of the issue. He also criticized the impact of the Summary on the issue, which was a popular topic in the 1990s
 
 *references: does not faithfully summarize the full WGI report / understates the uncertainty associated with climate models · exact 0 · f1 0.00 · contains 0*
 
@@ -123,13 +123,7 @@ The first 20 questions in each mode:
 
 **closed · Q:** Where were Luther's hymns included?
 
-**A:** Luther's hymns included: 
-
-- The Lord of the Rings: 
-- The Lord of the Rings: 
-- The Lord of the Rings: 
-- The Lord of the Rings: 
--
+**A:** Luther's hymns were written in the 15th century, and were often used as a reference to the work of the Germanic people. The hymns were often used as a reference to the work of the German
 
 *references: early Lutheran hymnals / hymnals · exact 0 · f1 0.00 · contains 0*
 
@@ -137,7 +131,7 @@ The first 20 questions in each mode:
 
 **closed · Q:** What theory best explains gravity?
 
-**A:** Gravity is a theory that states that the gravitational force between two objects is the same, and that gravity is the same.
+**A:** Gravity is a theory that states that the gravitational force between the two objects is the same, and that gravity is the same.
 
 *references: general relativity · exact 0 · f1 0.00 · contains 0*
 
@@ -153,7 +147,7 @@ The first 20 questions in each mode:
 
 **closed · Q:** What well-known archeologist believed the Amazon didn't have many inhabitants?
 
-**A:** The Amazon was a small, archeological site in the 17th century. It was a popular spot for archaeologists and archaeologists. It was a popular spot for archaeologists and archaeologists, and it was a popular spot
+**A:** The Amazon was a small, archeological site in the 17th century. It was a popular spot for archaeological research and archaeology. It was also a popular spot for archaeological research and archaeology.
 
 *references: Betty Meggers · exact 0 · f1 0.00 · contains 0*
 
