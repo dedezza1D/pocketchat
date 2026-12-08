@@ -1,0 +1,518 @@
+{
+ "conditions": {
+  "device": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "threads": 2,
+  "torch": "2.11.0+cu128",
+  "dtype": "float32"
+ },
+ "settings": {
+  "ckpt": "checkpoints/sft_reinit.pt",
+  "seed": 1337,
+  "questions": 30,
+  "sampling": "as in chat.py and eval_chat.py: temperature 0.7, top-p 0.9, repetition penalty 1.1, up to 200 new tokens"
+ },
+ "without_cache": {
+  "median": {
+   "tokens": 76.5,
+   "client_first_ms": 28.4,
+   "client_total_ms": 4977.9,
+   "server_first_ms": 26.7,
+   "server_total_ms": 4975.8
+  },
+  "empty_replies": 0,
+  "replies": [
+   {
+    "question": "What is the water cycle?",
+    "tokens": 69,
+    "server_first_ms": 10.7,
+    "server_total_ms": 3137.3,
+    "client_first_ms": 11.8,
+    "client_total_ms": 3138.5
+   },
+   {
+    "question": "Explain photosynthesis in simple terms.",
+    "tokens": 150,
+    "server_first_ms": 32.3,
+    "server_total_ms": 16306.3,
+    "client_first_ms": 34.2,
+    "client_total_ms": 16308.2
+   },
+   {
+    "question": "What is the capital of France?",
+    "tokens": 40,
+    "server_first_ms": 28.4,
+    "server_total_ms": 2084.3,
+    "client_first_ms": 30.4,
+    "client_total_ms": 2086.2
+   },
+   {
+    "question": "Give me three tips to sleep better.",
+    "tokens": 74,
+    "server_first_ms": 44.9,
+    "server_total_ms": 5150.6,
+    "client_first_ms": 47.3,
+    "client_total_ms": 5153.1
+   },
+   {
+    "question": "What is a black hole?",
+    "tokens": 14,
+    "server_first_ms": 27.4,
+    "server_total_ms": 487.6,
+    "client_first_ms": 29.7,
+    "client_total_ms": 489.8
+   },
+   {
+    "question": "How do vaccines work?",
+    "tokens": 129,
+    "server_first_ms": 26.3,
+    "server_total_ms": 11491.3,
+    "client_first_ms": 28.0,
+    "client_total_ms": 11493.0
+   },
+   {
+    "question": "Write a short poem about the ocean.",
+    "tokens": 135,
+    "server_first_ms": 27.6,
+    "server_total_ms": 12333.3,
+    "client_first_ms": 29.3,
+    "client_total_ms": 12335.2
+   },
+   {
+    "question": "What is the difference between weather and climate?",
+    "tokens": 151,
+    "server_first_ms": 29.9,
+    "server_total_ms": 13640.9,
+    "client_first_ms": 32.0,
+    "client_total_ms": 13643.0
+   },
+   {
+    "question": "Why is the sky blue?",
+    "tokens": 62,
+    "server_first_ms": 30.6,
+    "server_total_ms": 3132.0,
+    "client_first_ms": 32.4,
+    "client_total_ms": 3133.9
+   },
+   {
+    "question": "How can I improve my writing skills?",
+    "tokens": 200,
+    "server_first_ms": 23.6,
+    "server_total_ms": 21417.0,
+    "client_first_ms": 25.3,
+    "client_total_ms": 21418.8
+   },
+   {
+    "question": "What causes earthquakes?",
+    "tokens": 52,
+    "server_first_ms": 22.6,
+    "server_total_ms": 2224.9,
+    "client_first_ms": 24.1,
+    "client_total_ms": 2226.5
+   },
+   {
+    "question": "Summarize the benefits of regular exercise.",
+    "tokens": 120,
+    "server_first_ms": 29.6,
+    "server_total_ms": 9109.4,
+    "client_first_ms": 31.4,
+    "client_total_ms": 9111.3
+   },
+   {
+    "question": "What is machine learning?",
+    "tokens": 76,
+    "server_first_ms": 22.7,
+    "server_total_ms": 4017.6,
+    "client_first_ms": 24.6,
+    "client_total_ms": 4019.4
+   },
+   {
+    "question": "How does a computer store information?",
+    "tokens": 14,
+    "server_first_ms": 29.9,
+    "server_total_ms": 605.7,
+    "client_first_ms": 31.7,
+    "client_total_ms": 607.5
+   },
+   {
+    "question": "What should I pack for a trip to the mountains?",
+    "tokens": 24,
+    "server_first_ms": 26.6,
+    "server_total_ms": 911.4,
+    "client_first_ms": 28.5,
+    "client_total_ms": 913.3
+   },
+   {
+    "question": "Explain what inflation is.",
+    "tokens": 116,
+    "server_first_ms": 23.4,
+    "server_total_ms": 8292.5,
+    "client_first_ms": 25.2,
+    "client_total_ms": 8294.1
+   },
+   {
+    "question": "What are the planets in the solar system?",
+    "tokens": 42,
+    "server_first_ms": 25.7,
+    "server_total_ms": 2114.2,
+    "client_first_ms": 27.2,
+    "client_total_ms": 2115.8
+   },
+   {
+    "question": "How do I make a cup of tea?",
+    "tokens": 85,
+    "server_first_ms": 31.7,
+    "server_total_ms": 5736.8,
+    "client_first_ms": 33.8,
+    "client_total_ms": 5738.6
+   },
+   {
+    "question": "What is democracy?",
+    "tokens": 185,
+    "server_first_ms": 21.3,
+    "server_total_ms": 20335.7,
+    "client_first_ms": 23.1,
+    "client_total_ms": 20337.6
+   },
+   {
+    "question": "Give me a few ideas for a birthday party.",
+    "tokens": 21,
+    "server_first_ms": 27.5,
+    "server_total_ms": 802.1,
+    "client_first_ms": 29.0,
+    "client_total_ms": 803.7
+   },
+   {
+    "question": "Why do leaves change color in autumn?",
+    "tokens": 140,
+    "server_first_ms": 24.7,
+    "server_total_ms": 12464.0,
+    "client_first_ms": 26.2,
+    "client_total_ms": 12465.5
+   },
+   {
+    "question": "What is the role of the heart in the human body?",
+    "tokens": 61,
+    "server_first_ms": 26.8,
+    "server_total_ms": 4274.5,
+    "client_first_ms": 28.4,
+    "client_total_ms": 4276.1
+   },
+   {
+    "question": "How do bees make honey?",
+    "tokens": 146,
+    "server_first_ms": 28.5,
+    "server_total_ms": 14590.4,
+    "client_first_ms": 30.3,
+    "client_total_ms": 14592.2
+   },
+   {
+    "question": "What is a good way to learn a new language?",
+    "tokens": 75,
+    "server_first_ms": 40.1,
+    "server_total_ms": 4720.3,
+    "client_first_ms": 42.0,
+    "client_total_ms": 4722.1
+   },
+   {
+    "question": "Explain the difference between a virus and bacteria.",
+    "tokens": 77,
+    "server_first_ms": 26.6,
+    "server_total_ms": 4801.0,
+    "client_first_ms": 28.4,
+    "client_total_ms": 4802.7
+   },
+   {
+    "question": "What is renewable energy?",
+    "tokens": 59,
+    "server_first_ms": 24.7,
+    "server_total_ms": 3334.4,
+    "client_first_ms": 26.3,
+    "client_total_ms": 3336.1
+   },
+   {
+    "question": "How does the internet work?",
+    "tokens": 133,
+    "server_first_ms": 23.2,
+    "server_total_ms": 11471.2,
+    "client_first_ms": 25.1,
+    "client_total_ms": 11473.1
+   },
+   {
+    "question": "What were the main causes of World War I?",
+    "tokens": 66,
+    "server_first_ms": 25.3,
+    "server_total_ms": 3493.5,
+    "client_first_ms": 27.2,
+    "client_total_ms": 3495.2
+   },
+   {
+    "question": "Recommend a healthy breakfast.",
+    "tokens": 93,
+    "server_first_ms": 28.6,
+    "server_total_ms": 6527.5,
+    "client_first_ms": 30.2,
+    "client_total_ms": 6529.1
+   },
+   {
+    "question": "What is the Pythagorean theorem?",
+    "tokens": 200,
+    "server_first_ms": 26.3,
+    "server_total_ms": 23141.2,
+    "client_first_ms": 28.3,
+    "client_total_ms": 23142.8
+   }
+  ]
+ },
+ "with_cache": {
+  "median": {
+   "tokens": 76.5,
+   "client_first_ms": 33.2,
+   "client_total_ms": 1505.8,
+   "server_first_ms": 31.3,
+   "server_total_ms": 1504.1
+  },
+  "empty_replies": 0,
+  "replies": [
+   {
+    "question": "What is the water cycle?",
+    "tokens": 69,
+    "server_first_ms": 24.3,
+    "server_total_ms": 1166.8,
+    "client_first_ms": 26.2,
+    "client_total_ms": 1168.6
+   },
+   {
+    "question": "Explain photosynthesis in simple terms.",
+    "tokens": 150,
+    "server_first_ms": 36.9,
+    "server_total_ms": 2776.3,
+    "client_first_ms": 38.4,
+    "client_total_ms": 2777.9
+   },
+   {
+    "question": "What is the capital of France?",
+    "tokens": 40,
+    "server_first_ms": 26.1,
+    "server_total_ms": 723.6,
+    "client_first_ms": 27.7,
+    "client_total_ms": 725.3
+   },
+   {
+    "question": "Give me three tips to sleep better.",
+    "tokens": 74,
+    "server_first_ms": 35.5,
+    "server_total_ms": 1369.0,
+    "client_first_ms": 37.1,
+    "client_total_ms": 1370.8
+   },
+   {
+    "question": "What is a black hole?",
+    "tokens": 14,
+    "server_first_ms": 26.6,
+    "server_total_ms": 273.4,
+    "client_first_ms": 28.3,
+    "client_total_ms": 275.0
+   },
+   {
+    "question": "How do vaccines work?",
+    "tokens": 129,
+    "server_first_ms": 31.3,
+    "server_total_ms": 2252.7,
+    "client_first_ms": 33.0,
+    "client_total_ms": 2254.4
+   },
+   {
+    "question": "Write a short poem about the ocean.",
+    "tokens": 135,
+    "server_first_ms": 27.2,
+    "server_total_ms": 2093.5,
+    "client_first_ms": 29.0,
+    "client_total_ms": 2095.3
+   },
+   {
+    "question": "What is the difference between weather and climate?",
+    "tokens": 151,
+    "server_first_ms": 26.3,
+    "server_total_ms": 2641.9,
+    "client_first_ms": 27.9,
+    "client_total_ms": 2643.4
+   },
+   {
+    "question": "Why is the sky blue?",
+    "tokens": 62,
+    "server_first_ms": 24.5,
+    "server_total_ms": 977.7,
+    "client_first_ms": 26.1,
+    "client_total_ms": 979.3
+   },
+   {
+    "question": "How can I improve my writing skills?",
+    "tokens": 200,
+    "server_first_ms": 27.3,
+    "server_total_ms": 3184.6,
+    "client_first_ms": 28.9,
+    "client_total_ms": 3186.1
+   },
+   {
+    "question": "What causes earthquakes?",
+    "tokens": 52,
+    "server_first_ms": 25.8,
+    "server_total_ms": 826.5,
+    "client_first_ms": 27.3,
+    "client_total_ms": 828.0
+   },
+   {
+    "question": "Summarize the benefits of regular exercise.",
+    "tokens": 120,
+    "server_first_ms": 27.5,
+    "server_total_ms": 1874.2,
+    "client_first_ms": 29.2,
+    "client_total_ms": 1875.9
+   },
+   {
+    "question": "What is machine learning?",
+    "tokens": 76,
+    "server_first_ms": 24.4,
+    "server_total_ms": 1207.5,
+    "client_first_ms": 26.1,
+    "client_total_ms": 1209.3
+   },
+   {
+    "question": "How does a computer store information?",
+    "tokens": 14,
+    "server_first_ms": 31.9,
+    "server_total_ms": 313.7,
+    "client_first_ms": 33.6,
+    "client_total_ms": 315.4
+   },
+   {
+    "question": "What should I pack for a trip to the mountains?",
+    "tokens": 24,
+    "server_first_ms": 42.8,
+    "server_total_ms": 570.0,
+    "client_first_ms": 44.6,
+    "client_total_ms": 571.8
+   },
+   {
+    "question": "Explain what inflation is.",
+    "tokens": 116,
+    "server_first_ms": 35.4,
+    "server_total_ms": 2588.7,
+    "client_first_ms": 37.7,
+    "client_total_ms": 2590.8
+   },
+   {
+    "question": "What are the planets in the solar system?",
+    "tokens": 42,
+    "server_first_ms": 35.0,
+    "server_total_ms": 962.8,
+    "client_first_ms": 36.9,
+    "client_total_ms": 964.7
+   },
+   {
+    "question": "How do I make a cup of tea?",
+    "tokens": 85,
+    "server_first_ms": 34.8,
+    "server_total_ms": 1749.7,
+    "client_first_ms": 37.0,
+    "client_total_ms": 1751.5
+   },
+   {
+    "question": "What is democracy?",
+    "tokens": 185,
+    "server_first_ms": 29.9,
+    "server_total_ms": 3986.2,
+    "client_first_ms": 32.1,
+    "client_total_ms": 3988.3
+   },
+   {
+    "question": "Give me a few ideas for a birthday party.",
+    "tokens": 21,
+    "server_first_ms": 35.3,
+    "server_total_ms": 443.2,
+    "client_first_ms": 37.3,
+    "client_total_ms": 445.3
+   },
+   {
+    "question": "Why do leaves change color in autumn?",
+    "tokens": 140,
+    "server_first_ms": 31.7,
+    "server_total_ms": 3018.4,
+    "client_first_ms": 33.7,
+    "client_total_ms": 3020.4
+   },
+   {
+    "question": "What is the role of the heart in the human body?",
+    "tokens": 61,
+    "server_first_ms": 30.3,
+    "server_total_ms": 1113.9,
+    "client_first_ms": 32.0,
+    "client_total_ms": 1115.4
+   },
+   {
+    "question": "How do bees make honey?",
+    "tokens": 146,
+    "server_first_ms": 29.7,
+    "server_total_ms": 2845.2,
+    "client_first_ms": 31.7,
+    "client_total_ms": 2847.2
+   },
+   {
+    "question": "What is a good way to learn a new language?",
+    "tokens": 75,
+    "server_first_ms": 34.3,
+    "server_total_ms": 1427.7,
+    "client_first_ms": 36.0,
+    "client_total_ms": 1429.4
+   },
+   {
+    "question": "Explain the difference between a virus and bacteria.",
+    "tokens": 77,
+    "server_first_ms": 29.5,
+    "server_total_ms": 1580.5,
+    "client_first_ms": 31.3,
+    "client_total_ms": 1582.1
+   },
+   {
+    "question": "What is renewable energy?",
+    "tokens": 59,
+    "server_first_ms": 33.0,
+    "server_total_ms": 1427.5,
+    "client_first_ms": 34.7,
+    "client_total_ms": 1429.2
+   },
+   {
+    "question": "How does the internet work?",
+    "tokens": 133,
+    "server_first_ms": 31.3,
+    "server_total_ms": 2275.3,
+    "client_first_ms": 33.5,
+    "client_total_ms": 2277.3
+   },
+   {
+    "question": "What were the main causes of World War I?",
+    "tokens": 66,
+    "server_first_ms": 35.1,
+    "server_total_ms": 1231.7,
+    "client_first_ms": 36.7,
+    "client_total_ms": 1233.1
+   },
+   {
+    "question": "Recommend a healthy breakfast.",
+    "tokens": 93,
+    "server_first_ms": 38.4,
+    "server_total_ms": 1920.0,
+    "client_first_ms": 47.0,
+    "client_total_ms": 1928.3
+   },
+   {
+    "question": "What is the Pythagorean theorem?",
+    "tokens": 200,
+    "server_first_ms": 34.8,
+    "server_total_ms": 3757.7,
+    "client_first_ms": 36.7,
+    "client_total_ms": 3759.6
+   }
+  ]
+ }
+}
