@@ -59,6 +59,25 @@ def apply_rope(x: torch.Tensor, cos: torch.Tensor, sin: torch.Tensor) -> torch.T
     return rotated.flatten(-2)
 
 
+class KVCache:
+    """Keys and values of the tokens already read, per layer, so the next token is computed alone."""
+
+    def __init__(self, cfg: GPTConfig):
+        self.n_layer, self.seq_len = cfg.n_layer, cfg.seq_len
+        self.k = self.v = None
+        self.length = 0
+
+    def update(self, layer: int, k: torch.Tensor, v: torch.Tensor) -> tuple[torch.Tensor, torch.Tensor]:
+        if self.k is None:
+            b, h, _, d = k.shape
+            self.k = k.new_zeros((self.n_layer, b, h, self.seq_len, d))
+            self.v = v.new_zeros((self.n_layer, b, h, self.seq_len, d))
+        end = self.length + k.shape[2]
+        self.k[layer, :, :, self.length : end] = k
+        self.v[layer, :, :, self.length : end] = v
+        return self.k[layer, :, :, :end], self.v[layer, :, :, :end]
+
+
 class CausalSelfAttention(nn.Module):
     def __init__(self, cfg: GPTConfig):
         super().__init__()
@@ -69,7 +88,7 @@ class CausalSelfAttention(nn.Module):
         self.proj = nn.Linear(cfg.n_embd, cfg.n_embd, bias=False)
         self.dropout = cfg.dropout
 
-    def forward(self, x: torch.Tensor, cos: torch.Tensor, sin: torch.Tensor) -> torch.Tensor:
+    def forward(self, x, cos, sin, cache: KVCache | None = None, layer: int = 0) -> torch.Tensor:
         b, t, c = x.shape
         q, k, v = self.qkv(x).split(c, dim=2)
         # (B, T, C) -> (B, H, T, D)
@@ -77,9 +96,11 @@ class CausalSelfAttention(nn.Module):
         k = k.view(b, t, self.n_head, self.head_dim).transpose(1, 2)
         v = v.view(b, t, self.n_head, self.head_dim).transpose(1, 2)
         q, k = apply_rope(q, cos, sin), apply_rope(k, cos, sin)
+        if cache is not None:
+            k, v = cache.update(layer, k, v)
         # softmax(q·kᵀ / sqrt(D)) · v with a causal mask; PyTorch picks a fused kernel
         y = F.scaled_dot_product_attention(
-            q, k, v, is_causal=True, dropout_p=self.dropout if self.training else 0.0
+            q, k, v, is_causal=t > 1, dropout_p=self.dropout if self.training else 0.0
         )
         y = y.transpose(1, 2).contiguous().view(b, t, c)
         return self.proj(y)
@@ -106,8 +127,8 @@ class Block(nn.Module):
         self.mlp = SwiGLU(cfg)
         self.drop = nn.Dropout(cfg.dropout)
 
-    def forward(self, x, cos, sin):
-        x = x + self.drop(self.attn(self.norm1(x), cos, sin))
+    def forward(self, x, cos, sin, cache=None, layer=0):
+        x = x + self.drop(self.attn(self.norm1(x), cos, sin, cache, layer))
         x = x + self.drop(self.mlp(self.norm2(x)))
         return x
 
@@ -140,13 +161,20 @@ class GPT(nn.Module):
     def num_params(self) -> int:
         return sum(p.numel() for p in self.parameters())
 
-    def forward(self, idx: torch.Tensor, targets: torch.Tensor | None = None, ignore_index: int = -100):
+    def forward(self, idx: torch.Tensor, targets: torch.Tensor | None = None, ignore_index: int = -100,
+                cache: KVCache | None = None):
         t = idx.shape[1]
-        if t > self.cfg.seq_len:
-            raise ValueError(f"sequence of {t} tokens exceeds seq_len={self.cfg.seq_len}")
+        start = 0 if cache is None else cache.length
+        if start + t > self.cfg.seq_len:
+            raise ValueError(f"sequence of {start + t} tokens exceeds seq_len={self.cfg.seq_len}")
+        if start and t > 1:
+            raise ValueError("a cache that already holds tokens takes one new token at a time")
         x = self.tok_emb(idx)
-        for block in self.blocks:
-            x = block(x, self.rope_cos, self.rope_sin)
+        cos, sin = self.rope_cos[start : start + t], self.rope_sin[start : start + t]
+        for i, block in enumerate(self.blocks):
+            x = block(x, cos, sin, cache, i)
+        if cache is not None:
+            cache.length += t
         logits = self.head(self.norm(x))
         loss = None
         if targets is not None:
@@ -166,6 +194,7 @@ class GPT(nn.Module):
         top_p: float | None = None,
         repetition_penalty: float = 1.0,
         generator: torch.Generator | None = None,
+        use_cache: bool = False,
     ) -> torch.Tensor:
         """Sample one sequence (batch size 1) token by token.
 
@@ -173,10 +202,38 @@ class GPT(nn.Module):
         (positive scores are divided by it, negative ones multiplied), which reduces loops.
         top_p keeps the smallest set of tokens whose probabilities add up to top_p.
         """
+        new = list(self.stream(idx, max_new_tokens, temperature, top_k, stop_ids, top_p, repetition_penalty,
+                               generator, use_cache))
+        return torch.cat([idx, *new], dim=1)
+
+    @torch.no_grad()
+    def stream(
+        self,
+        idx: torch.Tensor,
+        max_new_tokens: int,
+        temperature: float = 0.8,
+        top_k: int | None = 50,
+        stop_ids: set[int] | None = None,
+        top_p: float | None = None,
+        repetition_penalty: float = 1.0,
+        generator: torch.Generator | None = None,
+        use_cache: bool = False,
+    ):
+        """Yield each new token, a (1, 1) tensor, as soon as it is chosen; generate() collects them.
+
+        With use_cache each step runs one token through the model. Once the window is full the cache is refilled
+        from the last seq_len tokens, the same tokens the uncached path reads.
+        """
+        cache = KVCache(self.cfg) if use_cache else None
         start = idx.shape[1]
         for _ in range(max_new_tokens):
-            context = idx[:, -self.cfg.seq_len :]
-            logits, _ = self(context)
+            if cache is None:
+                logits, _ = self(idx[:, -self.cfg.seq_len :])
+            elif cache.length in (0, self.cfg.seq_len):
+                cache.length = 0
+                logits, _ = self(idx[:, -self.cfg.seq_len :], cache=cache)
+            else:
+                logits, _ = self(idx[:, -1:], cache=cache)
             logits = logits[:, -1, :].float()
             if repetition_penalty != 1.0 and idx.shape[1] > start:
                 seen = idx[:, start:].unique()
@@ -199,6 +256,6 @@ class GPT(nn.Module):
             else:
                 next_id = torch.multinomial(probs, num_samples=1, generator=generator)
             idx = torch.cat((idx, next_id), dim=1)
+            yield next_id
             if stop_ids and next_id.item() in stop_ids:
                 break
-        return idx
