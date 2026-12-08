@@ -1,0 +1,303 @@
+{
+ "run": "evals/qa_sft_read_bm25.json",
+ "settings": {
+  "n": 500,
+  "seed": 0,
+  "max_new": 48,
+  "format": "chat",
+  "decoding": "greedy",
+  "squad_revision": "7b6d24c440a36b6815f21b70d25016731768db1f",
+  "retrieval": {
+   "method": "bm25",
+   "k1": 1.5,
+   "b": 0.75,
+   "paragraphs": 2067
+  }
+ },
+ "scores": {
+  "closed": {
+   "exact": 0.0,
+   "f1": 3.3,
+   "contains": 0.4,
+   "words": 23.9,
+   "n": 500
+  },
+  "open": {
+   "exact": 20.8,
+   "f1": 28.5,
+   "contains": 25.0,
+   "words": 3.3,
+   "n": 500
+  },
+  "retrieved": {
+   "exact": 15.0,
+   "f1": 21.8,
+   "contains": 18.6,
+   "words": 3.6,
+   "n": 500
+  }
+ },
+ "retrieval": {
+  "paragraphs": 2067,
+  "top1": 73.4,
+  "top3": 86.2,
+  "top5": 89.2,
+  "cut": 3,
+  "right_paragraph": {
+   "n": 367,
+   "exact": 19.9,
+   "same_answer_as_open_book": 367
+  },
+  "wrong_paragraph": {
+   "n": 133,
+   "exact": 1.5,
+   "exact_count": 2
+  },
+  "lost_points": 5.8
+ },
+ "confidence": {
+  "closed": [
+   {
+    "from": 0.0,
+    "to": 10.0,
+    "n": 499,
+    "exact": 0.0
+   },
+   {
+    "from": 10.0,
+    "to": 30.0,
+    "n": 1,
+    "exact": 0.0
+   },
+   {
+    "from": 30.0,
+    "to": 50.0,
+    "n": 0,
+    "exact": null
+   },
+   {
+    "from": 50.0,
+    "to": 70.0,
+    "n": 0,
+    "exact": null
+   },
+   {
+    "from": 70.0,
+    "to": 90.0,
+    "n": 0,
+    "exact": null
+   },
+   {
+    "from": 90.0,
+    "to": 100.0,
+    "n": 0,
+    "exact": null
+   }
+  ],
+  "open": [
+   {
+    "from": 0.0,
+    "to": 10.0,
+    "n": 298,
+    "exact": 8.1
+   },
+   {
+    "from": 10.0,
+    "to": 30.0,
+    "n": 115,
+    "exact": 24.3
+   },
+   {
+    "from": 30.0,
+    "to": 50.0,
+    "n": 36,
+    "exact": 47.2
+   },
+   {
+    "from": 50.0,
+    "to": 70.0,
+    "n": 32,
+    "exact": 62.5
+   },
+   {
+    "from": 70.0,
+    "to": 90.0,
+    "n": 12,
+    "exact": 75.0
+   },
+   {
+    "from": 90.0,
+    "to": 100.0,
+    "n": 7,
+    "exact": 85.7
+   }
+  ],
+  "retrieved": [
+   {
+    "from": 0.0,
+    "to": 10.0,
+    "n": 306,
+    "exact": 5.2
+   },
+   {
+    "from": 10.0,
+    "to": 30.0,
+    "n": 110,
+    "exact": 17.3
+   },
+   {
+    "from": 30.0,
+    "to": 50.0,
+    "n": 40,
+    "exact": 37.5
+   },
+   {
+    "from": 50.0,
+    "to": 70.0,
+    "n": 32,
+    "exact": 53.1
+   },
+   {
+    "from": 70.0,
+    "to": 90.0,
+    "n": 9,
+    "exact": 55.6
+   },
+   {
+    "from": 90.0,
+    "to": 100.0,
+    "n": 3,
+    "exact": 100.0
+   }
+  ]
+ },
+ "confidence_by_paragraph": {
+  "right": {
+   "n": 367,
+   "median": 0.058,
+   "at_least_50": 10.1
+  },
+  "wrong": {
+   "n": 133,
+   "median": 0.061,
+   "at_least_50": 5.3
+  }
+ },
+ "examples": {
+  "tesla_death": {
+   "question": "In what year did Tesla die? ",
+   "references": [
+    "1943"
+   ],
+   "open": {
+    "answer": "1943",
+    "exact": 1.0,
+    "confidence": 82.7
+   },
+   "retrieved": {
+    "answer": "1980",
+    "exact": 0.0,
+    "confidence": 4.6
+   },
+   "closed": {
+    "answer": "Tesla was born in 1972."
+   },
+   "rank_of_right_paragraph": 113,
+   "right_paragraph": {
+    "start": "Nikola Tesla (Serbian Cyrillic: Никола Тесла; 10 July 1856 – 7 January 1943) was a Serbian American inventor, electrical engineer, mechanical engineer, physicist, and futurist best known for his contributions to the design of the modern alternating current (AC) electricity supply system.",
+    "shared_words": [
+     "tesla"
+    ]
+   },
+   "first_paragraph": {
+    "start": "In an interview with newspaper editor Arthur Brisbane, Tesla said that he did not believe in telepathy, stating, \"Suppose I made up my mind to murder you,\" he said, \"In a second you would know it. Now, isn't that wonderful? By what process does the mind get at all this?\" In the same interview, Tesla",
+    "shared_words": [
+     "did",
+     "in",
+     "tesla",
+     "what"
+    ]
+   }
+  },
+  "abc_president": {
+   "question": "Who was the ABC Entertainment president in 1957?",
+   "references": [
+    "Ollie Treiz"
+   ],
+   "open": {
+    "answer": "Ollie Treiz",
+    "exact": 1.0,
+    "confidence": 67.9
+   },
+   "retrieved": {
+    "answer": "John B. Sias",
+    "exact": 0.0,
+    "confidence": 13.2
+   },
+   "closed": {
+    "answer": "The ABC Entertainment president was the ABC Entertainment president."
+   },
+   "rank_of_right_paragraph": 2,
+   "right_paragraph": {
+    "start": "It was not until the late 1950s that the ABC network became a serious contender to NBC and CBS, and this was in large part due to the diverse range of programming that met the expectations of the public, such as westerns and detective series. Despite an almost 500% increase in advertising revenues b",
+    "shared_words": [
+     "1957",
+     "abc",
+     "entertainment",
+     "in",
+     "president",
+     "the",
+     "was"
+    ]
+   },
+   "first_paragraph": {
+    "start": "The merger between ABC and Capital Cities received federal approval on September 5, 1985. After the ABC/Capital Cities merger was finalized on January 3, 1986, the combined company – which became known as Capital Cities/ABC, Inc. – added four television stations (WPVI-TV/Philadelphia, KTRK-TV/Housto",
+    "shared_words": [
+     "abc",
+     "entertainment",
+     "in",
+     "president",
+     "the",
+     "was",
+     "who"
+    ]
+   }
+  },
+  "normandy": {
+   "question": "In what country is Normandy located?",
+   "references": [
+    "France"
+   ],
+   "open": {
+    "answer": "France",
+    "exact": 1.0,
+    "confidence": 24.7
+   },
+   "retrieved": {
+    "answer": "Konwiktorska Street",
+    "exact": 0.0,
+    "confidence": 18.6
+   },
+   "closed": {
+    "answer": "Normandy is located in the United States of America."
+   },
+   "rank_of_right_paragraph": 42,
+   "right_paragraph": {
+    "start": "The Normans (Norman: Nourmands; French: Normands; Latin: Normanni) were the people who in the 10th and 11th centuries gave their name to Normandy, a region in France. They were descended from Norse (\"Norman\" comes from \"Norseman\") raiders and pirates from Denmark, Iceland and Norway who, under their",
+    "shared_words": [
+     "in",
+     "normandy"
+    ]
+   },
+   "first_paragraph": {
+    "start": "Their local rivals, Polonia Warsaw, have significantly fewer supporters, yet they managed to win Ekstraklasa Championship in 2000. They also won the country’s championship in 1946, and won the cup twice as well. Polonia's home venue is located at Konwiktorska Street, a ten-minute walk north from the",
+    "shared_words": [
+     "country",
+     "in",
+     "is",
+     "located"
+    ]
+   }
+  }
+ }
+}

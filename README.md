@@ -129,7 +129,7 @@ Replay works best here: at 30% the model forgets less than a third as much, and 
 - **The chat tokens collapsed during pretraining.** With tied embeddings, the rows of `<|user|>`, `<|assistant|>` and `<|end|>` were the wrong answer at every step and ended up almost identical (cosine 0.996) and with a larger norm than ordinary rows (1.83 vs 1.10; `evals/chat_token_rows.txt`). Reinitializing them lowers the starting fine-tuning loss (3.10 → 2.96); after fine-tuning the two runs are within noise (2.579 vs 2.574, one seed each, and one answer apart on the 30 questions; `evals/forget/results.txt`).
 - **Fine-tuning made the model forget.** Perplexity on the pretraining validation set rose from 25.6 to 30.1 after fine-tuning (`evals/forgetting.txt`), and the chance of " oxygen" after "Water is made of hydrogen and" fell from 52.9% to 28.8% (`evals/next_token.txt`).
 
-**Numbers in the article series.** Measurements quoted in the series that are not in the tables above come from `scripts/posts/`; each script names its output in `evals/posts/`. They read the checkpoints, `data/` and `evals/` and change nothing. `evals/posts/s2_1_reading.json` quotes SQuAD v1.1 paragraphs (CC BY-SA 4.0, attribution: Rajpurkar et al.).
+**Numbers in the article series.** Measurements quoted in the series that are not in the tables above come from `scripts/posts/`; each script names its output in `evals/posts/`. They read the checkpoints, `data/` and `evals/` and change nothing. `evals/posts/s2_1_reading.json` and `evals/posts/s2_2_retrieval.json` quote SQuAD v1.1 paragraphs (CC BY-SA 4.0, attribution: Rajpurkar et al.).
 
 ## Limitations
 
