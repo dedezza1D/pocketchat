@@ -9,9 +9,11 @@ dependencies = [
     "numpy",
     "tqdm",
     "datasets",
-    "pytest",
     "regex>=2026.11.15",
 ]
+
+[dependency-groups]
+dev = ["pytest"]
 
 [tool.uv.sources]
 # CUDA build on Windows and Linux; macOS has no CUDA wheels and gets the standard build from PyPI
