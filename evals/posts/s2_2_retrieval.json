@@ -183,6 +183,107 @@
    "at_least_50": 5.3
   }
  },
+ "abstention": {
+  "open": [
+   {
+    "below": 5.0,
+    "shown": 265,
+    "shown_exact": 32.8,
+    "hidden": 235,
+    "hidden_right": 17,
+    "hidden_wrong": 218,
+    "right_kept": 83.7
+   },
+   {
+    "below": 10.0,
+    "shown": 202,
+    "shown_exact": 39.6,
+    "hidden": 298,
+    "hidden_right": 24,
+    "hidden_wrong": 274,
+    "right_kept": 76.9
+   },
+   {
+    "below": 20.0,
+    "shown": 133,
+    "shown_exact": 47.4,
+    "hidden": 367,
+    "hidden_right": 41,
+    "hidden_wrong": 326,
+    "right_kept": 60.6
+   },
+   {
+    "below": 30.0,
+    "shown": 87,
+    "shown_exact": 59.8,
+    "hidden": 413,
+    "hidden_right": 52,
+    "hidden_wrong": 361,
+    "right_kept": 50.0
+   },
+   {
+    "below": 50.0,
+    "shown": 51,
+    "shown_exact": 68.6,
+    "hidden": 449,
+    "hidden_right": 69,
+    "hidden_wrong": 380,
+    "right_kept": 33.7
+   }
+  ],
+  "retrieved": [
+   {
+    "below": 5.0,
+    "shown": 260,
+    "shown_exact": 24.6,
+    "hidden": 240,
+    "hidden_right": 11,
+    "hidden_wrong": 229,
+    "right_kept": 85.3,
+    "wrong_paragraph_hidden": 63
+   },
+   {
+    "below": 10.0,
+    "shown": 194,
+    "shown_exact": 30.4,
+    "hidden": 306,
+    "hidden_right": 16,
+    "hidden_wrong": 290,
+    "right_kept": 78.7,
+    "wrong_paragraph_hidden": 84
+   },
+   {
+    "below": 20.0,
+    "shown": 125,
+    "shown_exact": 38.4,
+    "hidden": 375,
+    "hidden_right": 27,
+    "hidden_wrong": 348,
+    "right_kept": 64.0,
+    "wrong_paragraph_hidden": 105
+   },
+   {
+    "below": 30.0,
+    "shown": 84,
+    "shown_exact": 47.6,
+    "hidden": 416,
+    "hidden_right": 35,
+    "hidden_wrong": 381,
+    "right_kept": 53.3,
+    "wrong_paragraph_hidden": 114
+   },
+   {
+    "below": 50.0,
+    "shown": 44,
+    "shown_exact": 56.8,
+    "hidden": 456,
+    "hidden_right": 50,
+    "hidden_wrong": 406,
+    "right_kept": 33.3,
+    "wrong_paragraph_hidden": 126
+   }
+  ]
+ },
  "examples": {
   "tesla_death": {
    "question": "In what year did Tesla die? ",

@@ -7,6 +7,9 @@ the paragraph BM25 ranks first, scripts/eval_qa.py):
 - the scores of the three modes and the retrieval summary, recomputed from the answers and checked against the file;
 - exact match by confidence range, recomputed the same way;
 - the confidence of answers given a right or a wrong paragraph by the search;
+- what a confidence threshold would do if answers below it were replaced by "not sure": how many answers stay, how
+  often those are exactly right, how many right and wrong answers it hides, and (with the search) how many of the
+  answers given a wrong paragraph it hides;
 - the examples quoted in the edition: answers, confidences, the rank of the right paragraph, the start of both
   paragraphs and the words each one shares with the question.
 The search is built again over the same paragraphs; the first paragraph and the rank of the right one must match the
@@ -28,6 +31,7 @@ EXAMPLES = {
     "normandy": "56ddde6b9a695914005b9628",
 }
 CONFIDENCE_BINS = (0.0, 0.1, 0.3, 0.5, 0.7, 0.9, 1.0)
+THRESHOLDS = (0.05, 0.1, 0.2, 0.3, 0.5)
 
 
 def pct(x: float) -> float:
@@ -100,6 +104,23 @@ def spread(rs):
 
 confidence_by_paragraph = {"right": spread(right), "wrong": spread(wrong)}
 
+
+def threshold(rs, low):
+    shown = [r for r in rs if r["confidence"] >= low]
+    hidden = [r for r in rs if r["confidence"] < low]
+    right_total = sum(r["exact"] for r in rs)
+    hidden_right = sum(r["exact"] for r in hidden)
+    out = {"below": pct(low), "shown": len(shown),
+           "shown_exact": pct(sum(r["exact"] for r in shown) / len(shown)) if shown else None,
+           "hidden": len(hidden), "hidden_right": int(hidden_right), "hidden_wrong": len(hidden) - int(hidden_right),
+           "right_kept": pct((right_total - hidden_right) / right_total)}
+    if "rank" in rs[0]:
+        out["wrong_paragraph_hidden"] = sum(1 for r in hidden if r["rank"] != 1)
+    return out
+
+
+abstention = {mode: [threshold(by_mode[mode], low) for low in THRESHOLDS] for mode in ("open", "retrieved")}
+
 paragraphs = list(dict.fromkeys(r["context"] for r in rows))
 check(len(paragraphs) == retrieval["paragraphs"], "number of paragraphs")
 index = BM25(paragraphs)
@@ -124,5 +145,5 @@ for name, qid in EXAMPLES.items():
     }
 
 print(json.dumps({"run": RUN, "settings": run["settings"], "scores": scores, "retrieval": retrieval,
-                  "confidence": confidence, "confidence_by_paragraph": confidence_by_paragraph,
+                  "confidence": confidence, "confidence_by_paragraph": confidence_by_paragraph, "abstention": abstention,
                   "examples": examples}, ensure_ascii=False, indent=1))
