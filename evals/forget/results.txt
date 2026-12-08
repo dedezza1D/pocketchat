@@ -1,3 +1,16 @@
+# Runs: same data and schedule as the published chat model, with the options of scripts/sft.py below
+# (arguments as recorded in each checkpoint; every other option at its default):
+#   uv run python scripts/sft.py --init checkpoints/pretrain_final.pt --reinit-chat-tokens --epochs 3 \
+#       --eval-every 100 --out checkpoints/forget/NAME.pt OPTIONS
+#   base_s1      --seed 1                      base_s2      --seed 2
+#   replay10     --replay-weight 0.1           replay10_s1  --replay-weight 0.1 --seed 1
+#   replay10_s2  --replay-weight 0.1 --seed 2  replay30     --replay-weight 0.3
+#   lora16       --lora-rank 16 --lr 1e-3
+# (no --seed means the default, 1337.) Then, for each run:
+#   uv run python scripts/evaluate.py --ckpt checkpoints/forget/NAME.pt
+#   uv run python scripts/eval_chat.py --ckpt checkpoints/forget/NAME.pt --name NAME --out-dir evals/forget
+# Training on a GPU is not bit-for-bit repeatable, so a new run gives close but not identical numbers.
+
 # Perplexity on the pretraining validation set (all 4,997 fixed windows), scripts/evaluate.py
 # pretrained model: 25.61; published chat model (seed 1337): 30.13
 checkpoints/forget/base_s1.pt: step 1000 | full val loss 3.4060 | perplexity 30.14 | 4997 windows
@@ -17,3 +30,10 @@ replay10_s1: 2.5694 at step 1632
 replay10_s2: 2.5696 at step 1600
 replay30: 2.5626 at step 1632
 lora16: 2.6174 at step 1100
+
+# Assistant-token validation loss before the first step and at its lowest, for the two published-recipe runs
+# (chat-token rows kept or reinitialized) and the reading fine-tune; read from the log that scripts/sft.py writes
+# next to each checkpoint (checkpoints/NAME.log.json)
+sft_keep: 3.0953 at step 0, lowest 2.5790 at step 1000, 2.5834 at the last step (1632)
+sft_reinit: 2.9595 at step 0, lowest 2.5741 at step 1000, 2.5799 at the last step (1632)
+sft_read: 2.4943 at step 0, lowest 2.3532 at step 3200 (validation: held-out SQuAD articles plus the chat conversations)

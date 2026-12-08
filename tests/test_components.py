@@ -469,3 +469,11 @@ def test_reading_data_answers_with_the_short_span_and_holds_out_whole_articles()
     val_titles = {t for t, ex in examples if any(ex is v for v in val)}
     train_titles = {t for t, ex in examples if any(ex is v for v in train)}
     assert val_titles and not val_titles & train_titles
+
+
+def test_chat_token_rows_cosine_and_norms():
+    import chat_token_rows
+    W = torch.tensor([[3.0, 4.0], [6.0, 8.0], [0.0, 2.0], [1.0, 0.0], [0.0, 1.0]])
+    cos, norms, mean_norm = chat_token_rows.row_stats(W, special_ids={0, 1, 2}, chat_ids=[0, 1, 2])
+    assert cos[0, 1].item() == pytest.approx(1.0) and cos[0, 2].item() == pytest.approx(0.8)
+    assert norms.tolist() == pytest.approx([5.0, 10.0, 2.0]) and mean_norm.item() == pytest.approx(1.0)
