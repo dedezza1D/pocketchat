@@ -112,7 +112,7 @@ def main() -> None:
             train.rng.bit_generator.state = state["data_rng"]
         print(f"resumed from {last_path} at step {start_step}")
 
-    t_last = time.time()
+    t_last = time.perf_counter()
     tokens_since = 0
     for step in range(start_step, args.max_steps):
         lr = lr_at(step, schedule_steps, args.warmup, args.lr, args.min_lr)
@@ -134,9 +134,9 @@ def main() -> None:
         if step % 10 == 0 or step == args.max_steps - 1:
             if device == "cuda":
                 torch.cuda.synchronize()
-            dt = time.time() - t_last
+            dt = time.perf_counter() - t_last
             tps = tokens_since / dt
-            t_last, tokens_since = time.time(), 0
+            t_last, tokens_since = time.perf_counter(), 0
             print(f"step {step:5d} | loss {step_loss.item():.3f} | lr {lr:.2e} | grad {norm:.2f} | {tps / 1e3:.1f}k tok/s")
 
         if args.snapshot_every and step > 0 and step % args.snapshot_every == 0:
