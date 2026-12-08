@@ -107,6 +107,13 @@ def test_generate_top_k_1_is_greedy():
     assert generated(FixedLogits([0.0, 3.0, 1.0, 2.0]), 5, temperature=1.0, top_k=1) == [1] * 5
 
 
+def test_generate_top_k_1_breaks_ties_the_same_way_every_time():
+    model = FixedLogits([1.0, 3.0, 3.0, 0.0])
+    draws = {generated(model, 1, temperature=1.0, top_k=1, generator=torch.Generator().manual_seed(s))[0]
+             for s in range(50)}
+    assert draws == {1}
+
+
 def test_generate_top_p_keeps_only_the_head_of_the_distribution():
     model = FixedLogits(np.log([0.5, 0.3, 0.15, 0.05]).tolist())
     draws = {generated(model, 1, temperature=1.0, top_k=None, top_p=0.7,

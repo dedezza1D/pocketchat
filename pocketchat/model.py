@@ -193,7 +193,11 @@ class GPT(nn.Module):
                 sorted_p[drop] = 0.0
                 probs = torch.zeros_like(probs).scatter(-1, order, sorted_p)
                 probs = probs / probs.sum(-1, keepdim=True)
-            next_id = torch.multinomial(probs, num_samples=1, generator=generator)
+            if top_k == 1:
+                # greedy: on a tie argmax takes the lowest id, so the same scores always give the same token
+                next_id = logits.argmax(-1, keepdim=True)
+            else:
+                next_id = torch.multinomial(probs, num_samples=1, generator=generator)
             idx = torch.cat((idx, next_id), dim=1)
             if stop_ids and next_id.item() in stop_ids:
                 break
