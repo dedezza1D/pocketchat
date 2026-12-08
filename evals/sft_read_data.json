@@ -1,0 +1,13 @@
+{
+ "squad_questions": 87599,
+ "squad_kept": 86799,
+ "held_out_articles": 8,
+ "squad_train": 85130,
+ "squad_val": 1669,
+ "chat_train": 17411,
+ "chat_val": 538,
+ "train_examples": 102541,
+ "val_examples": 2207,
+ "train_tokens": 23231265,
+ "trained_tokens": 2894095
+}

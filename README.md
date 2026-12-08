@@ -100,13 +100,13 @@ Fine-tuning teaches the format (answer, then stop); it does not add knowledge. A
 
 | Model | Closed book: exact / contains | Open book: exact / contains |
 |---|---|---|
-| Pretrained only | 0% / 0.4% | 0% / 3.4% |
+| Pretrained only | 0% / 0.2% | 0% / 3.8% |
 | Fine-tuned, chat-token rows reinitialized | 0% / 0.6% | 0% / 17.8% |
-| Fine-tuned to read (SQuAD training split plus the chat data, not published) | 0% / 0.6% | 20.2% / 24.6% |
+| Fine-tuned to read (SQuAD training split plus the chat data, not published) | 0% / 0.4% | 20.8% / 25.0% |
 
-Without the paragraph the model does not know the answers. With it, the fine-tuned model copies the right span about one time in six, always inside a full sentence, so exact match stays at 0%. 18 paragraphs are near copies of pretraining text (`evals/qa_overlap.txt`); on them the scores are no better.
+Without the paragraph the model does not know the answers. With it, the chat model copies the right span about one time in six, always inside a full sentence, so its exact match stays at 0%. 18 paragraphs are near copies of pretraining text (`evals/qa_overlap.txt`); on them the scores are no better (`evals/qa_report.md`).
 
-A third model, fine-tuned from the pretrained one on SQuAD training paragraphs with short answers mixed with the chat conversations (`scripts/prepare_qa_sft.py`), answers in 3.3 words on average and gets 20.2% exactly right with the paragraph (F1 28.0%), and still about none without it (`evals/qa_sft_read.md`). It was trained and tested on the same kind of questions, so this measures SQuAD-style reading, not reading in general. On the 18 paragraphs that are near copies of pretraining text it gets 2 right, against 20.5% on the other 482.
+The model fine-tuned to read starts from the chat model and takes one more pass over SQuAD training paragraphs with short answers, mixed with the chat conversations (`scripts/prepare_qa_sft.py`, which also gives the training command; data counts in `evals/sft_read_data.json`). It answers in 3.3 words on average and gets 20.8% exactly right with the paragraph (F1 28.5%), and still about none without it (`evals/qa_sft_read.md`). It was trained and tested on the same kind of questions, so this measures SQuAD-style reading, not reading in general. On the 18 paragraphs that are near copies of pretraining text it gets 2 right, against 21.2% on the other 482 (`evals/qa_report.md`).
 
 ### Fine-tuning without forgetting as much
 
@@ -114,18 +114,18 @@ Chat fine-tuning raises perplexity on the pretraining validation set from 25.6 t
 
 | Fine-tuning | Seeds | Pretraining perplexity | Chat validation loss | Answers that end |
 |---|---|---|---|---|
-| All weights (published) | 3 | 30.1 | 2.575 | 77% (67–83%) |
-| All weights, 10% replay | 3 | 28.1 | 2.569 | 77% (70–83%) |
+| All weights (published) | 3 | 30.1–30.2 | 2.575 | 77% (67–83%) |
+| All weights, 10% replay | 3 | 27.9–28.2 | 2.569 | 77% (70–83%) |
 | All weights, 30% replay | 1 | 26.9 | 2.563 | 70% |
 | LoRA rank 16, lr 1e-3 | 1 | 29.2 | 2.617 | 90% |
 
-Replay works best here: at 30% the model forgets less than a third as much, and it gets slightly better at the conversations, not worse. LoRA forgets a little less than full fine-tuning but learns the chat format less well at this size. None of them keeps individual facts: " blood" after "The heart pumps" falls from 33.7% to between 2.1% and 11.6% in every run. Per-run numbers are in `evals/forget/`.
+Replay works best here: at 30% the model forgets less than a third as much, and it gets slightly better at the conversations, not worse. LoRA forgets a little less than full fine-tuning but learns the chat format less well at this size. None of them keeps individual facts: " blood" after "The heart pumps" falls from 33.7% to between 2.1% and 11.6% in every run (`evals/next_token.txt`). Per-run numbers and the commands that produced them are in `evals/forget/results.txt`.
 
 ## Findings
 
-- **The "best" pretraining checkpoint was noise.** Validation during training used a different random sample of windows each time, and near the end consecutive values moved by a few hundredths. Measured on all fixed windows, the last step (3.2429) was better than the step marked as best (3.2514). Since then, validation uses fixed windows and fine-tuning starts from the last step (`pretrain_final.pt`).
-- **The chat tokens collapsed during pretraining.** With tied embeddings, the rows of `<|user|>`, `<|assistant|>` and `<|end|>` were the wrong answer at every step and ended up almost identical (cosine 0.996) and with a larger norm than ordinary rows (1.83 vs 1.10). Reinitializing them lowers the starting fine-tuning loss (3.10 → 2.96); after fine-tuning the two runs are within noise (2.579 vs 2.574, one seed each, and one answer apart on the 30 questions).
-- **Fine-tuning made the model forget.** Perplexity on the pretraining validation set rose from 25.6 to 30.1 after fine-tuning (`evals/forgetting.txt`), and the chance of " oxygen" after "Water is made of hydrogen and" fell from 52.9% to 28.8%.
+- **The "best" pretraining checkpoint was noise.** Validation during training used a different random sample of windows each time, and near the end consecutive values moved by a few hundredths. Measured on all fixed windows, the last step (3.2429) was better than the step marked as best (3.2514; `evals/forgetting.txt`). Since then, validation uses fixed windows and fine-tuning starts from the last step (`pretrain_final.pt`).
+- **The chat tokens collapsed during pretraining.** With tied embeddings, the rows of `<|user|>`, `<|assistant|>` and `<|end|>` were the wrong answer at every step and ended up almost identical (cosine 0.996) and with a larger norm than ordinary rows (1.83 vs 1.10; `evals/chat_token_rows.txt`). Reinitializing them lowers the starting fine-tuning loss (3.10 → 2.96); after fine-tuning the two runs are within noise (2.579 vs 2.574, one seed each, and one answer apart on the 30 questions; `evals/forget/results.txt`).
+- **Fine-tuning made the model forget.** Perplexity on the pretraining validation set rose from 25.6 to 30.1 after fine-tuning (`evals/forgetting.txt`), and the chance of " oxygen" after "Water is made of hydrogen and" fell from 52.9% to 28.8% (`evals/next_token.txt`).
 
 ## Limitations
 
@@ -134,7 +134,8 @@ Replay works best here: at 30% the model forgets less than a third as much, and 
 - The tokenizer was trained on documents that also include the validation split.
 - Training samples windows with replacement, so about a third of the corpus was never seen.
 - Generation recomputes the whole context for every token (no KV cache).
-- The same seed reproduces answers only on the same GPU and PyTorch version (bf16 sampling on CUDA).
+- The same seed reproduces answers only on the same GPU and PyTorch version (bf16 sampling on CUDA). Greedy answers (`scripts/eval_qa.py`) break ties by the lowest token id, but bf16 arithmetic on another GPU can still flip a near tie.
+- Training is not bit-for-bit repeatable either: the same run started twice on the same GPU gives slightly different validation losses.
 
 ## Weights
 

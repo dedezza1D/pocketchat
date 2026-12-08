@@ -1,7 +1,10 @@
 """Fine-tuning data that teaches the model to answer from a passage: SQuAD v1.1 train (CC BY-SA 4.0).
 
     uv run python scripts/prepare_qa_sft.py
-    uv run python scripts/sft.py --init checkpoints/sft_reinit.pt --data-dir data/sft_read --out checkpoints/sft_read.pt --epochs 1
+    uv run python scripts/sft.py --init checkpoints/sft_reinit.pt --data-dir data/sft_read --out checkpoints/sft_read.pt \
+        --epochs 1 --eval-every 400
+
+The counts this writes to data/sft_read/stats.json for the published results are in evals/sft_read_data.json.
 
 Each SQuAD question becomes one conversation in the open-book format of eval_qa.py: the user message
 is the paragraph followed by the question, and the assistant replies with the short reference answer
