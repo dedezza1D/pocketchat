@@ -137,7 +137,7 @@ Replay works best here: at 30% the model forgets less than a third as much, and 
 - Four of the 30 evaluation questions also appear as prompts in the fine-tuning data ("Why is the sky blue?" 11 times; "What is the capital of France?", "What causes earthquakes?", "What is the Pythagorean theorem?" once or twice; `scripts/check_eval_overlap.py`, `evals/eval_overlap.txt`). None appears in the validation conversations. The model still answers them wrong.
 - The tokenizer was trained on documents that also include the validation split.
 - Training samples windows with replacement, so about a third of the corpus was never seen.
-- Generation recomputes the whole context for every token (no KV cache).
+- Generation keeps a KV cache only when asked (`use_cache=True`). The evaluations run without it: in bf16 on the GPU the cached path rounds differently and can change an answer, while in float32 on the CPU the answers are identical (`evals/posts/s2_4_speed.json`, `evals/posts/s2_4_speed_cpu.json`).
 - The same seed reproduces answers only on the same GPU and PyTorch version (bf16 sampling on CUDA). Greedy answers (`scripts/eval_qa.py`) break ties by the lowest token id, but bf16 arithmetic on another GPU can still flip a near tie.
 - Training is not bit-for-bit repeatable either: the same run started twice on the same GPU gives slightly different validation losses.
 
