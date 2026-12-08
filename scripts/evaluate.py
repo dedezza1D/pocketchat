@@ -38,7 +38,7 @@ def main() -> None:
         loss = validation_loss(model, val, args.batch_size, device)
         print(
             f"{path}: step {state.get('step')} | full val loss {loss:.4f} | "
-            f"perplexity {math.exp(loss):.2f} | {val.num_windows} windows"
+            f"perplexity {math.exp(loss):.3f} | {val.num_windows} windows"
         )
 
 
