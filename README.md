@@ -43,6 +43,14 @@ uv run python scripts/chat.py
 
 Each run draws different answers; on a CPU, each takes a few seconds. With `--seed`, the same conversation gets the same answers on the same machine. The answers quoted in Part 2 are in `evals/sft_reinit.md`; they were drawn with seed 1337 on an RTX 4060, so `--seed 1337` gives them again for a first question on that GPU ("Why is the sky blue?" → "The sky blue is blue because of the color green."). On a CPU or another GPU, the sampling and the bf16 arithmetic differ, and the same seed gives other answers.
 
+The same chat in the browser, with the reply shown as it is written and the KV cache switchable on the page:
+
+```bash
+uv run python scripts/serve.py
+```
+
+Then open http://127.0.0.1:8000. Below the chat, the page shows how long the first word took and how long the whole reply took.
+
 ## Pipeline
 
 1. **Corpus**: English educational web text streamed from [FineWeb-Edu](https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu) (ODC-By).
@@ -50,7 +58,7 @@ Each run draws different answers; on a CPU, each takes a few seconds. With `--se
 3. **Model**: decoder-only transformer with RoPE, RMSNorm, SwiGLU and tied embeddings (`pocketchat/model.py`).
 4. **Pretraining**: next-token prediction with bf16, gradient accumulation and a cosine learning-rate schedule (`scripts/pretrain.py`), evaluated on fixed validation windows (`scripts/evaluate.py`).
 5. **Chat fine-tuning**: supervised fine-tuning on `<|user|>` / `<|assistant|>` conversations, with the loss on assistant tokens only (`scripts/prepare_sft.py`, `scripts/sft.py`).
-6. **Evaluation and chat**: a fixed question set measuring whether answers end, their length and their repetition (`scripts/eval_chat.py`); a terminal chat (`scripts/chat.py`).
+6. **Evaluation and chat**: a fixed question set measuring whether answers end, their length and their repetition (`scripts/eval_chat.py`); a terminal chat (`scripts/chat.py`) and a web page that shows the reply as it is written (`scripts/serve.py`).
 
 Every checkpoint records the tokenizer it was trained with (path and SHA-256), and loading refuses a tokenizer that does not match (`pocketchat/checkpoint.py`).
 

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pocketchat</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; color: #222; }
+  #log p { margin: .5rem 0; white-space: pre-wrap; }
+  .user { color: #555; }
+  .user::before { content: "you> "; font-weight: 600; }
+  .bot::before { content: "bot> "; font-weight: 600; }
+  form { display: flex; gap: .5rem; margin-top: 1rem; }
+  #msg { flex: 1; font: inherit; padding: .4rem; }
+  #stats { color: #777; font-size: .85rem; min-height: 1.3em; }
+</style>
+</head>
+<body>
+<h1>pocketchat</h1>
+<div id="log"></div>
+<form id="form">
+  <input type="text" id="msg" autocomplete="off" placeholder="Ask something" required>
+  <button id="send">Send</button>
+</form>
+<p><label><input type="checkbox" id="cache" checked> KV cache</label> · <button type="button" id="reset">Reset</button></p>
+<p id="stats"></p>
+<script>
+const turns = [];
+const $ = (id) => document.getElementById(id);
+
+function line(cls, text) {
+  const p = document.createElement("p");
+  p.className = cls;
+  p.textContent = text;
+  $("log").append(p);
+  return p;
+}
+
+$("form").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const text = $("msg").value.trim();
+  if (!text) return;
+  $("msg").value = "";
+  $("send").disabled = true;
+  line("user", text);
+  turns.push({role: "user", text});
+  const bot = line("bot", "");
+  $("stats").textContent = "reading…";
+  const res = await fetch("/chat", {method: "POST", headers: {"Content-Type": "application/json"},
+                                    body: JSON.stringify({turns, cache: $("cache").checked})});
+  if (!res.ok) {
+    $("stats").textContent = `error ${res.status}`;
+    turns.pop();
+    $("send").disabled = false;
+    return;
+  }
+  const reader = res.body.getReader(), decoder = new TextDecoder();
+  let buffer = "";
+  for (;;) {
+    const {value, done} = await reader.read();
+    if (done) break;
+    buffer += decoder.decode(value, {stream: true});
+    let cut;
+    while ((cut = buffer.indexOf("\n\n")) >= 0) {
+      const ev = JSON.parse(buffer.slice(6, cut));
+      buffer = buffer.slice(cut + 2);
+      if (ev.done) {
+        $("stats").textContent = `first word after ${ev.first_ms ?? "—"} ms · ${ev.tokens} tokens in ${(ev.total_ms / 1000).toFixed(2)} s`;
+      } else {
+        bot.textContent = (bot.textContent + ev.text).trimStart();
+      }
+    }
+  }
+  turns.push({role: "assistant", text: bot.textContent.trim()});
+  $("send").disabled = false;
+  $("msg").focus();
+});
+
+$("reset").addEventListener("click", () => {
+  turns.length = 0;
+  $("log").replaceChildren();
+  $("stats").textContent = "";
+});
+</script>
+</body>
+</html>
