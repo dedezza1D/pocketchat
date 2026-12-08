@@ -459,6 +459,51 @@ def test_plain_answers_stop_at_the_end_of_the_line():
     assert not breaks & set(tok.special_tokens.values())
 
 
+def test_a_retrieved_paragraph_too_long_for_the_prompt_is_cut_at_a_word():
+    tok = chat_tokenizer()
+    question, budget = "What is water made of?", 100
+    short = "Water is made of hydrogen and oxygen."
+    assert eval_qa.fit(tok, question, short, "chat", budget) == (short, False)
+    cut, was_cut = eval_qa.fit(tok, question, TEXT, "chat", budget)
+    assert was_cut and cut and TEXT.startswith(cut)
+    assert len(qa.encode(tok, question, cut, "chat")) <= budget
+    one_more = " ".join(TEXT.split(" ")[: len(cut.split(" ")) + 1])
+    assert len(qa.encode(tok, question, one_more, "chat")) > budget
+
+
+def test_answer_confidence_is_the_probability_of_the_tokens_written():
+    tok = chat_tokenizer()
+    model = tiny_gpt(tok.vocab_size, seq_len=64)
+    ids = qa.encode(tok, "What is water made of?", None, "chat")
+    stop = {tok.special_tokens["<|end|>"]}
+    _, confidence = eval_qa.answer(model, tok, ids, "chat", 8, stop, "cpu")
+    out = model.generate(torch.tensor([ids]), 8, temperature=1.0, top_k=1, stop_ids=stop)
+    expected = 1.0
+    with torch.no_grad():
+        for j in range(len(ids), out.shape[1]):
+            logits, _ = model(out[:, :j])
+            expected *= F.softmax(logits[0, -1], dim=-1)[out[0, j]].item()
+    assert 0.0 < confidence <= 1.0
+    assert confidence == pytest.approx(expected, rel=1e-4)
+
+
+def test_answers_are_grouped_by_confidence_with_1_in_the_last_group():
+    rows = [{"confidence": c, "exact": e} for c, e in [(0.05, 0.0), (0.2, 0.0), (0.95, 1.0), (1.0, 1.0), (0.5, 0.0)]]
+    groups = eval_qa.by_confidence(rows)
+    assert [g["n"] for g in groups] == [1, 1, 0, 1, 0, 2]
+    assert [g["exact"] for g in groups] == [0.0, 0.0, None, 0.0, None, 1.0]
+    assert groups[-1]["from"] == 0.9 and groups[-1]["to"] == 1.0
+
+
+def test_retrieval_scores_split_exact_match_by_whether_bm25_found_the_paragraph():
+    rows = [{"rank": r, "exact": e, "cut": c}
+            for r, e, c in [(1, 1.0, False), (2, 0.0, True), (4, 0.0, False), (None, 0.0, False), (1, 0.0, False)]]
+    s = eval_qa.retrieval_scores(rows)
+    assert (s["top1"], s["top3"], s["top5"], s["cut"]) == (0.4, 0.6, 0.8, 0.2)
+    assert s["right_paragraph"] == {"n": 2, "exact": 0.5}
+    assert s["wrong_paragraph"] == {"n": 3, "exact": 0.0}
+
+
 def test_overlap_check_finds_a_shared_run_even_across_chunk_borders():
     import check_qa_overlap as ov
     rng = np.random.default_rng(0)
