@@ -1,8 +1,8 @@
 import pytest
 
 from pocketchat.judge import (ORDERS, PROMPT_VERSION, RULES, SCHEMA, SYSTEM, VERDICTS, call_key, cohen_kappa,
-                              confusion, cost, item_key, parse_verdict, read_labels, stratum, user_message,
-                              write_labels)
+                              confusion, cost, item_key, parse_verdict, read_labels, read_verdict_lines, stratum,
+                              user_message, write_labels)
 
 PARAGRAPH = "The bridge opened in 1931."
 
@@ -74,3 +74,14 @@ def test_the_judge_and_the_hand_labels_get_the_same_rules():
     text = write_labels([])
     for line in RULES.splitlines():
         assert line in SYSTEM and f"# {line}" in text
+
+
+def test_verdict_lines_need_one_valid_verdict_per_call():
+    good = ('{"call": "a", "reason": "Same.", "verdict": "correct"}\n'
+            '{"call": "b", "reason": "Other.", "verdict": "incorrect"}\n')
+    assert read_verdict_lines(good, {"a", "b"}) == {"a": {"reason": "Same.", "verdict": "correct"},
+                                                    "b": {"reason": "Other.", "verdict": "incorrect"}}
+    first = good.splitlines()[0]
+    for bad in (good.replace('"b"', '"c"'), good + first, first, good.replace("incorrect", "wrong")):
+        with pytest.raises(ValueError):
+            read_verdict_lines(bad, {"a", "b"})

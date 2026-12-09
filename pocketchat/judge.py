@@ -96,6 +96,19 @@ def parse_verdict(text: str) -> dict:
     return {"reason": data["reason"], "verdict": data["verdict"]}
 
 
+def read_verdict_lines(text: str, calls: set[str]) -> dict[str, dict]:
+    """Verdicts written one JSON object per line by a grader outside the API; each call answered exactly once."""
+    found = {}
+    for line in filter(str.strip, text.splitlines()):
+        call = json.loads(line).get("call")
+        if call not in calls or call in found:
+            raise ValueError(f"unexpected or repeated call {call!r}")
+        found[call] = parse_verdict(line)
+    if len(found) < len(calls):
+        raise ValueError(f"{len(calls) - len(found)} calls without a verdict")
+    return found
+
+
 def stratum(row: dict) -> str:
     """The group exact match, "contains" and F1 put an answer in; the hand-labeled sample draws from each."""
     if row["exact"]:
