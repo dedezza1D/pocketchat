@@ -129,7 +129,7 @@ Chat fine-tuning raises perplexity on the pretraining validation set from 25.6 t
 | All weights, 30% replay | 1 | 26.9 | 2.563 | 70% |
 | LoRA rank 16, lr 1e-3 | 1 | 29.2 | 2.617 | 90% |
 
-Replay works best here: at 30% the model forgets less than a third as much, and it gets slightly better at the conversations, not worse. LoRA forgets a little less than full fine-tuning but learns the chat format less well at this size. None of them keeps individual facts: " blood" after "The heart pumps" falls from 33.7% to between 2.1% and 11.6% in every run (`evals/next_token.txt`). Per-run numbers and the commands that produced them are in `evals/forget/results.txt`.
+Replay works best here: at 30% the model forgets less than a third as much, and it gets slightly better at the conversations, not worse. LoRA (one run, one rank and one learning rate) forgets a little less than full fine-tuning, but its chat validation loss is the highest of the four. Single sentences don't follow the average: " blood" after "The heart pumps" falls from 33.7% to between 2.1% and 11.6% in every run, while " oxygen" after "Water is made of hydrogen and" keeps the most with 30% replay and LoRA (37.1% and 40.3%, against 24.5% to 36.1% for the three runs of the published recipe; `evals/next_token.txt`). Per-run numbers and the commands that produced them are in `evals/forget/results.txt`.
 
 ## Findings
 
