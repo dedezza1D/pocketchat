@@ -1,0 +1,70 @@
+{
+ "prompt": "The heart pumps",
+ "word": " blood",
+ "pretrained": {
+  "perplexity": 25.61,
+  "blood": 33.7
+ },
+ "groups": [
+  {
+   "label": "normal fine-tuning",
+   "runs": [
+    {
+     "perplexity": 30.13,
+     "rise": 4.52,
+     "blood": 3.5
+    },
+    {
+     "perplexity": 30.14,
+     "rise": 4.53,
+     "blood": 3.5
+    },
+    {
+     "perplexity": 30.19,
+     "rise": 4.58,
+     "blood": 3.0
+    }
+   ]
+  },
+  {
+   "label": "10% replay",
+   "runs": [
+    {
+     "perplexity": 27.88,
+     "rise": 2.27,
+     "blood": 4.0
+    },
+    {
+     "perplexity": 28.16,
+     "rise": 2.55,
+     "blood": 2.3
+    },
+    {
+     "perplexity": 28.11,
+     "rise": 2.5,
+     "blood": 2.1
+    }
+   ]
+  },
+  {
+   "label": "30% replay",
+   "runs": [
+    {
+     "perplexity": 26.93,
+     "rise": 1.32,
+     "blood": 5.2
+    }
+   ]
+  },
+  {
+   "label": "LoRA",
+   "runs": [
+    {
+     "perplexity": 29.2,
+     "rise": 3.59,
+     "blood": 11.6
+    }
+   ]
+  }
+ ]
+}
