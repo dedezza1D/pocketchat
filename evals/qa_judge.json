@@ -1,0 +1,1503 @@
+{
+ "judge": {
+  "model": "claude-code-haiku",
+  "prompt": "884aaf65",
+  "effort": null
+ },
+ "sets": {
+  "reading model, open book": {
+   "n": 500,
+   "judged": 500,
+   "exact": 0.208,
+   "f1": 0.2854702215992061,
+   "contains": 0.25,
+   "judge_correct": 0.242,
+   "judge_correct_or_partial": 0.29,
+   "exact_vs_judge": {
+    "exact 1": {
+     "correct": 103,
+     "partial": 0,
+     "incorrect": 1
+    },
+    "exact 0": {
+     "correct": 18,
+     "partial": 24,
+     "incorrect": 354
+    }
+   }
+  },
+  "reading model, retrieved paragraph": {
+   "n": 500,
+   "judged": 500,
+   "exact": 0.15,
+   "f1": 0.21752424035904658,
+   "contains": 0.186,
+   "judge_correct": 0.178,
+   "judge_correct_or_partial": 0.218,
+   "exact_vs_judge": {
+    "exact 1": {
+     "correct": 74,
+     "partial": 0,
+     "incorrect": 1
+    },
+    "exact 0": {
+     "correct": 15,
+     "partial": 20,
+     "incorrect": 390
+    }
+   }
+  },
+  "chat model, open book": {
+   "n": 500,
+   "judged": 500,
+   "exact": 0.0,
+   "f1": 0.07689037521296234,
+   "contains": 0.166,
+   "judge_correct": 0.066,
+   "judge_correct_or_partial": 0.192,
+   "exact_vs_judge": {
+    "exact 1": {
+     "correct": 0,
+     "partial": 0,
+     "incorrect": 0
+    },
+    "exact 0": {
+     "correct": 33,
+     "partial": 63,
+     "incorrect": 404
+    }
+   }
+  }
+ },
+ "disagreements": {
+  "exact match wrong, judge correct": [
+   {
+    "id": "57378b141c4567190057449f",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "What theory best explains gravity?",
+    "references": [
+     "general relativity"
+    ],
+    "answer": "GR",
+    "exact": 0.0,
+    "f1": 0.0,
+    "contains": 0.0,
+    "verdict": "correct",
+    "reason": "GR is the standard abbreviation for general relativity, which is the reference answer."
+   },
+   {
+    "id": "572835854b864d190016472f",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "What series featured Doctors from the revised version of Doctor Who?",
+    "references": [
+     "Destiny of the Doctor",
+     "The 2013 series"
+    ],
+    "answer": "Destiny of the Doctors",
+    "exact": 0.0,
+    "f1": 0.6666666666666666,
+    "contains": 0.0,
+    "verdict": "correct",
+    "reason": "Destiny of the Doctors is a slight misspelling of the reference Destiny of the Doctor, so it names the same series."
+   },
+   {
+    "id": "56e1a38de3433e140042305c",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "What is a commonly used measurement used to determine the complexity of a computational problem?",
+    "references": [
+     "how much time the best algorithm requires to solve the problem",
+     "time"
+    ],
+    "answer": "the running time",
+    "exact": 0.0,
+    "f1": 0.6666666666666666,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The running time is the same measure as the reference how much time the best algorithm requires."
+   },
+   {
+    "id": "572ff760b2c2fd1400568679",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "What is the goal of Islamist groups like Hezbollah and Hamas?",
+    "references": [
+     "abolish the state of Israel"
+    ],
+    "answer": "to abolish the state of Israel",
+    "exact": 0.0,
+    "f1": 0.888888888888889,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer to abolish the state of Israel matches the reference in other words."
+   },
+   {
+    "id": "56e0fe85e3433e1400422a6c",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "From what distance could the artificial thunder be heard.",
+    "references": [
+     "15 miles",
+     "15 miles away"
+    ],
+    "answer": "15 miles away in Cripple Creek, Colorado",
+    "exact": 0.0,
+    "f1": 0.6,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer 15 miles away matches the reference; the added location is supported by the paragraph."
+   },
+   {
+    "id": "56e202e9e3433e1400423240",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "What paper is commonly considered the bellwether ushering in systematic studies computational complexity?",
+    "references": [
+     "\"On the Computational Complexity of Algorithms\"",
+     "On the Computational Complexity of Algorithms"
+    ],
+    "answer": "The Computational Complexity of Algorithms",
+    "exact": 0.0,
+    "f1": 0.888888888888889,
+    "contains": 0.0,
+    "verdict": "correct",
+    "reason": "The answer gives the paper title without the leading On, which is still clearly the same paper."
+   },
+   {
+    "id": "572ffb02b2c2fd14005686b8",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "What elements from the rift system in the Alpine orogeny in Southwest Germany?",
+    "references": [
+     "Upper Rhine Graben"
+    ],
+    "answer": "Upper Rhine Graben, in southwest Germany and eastern France",
+    "exact": 0.0,
+    "f1": 0.5,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer names the Upper Rhine Graben, the reference, and the added location words are supported by the paragraph."
+   },
+   {
+    "id": "5737958b1c456719005744c4",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "What actually causes rigidity in matter?",
+    "references": [
+     "Pauli exclusion principle",
+     "the Pauli exclusion principle"
+    ],
+    "answer": "they cannot occupy the same quantum mechanical state",
+    "exact": 0.0,
+    "f1": 0.0,
+    "contains": 0.0,
+    "verdict": "correct",
+    "reason": "The answer describes the exclusion rule that electrons cannot share a state, which is what the Pauli exclusion principle states, so it names the same thing."
+   },
+   {
+    "id": "56de4a89cffd8e1900b4b7bd",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "What is the Norman architecture idiom?",
+    "references": [
+     "Romanesque"
+    ],
+    "answer": "the Romanesque idiom",
+    "exact": 0.0,
+    "f1": 0.6666666666666666,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer 'the Romanesque idiom' matches the reference Romanesque."
+   },
+   {
+    "id": "572fffb1b2c2fd14005686fb",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "When Iqbal promoted ideas of greater Islamic political unity, what did he encourage ending?",
+    "references": [
+     "nationalist differences"
+    ],
+    "answer": "the shedding of nationalist differences",
+    "exact": 0.0,
+    "f1": 0.6666666666666666,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer 'the shedding of nationalist differences' matches the reference nationalist differences."
+   },
+   {
+    "id": "5728dab94b864d1900164f9a",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "What was the population of Kenya in 2014?",
+    "references": [
+     "45 million people",
+     "approximately 45 million"
+    ],
+    "answer": "45 million",
+    "exact": 0.0,
+    "f1": 0.8,
+    "contains": 0.0,
+    "verdict": "correct",
+    "reason": "45 million matches the reference approximately 45 million."
+   },
+   {
+    "id": "56de16ca4396321400ee25c6",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "Who killed Harold II? ",
+    "references": [
+     "Duke William II",
+     "William II"
+    ],
+    "answer": "Duke William II of Normandy",
+    "exact": 0.0,
+    "f1": 0.7499999999999999,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "Duke William II of Normandy contains the reference Duke William II."
+   },
+   {
+    "id": "5729e500af94a219006aa6b5",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "What extinction event might have created some conditions allowing the expansion of the amazon rainforest?",
+    "references": [
+     "Cretaceous\u2013Paleogene extinction event",
+     "dinosaurs"
+    ],
+    "answer": "the extinction of the dinosaurs",
+    "exact": 0.0,
+    "f1": 0.5,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer matches the reference: the extinction of the dinosaurs."
+   },
+   {
+    "id": "572756265951b619008f886f",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "What percentage of British children are educated at GSCE level in fee-paying schools?",
+    "references": [
+     "9"
+    ],
+    "answer": "9 per cent",
+    "exact": 0.0,
+    "f1": 0.5,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer 9 per cent matches the reference 9."
+   },
+   {
+    "id": "56d7261e0d65d214001983e0",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "Early in the fourth quarter, The Broncos drove to what yard line of the Panthers?",
+    "references": [
+     "41",
+     "41-yard line."
+    ],
+    "answer": "Panthers 41",
+    "exact": 0.0,
+    "f1": 0.6666666666666666,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "Panthers 41 gives the right number and team for the 41-yard line, with only a small extra word."
+   },
+   {
+    "id": "57108073b654c5140001f925",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "What were the civil wars caused by the Huguenots called?",
+    "references": [
+     "Huguenot rebellions",
+     "the Huguenot rebellions"
+    ],
+    "answer": "the Huguenot rebellions broke out",
+    "exact": 0.0,
+    "f1": 0.6666666666666666,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer contains the reference answer, the Huguenot rebellions, with only a supported extra verb phrase."
+   },
+   {
+    "id": "56d98a59dc89441400fdb52b",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "Who did the Panthers beat to become the NFC champs?",
+    "references": [
+     "Arizona Cardinals",
+     "the Arizona Cardinals"
+    ],
+    "answer": "the Arizona Cardinals 49\u201315",
+    "exact": 0.0,
+    "f1": 0.8,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "\"The Arizona Cardinals\" is the right answer, and the added score 49\u201315 is supported by the paragraph."
+   },
+   {
+    "id": "56de3d594396321400ee26cb",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "Who was Ralph in charge of being at war with?",
+    "references": [
+     "the Welsh"
+    ],
+    "answer": "Wales",
+    "exact": 0.0,
+    "f1": 0.0,
+    "contains": 0.0,
+    "verdict": "correct",
+    "reason": "Wales names the same country and people as the reference 'the Welsh'."
+   },
+   {
+    "id": "56f88025aef237190062611e",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "Where were Luther's hymns included?",
+    "references": [
+     "early Lutheran hymnals",
+     "hymnals"
+    ],
+    "answer": "Luther's hymns were included in early Lutheran hymnal.",
+    "exact": 0.0,
+    "f1": 0.36363636363636365,
+    "contains": 0.0,
+    "verdict": "correct",
+    "reason": "The answer says the hymns were included in early Lutheran hymnals, which matches the reference."
+   },
+   {
+    "id": "5730cc2cb54a4f140068cc66",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "The UMC established and is affiliated with approximately how many colleges and universities in the U.S.?",
+    "references": [
+     "around one hundred",
+     "one hundred",
+     "one hundred colleges and universities"
+    ],
+    "answer": "The UMC established and is affiliated with around one hundred colleges and universities in the United States.",
+    "exact": 0.0,
+    "f1": 0.5,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer states the church is affiliated with around one hundred colleges and universities in the United States, matching the reference."
+   },
+   {
+    "id": "5728ebcb3acd2414000e01d9",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "What is an important personal decision for civil disobedients?",
+    "references": [
+     "whether or not to plead guilty",
+     "whether or not to plead guilty."
+    ],
+    "answer": "An important decision for civil disobedient's duty to plead guilty is whether or not to plead guilty.",
+    "exact": 0.0,
+    "f1": 0.5454545454545454,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer is awkwardly worded but gives the right decision, whether or not to plead guilty."
+   },
+   {
+    "id": "571c9074dd7acb1400e4c102",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "What  does ozone's characteristic to cause damage effect?",
+    "references": [
+     "lung",
+     "lung tissue"
+    ],
+    "answer": "Ozone is a very reactive allotrope of oxygen that is damaging to lung tissue. It is a very reactive allotrope of oxygen that is damaging to lung tissue.",
+    "exact": 0.0,
+    "f1": 0.14285714285714288,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer says ozone is damaging to lung tissue, which matches the reference, though it repeats itself."
+   },
+   {
+    "id": "572fe393947a6a140053cdbe",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "Why has the Rhine been shortened?",
+    "references": [
+     "canalisation projects",
+     "from the river's natural course due to number of canalisation projects completed in the 19th and 20th century"
+    ],
+    "answer": "The length of the Rhine is 1,232 kilometres (766 miles) and the river length is less than the river's natural course due to number of canalis.",
+    "exact": 0.0,
+    "f1": 0.4210526315789474,
+    "contains": 0.0,
+    "verdict": "correct",
+    "reason": "The answer gives the reason as the number of canalisation projects, matching the reference despite garbled wording."
+   },
+   {
+    "id": "5726bc505951b619008f7c7a",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "In which year did the Jameel Gallery of Islamic Art opened?",
+    "references": [
+     "2006"
+    ],
+    "answer": "The Jameel Gallery of Islamic Art, opened in 2006, houses a representative of 400 objects.",
+    "exact": 0.0,
+    "f1": 0.14285714285714288,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "States the gallery opened in 2006, which matches the reference, with only a supported extra detail."
+   },
+   {
+    "id": "56e126dae3433e1400422c7d",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "What kind of media can references to Tesla be found in",
+    "references": [
+     "books, films, radio, TV, music, live theater, comics and video games"
+    ],
+    "answer": "Tesla's legacy has endured in books, films, radio, TV, music, live theaters",
+    "exact": 0.0,
+    "f1": 0.5217391304347826,
+    "contains": 0.0,
+    "verdict": "correct",
+    "reason": "Lists book, film, radio, TV, music and live theater, all correct, but omits comics and video games, so it is less complete than asked."
+   },
+   {
+    "id": "57296f3caf94a219006aa3fc",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "What do Plastoglobuli exchange contents with?",
+    "references": [
+     "the thylakoid network",
+     "thylakoid network"
+    ],
+    "answer": "Plastoglobuli are not free-floating in the stroma, but rather are a configuration that allows a plastoglobulus to exchange its contents with the thylakoid network.",
+    "exact": 0.0,
+    "f1": 0.18181818181818182,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer states plastoglobuli exchange contents with the thylakoid network, matching a reference."
+   },
+   {
+    "id": "572808bf4b864d190016429a",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "How many times can a Time Lord regenerate?",
+    "references": [
+     "12"
+    ],
+    "answer": "The serials The Deadly Assassin and Mawdryn Undead and the 1996 TV film would later establish that a Time Lord can only regenerate 12 times, for a total of 13",
+    "exact": 0.0,
+    "f1": 0.07692307692307693,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer states a Time Lord can regenerate 12 times, matching the reference; the mention of 13 incarnations is a clarification."
+   },
+   {
+    "id": "5726847f708984140094c8ab",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "What genre of music is Lindisfarne classified as?",
+    "references": [
+     "folk-rock"
+    ],
+    "answer": "Lindisfarne is a folk-rock group with a strong Tyneside connection.",
+    "exact": 0.0,
+    "f1": 0.2222222222222222,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer states Lindisfarne is a folk-rock group, matching the reference."
+   },
+   {
+    "id": "57274e0d708984140094dbe5",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "The modern trend in design is toward integration of what?",
+    "references": [
+     "previously separated specialties",
+     "previously separated specialties, especially among large firms"
+    ],
+    "answer": "The modern trend in design is to integrate existing specialties, such as the design of a building, the construction manager, and general contractors.",
+    "exact": 0.0,
+    "f1": 0.09090909090909091,
+    "contains": 0.0,
+    "verdict": "correct",
+    "reason": "The answer says the trend is to integrate existing specialties, which means the same as previously separated specialties."
+   },
+   {
+    "id": "572961f61d04691400779359",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "What kind of membrane do primary chloroplasts have?",
+    "references": [
+     "double",
+     "double membrane"
+    ],
+    "answer": "The primary chloroplasts of primary chloroplasts have a double membrane from their cyanobacterial ancestor.",
+    "exact": 0.0,
+    "f1": 0.2857142857142857,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer says primary chloroplasts have a double membrane, matching the reference despite garbled wording."
+   },
+   {
+    "id": "56d70d240d65d21400198326",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "Where did the Panthers practice for the Super Bowl?",
+    "references": [
+     "San Jose State",
+     "San Jose State practice facility",
+     "the San Jose State practice facility"
+    ],
+    "answer": "The San Jose State practice facility and stayed at the San Jose Marriott.",
+    "exact": 0.0,
+    "f1": 0.625,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer states the Panthers practiced at the San Jose State practice facility, matching the reference."
+   },
+   {
+    "id": "5726ed12708984140094d645",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "When was the FCC's sixth report and order released?",
+    "references": [
+     "1952"
+    ],
+    "answer": "The FCC's Sixth Report and Order's Sixth Report was released in 1952.",
+    "exact": 0.0,
+    "f1": 0.16666666666666669,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer states the sixth report was released in 1952, matching the reference."
+   },
+   {
+    "id": "5728dafe3acd2414000e005d",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "Who is the final judge of right and wrong?",
+    "references": [
+     "The individual",
+     "individual",
+     "individuals"
+    ],
+    "answer": "The final judge of right and wrong is the individual.",
+    "exact": 0.0,
+    "f1": 0.2222222222222222,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer states the individual is the final judge of right and wrong, matching the reference."
+   },
+   {
+    "id": "56e0bb9f7aa994140058e6cc",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "What year did Tesla die?",
+    "references": [
+     "1943"
+    ],
+    "answer": "Tesla died on 7 January 1943.",
+    "exact": 0.0,
+    "f1": 0.2857142857142857,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer states Tesla died on 7 January 1943, matching the reference year."
+   },
+   {
+    "id": "56e0fe85e3433e1400422a6c",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "From what distance could the artificial thunder be heard.",
+    "references": [
+     "15 miles",
+     "15 miles away"
+    ],
+    "answer": "The artificial thunder was heard 15 miles away in Cripple Creek, Colorado.",
+    "exact": 0.0,
+    "f1": 0.42857142857142855,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer states the artificial thunder was heard 15 miles away, matching the reference."
+   },
+   {
+    "id": "5725d403ec44d21400f3d65d",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "How many stages did the Saturn V end up having?",
+    "references": [
+     "third",
+     "three",
+     "three-stage"
+    ],
+    "answer": "The three-stage Saturn V was designed to send a fully fueled CSM and LM to the Moon.",
+    "exact": 0.0,
+    "f1": 0.13333333333333333,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer states the three-stage design, which matches the reference three-stage."
+   },
+   {
+    "id": "56e202e9e3433e1400423240",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "What paper is commonly considered the bellwether ushering in systematic studies computational complexity?",
+    "references": [
+     "\"On the Computational Complexity of Algorithms\"",
+     "On the Computational Complexity of Algorithms"
+    ],
+    "answer": "The paper \"On the Computational Complexity of Algorithms\" by Juris Hartmanis and Richard Stearns (1965), which was published in 1965, was a seminal paper",
+    "exact": 0.0,
+    "f1": 0.3846153846153846,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer names the 1965 paper On the Computational Complexity of Algorithms, which matches a reference."
+   },
+   {
+    "id": "572669a9dd62a815002e841a",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "The principle of faunal succession was developed 100 years before whose theory of evolution?",
+    "references": [
+     "Charles Darwin"
+    ],
+    "answer": "The principle of faunal succession was developed 100 years before the publication of Charles Darwin's theory of evolution.",
+    "exact": 0.0,
+    "f1": 0.1111111111111111,
+    "contains": 0.0,
+    "verdict": "correct",
+    "reason": "The answer states that the succession was developed 100 years before Charles Darwin's theory of evolution."
+   },
+   {
+    "id": "572ff07304bcaa1900d76ef5",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "The Rhine is the longest river in what country?",
+    "references": [
+     "Germany"
+    ],
+    "answer": "The Rhine is the longest river in Germany. It is here that the Rhine is the longest river in Germany.",
+    "exact": 0.0,
+    "f1": 0.11764705882352941,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer says the Rhine is the longest river in Germany, which matches the reference."
+   },
+   {
+    "id": "572671a5f1498d1400e8dfe4",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "This causes the rock unit as a whole to become longer and thinner. ",
+    "references": [
+     "Extension"
+    ],
+    "answer": "Extension causes the rock units to become longer and thinner.",
+    "exact": 0.0,
+    "f1": 0.19999999999999998,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer says extension makes rock units longer and thinner, which matches the reference Extension."
+   },
+   {
+    "id": "571077ecb654c5140001f909",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "Where did the first Huguenot colonists settle?",
+    "references": [
+     "Cape of Good Hope",
+     "at the Cape of Good Hope",
+     "the Cape of Good Hope"
+    ],
+    "answer": "The first Huguenots settled at the Cape of Good Hope in 1652.",
+    "exact": 0.0,
+    "f1": 0.6666666666666666,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer says the first Huguenots settled at the Cape of Good Hope, which matches the reference, and the 1652 date is supported by the paragraph."
+   },
+   {
+    "id": "57115b2850c2381900b54a80",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "What was the first steam powered device used commercially?",
+    "references": [
+     "vacuum",
+     "water pump"
+    ],
+    "answer": "The first commercial steam powered device was a water pump, developed in 1698 by Thomas Savery. It was used to raise water from below, then it used steam pressure to raise it higher. The first commercial",
+    "exact": 0.0,
+    "f1": 0.1142857142857143,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer names the water pump as the first commercial steam device, matching the reference."
+   },
+   {
+    "id": "570d50a5fed7b91900d45e7d",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "How much did the gross agricultural product increase from 2003-04?",
+    "references": [
+     "$8.7 billion",
+     "24%"
+    ],
+    "answer": "The gross value of Victorian agricultural production increased by 17% to $8.7 billion.",
+    "exact": 0.0,
+    "f1": 0.2857142857142857,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer gives the $8.7 billion reference figure, and the 17% increase is supported by the paragraph."
+   },
+   {
+    "id": "56dfb666231d4119001abcc0",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "Who was Alfred S brown?",
+    "references": [
+     "a Western Union superintendent"
+    ],
+    "answer": "Alfred S. Brown was a Western Union superintendent, and New York attorney Charles F. Peck.",
+    "exact": 0.0,
+    "f1": 0.35294117647058826,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer correctly says Alfred S. Brown was a Western Union superintendent, with only a loosely attached extra clause about Peck."
+   },
+   {
+    "id": "56bebc383aeaaa14008c931f",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "What color was featured in promotions related to Super Bowl 50?",
+    "references": [
+     "gold"
+    ],
+    "answer": "Various gold-themed promotions and initiatives were used across the NFL's properties and painted on fields, the numbering of the 50-yard line on fields, and beginning on week 7, all",
+    "exact": 0.0,
+    "f1": 0.0,
+    "contains": 0.0,
+    "verdict": "correct",
+    "reason": "The answer names gold-themed promotions, which identifies gold as the color, though the text is truncated and rambling."
+   },
+   {
+    "id": "56d7261e0d65d214001983e0",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "Early in the fourth quarter, The Broncos drove to what yard line of the Panthers?",
+    "references": [
+     "41",
+     "41-yard line."
+    ],
+    "answer": "The Broncos drove to the Panthers 41-yard line.",
+    "exact": 0.0,
+    "f1": 0.5,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer states the Broncos drove to the Panthers 41-yard line, matching the reference."
+   },
+   {
+    "id": "5726356938643c19005ad2ff",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "How is packet mode communication implemented ",
+    "references": [
+     "with or without intermediate forwarding nodes"
+    ],
+    "answer": "Packet mode communication is a method of communication that is implemented with or without intermediate forwarding nodes. It is implemented with or without intermediate forwarding nodes.",
+    "exact": 0.0,
+    "f1": 0.3870967741935484,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "It restates the question and gives the reference answer, with or without intermediate forwarding nodes."
+   },
+   {
+    "id": "57264c42dd62a815002e80c8",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "Who was yersinia pestis named for?",
+    "references": [
+     "Alexandre Yersin",
+     "French-Swiss bacteriologist Alexandre Yersin"
+    ],
+    "answer": "Yersinia pestis was named after the French-Swiss bacteriologist Alexandre Yersin, who was the first to identify the plague.",
+    "exact": 0.0,
+    "f1": 0.4210526315789474,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer correctly names Alexandre Yersin, with a loosely supported extra clause about identifying the plague."
+   },
+   {
+    "id": "56e1239acd28a01900c67642",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "When did he talk about his thoughts on gender?",
+    "references": [
+     "1926"
+    ],
+    "answer": "In 1926, Tesla commented on the ills of the social subservience of women and the struggle of women toward gender equality.",
+    "exact": 0.0,
+    "f1": 0.10526315789473684,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer gives 1926 as the year Tesla commented on gender equality."
+   },
+   {
+    "id": "5727623a5951b619008f8921",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "What entity did ABC sell KXYZ to in 1983?",
+    "references": [
+     "Infinity Broadcasting Corporation"
+    ],
+    "answer": "ABC sold KXYZ to the Infinity Broadcasting Corporation.",
+    "exact": 0.0,
+    "f1": 0.6,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer correctly states ABC sold KXYZ to the Infinity Broadcasting Corporation."
+   },
+   {
+    "id": "5737534ec3c5551400e51ead",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "What kind of force does not exist under Newton's third law?",
+    "references": [
+     "unidirectional",
+     "unidirectional force"
+    ],
+    "answer": "The third law means that there is no such thing as a unidirectional force or a force that acts on only one body.",
+    "exact": 0.0,
+    "f1": 0.18181818181818182,
+    "contains": 1.0,
+    "verdict": "correct",
+    "reason": "The answer correctly states that under the third law there is no such thing as a unidirectional force."
+   }
+  ],
+  "exact match right, judge not correct": [
+   {
+    "id": "57267f695951b619008f74c1",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "On what street was the Theatre Royal's replacement built?",
+    "references": [
+     "Grey Street",
+     "Mosley Street"
+    ],
+    "answer": "Mosley Street",
+    "exact": 1.0,
+    "f1": 1.0,
+    "contains": 1.0,
+    "verdict": "incorrect",
+    "reason": "Mosley Street is where the original theatre stood; the replacement was built on Grey Street."
+   }
+  ],
+  "F1 of 0.5 or more, judge incorrect": [
+   {
+    "id": "5730cc2cb54a4f140068cc66",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "The UMC established and is affiliated with approximately how many colleges and universities in the U.S.?",
+    "references": [
+     "around one hundred",
+     "one hundred",
+     "one hundred colleges and universities"
+    ],
+    "answer": "three hundred",
+    "exact": 0.0,
+    "f1": 0.5,
+    "contains": 0.0,
+    "verdict": "incorrect",
+    "reason": "The answer three hundred is the number of overseas schools, not the approximately one hundred colleges and universities in the US."
+   },
+   {
+    "id": "5729ea263f37b319004785bf",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "How much windblown dust leaves the Sahara each year?",
+    "references": [
+     "182 million tons"
+    ],
+    "answer": "42 million tons",
+    "exact": 0.0,
+    "f1": 0.6666666666666666,
+    "contains": 0.0,
+    "verdict": "incorrect",
+    "reason": "42 million tons is a different figure from the 182 million tons in the reference."
+   },
+   {
+    "id": "5729fc3d1d0469140077969f",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "Tumor antigens are complexed with MHC class I molecules in the same way as what antigens?",
+    "references": [
+     "viral",
+     "viral antigens"
+    ],
+    "answer": "mammal antigens",
+    "exact": 0.0,
+    "f1": 0.5,
+    "contains": 0.0,
+    "verdict": "incorrect",
+    "reason": "Mammal antigens is a different thing from the viral antigens the reference names."
+   },
+   {
+    "id": "57267f695951b619008f74c1",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "On what street was the Theatre Royal's replacement built?",
+    "references": [
+     "Grey Street",
+     "Mosley Street"
+    ],
+    "answer": "Mosley Street",
+    "exact": 1.0,
+    "f1": 1.0,
+    "contains": 1.0,
+    "verdict": "incorrect",
+    "reason": "Mosley Street is where the original theatre stood; the replacement was built on Grey Street."
+   },
+   {
+    "id": "56e74faf00c9c71400d76f98",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "Who might be charged with accrediting teacher education programs?",
+    "references": [
+     "State Board of Education",
+     "teacher's colleges"
+    ],
+    "answer": "teachers",
+    "exact": 0.0,
+    "f1": 0.6666666666666666,
+    "contains": 0.0,
+    "verdict": "incorrect",
+    "reason": "Teachers is not the State Board of Education or the teacher's colleges named in the references."
+   },
+   {
+    "id": "56e1b355e3433e14004230b0",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "What type of Turing machine can be characterized by checking multiple possibilities at the same time?",
+    "references": [
+     "non-deterministic",
+     "non-deterministic Turing machine"
+    ],
+    "answer": "turing",
+    "exact": 0.0,
+    "f1": 0.5,
+    "contains": 0.0,
+    "verdict": "incorrect",
+    "reason": "The answer turing names the machine family but not the non-deterministic type the question asks for."
+   },
+   {
+    "id": "5730c737b54a4f140068cc55",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "What book is revised after every General Conference?",
+    "references": [
+     "The Book of Discipline"
+    ],
+    "answer": "The Book of Resolutions",
+    "exact": 0.0,
+    "f1": 0.6666666666666666,
+    "contains": 0.0,
+    "verdict": "incorrect",
+    "reason": "The Book of Resolutions is a different book; the revised one is The Book of Discipline."
+   },
+   {
+    "id": "5725c743ec44d21400f3d54a",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "Who has the power to initiate legislation within the European Union?",
+    "references": [
+     "The European Commission"
+    ],
+    "answer": "the European Parliament",
+    "exact": 0.0,
+    "f1": 0.5,
+    "contains": 0.0,
+    "verdict": "incorrect",
+    "reason": "The European Parliament co-decides laws, but the power to initiate legislation belongs to the European Commission."
+   },
+   {
+    "id": "57114e8d50c2381900b54a5e",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "What is the approximate condenser temperature in a turbine?",
+    "references": [
+     "30 \u00b0C"
+    ],
+    "answer": "565 \u00b0C",
+    "exact": 0.0,
+    "f1": 0.5,
+    "contains": 0.0,
+    "verdict": "incorrect",
+    "reason": "The answer gives the turbine entry temperature of 565 \u00b0C, not the condenser temperature of 30 \u00b0C."
+   },
+   {
+    "id": "57280e323acd2414000df34c",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "In what episode does the Eleventh Doctor first acknowledge his number?",
+    "references": [
+     "The Lodger",
+     "The Time of the Doctor"
+    ],
+    "answer": "The Doctor",
+    "exact": 0.0,
+    "f1": 0.5,
+    "contains": 0.0,
+    "verdict": "incorrect",
+    "reason": "The answer gives The Doctor, the character, not an episode title as the references do."
+   },
+   {
+    "id": "572826762ca10214002d9f2f",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "On what date was series two first shown by the CBC?",
+    "references": [
+     "9 October 2006"
+    ],
+    "answer": "9 October 2005",
+    "exact": 0.0,
+    "f1": 0.6666666666666666,
+    "contains": 0.0,
+    "verdict": "incorrect",
+    "reason": "The answer gives 2005, but the reference date is 9 October 2006."
+   },
+   {
+    "id": "57300c67947a6a140053cff2",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "in 1932 what was the Rhine measurement changed to?",
+    "references": [
+     "1,320 kilometres",
+     "1,320 kilometres (820 miles)"
+    ],
+    "answer": "1,230 kilometres (766 miles)",
+    "exact": 0.0,
+    "f1": 0.5,
+    "contains": 0.0,
+    "verdict": "incorrect",
+    "reason": "1,230 km is the length before 1932 and the corrected figure, not the value that the 1932 change introduced, which was 1,320 kilometres."
+   },
+   {
+    "id": "572800b03acd2414000df1f4",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "What is the name of a Time Lord that Doctor Who has fought?",
+    "references": [
+     "The Master"
+    ],
+    "answer": "The Daleks' Master Plan",
+    "exact": 0.0,
+    "f1": 0.5,
+    "contains": 1.0,
+    "verdict": "incorrect",
+    "reason": "The Daleks' Master Plan is a serial, not a Time Lord; the correct answer is The Master."
+   },
+   {
+    "id": "572995d46aef051400154fea",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "According to Wilson's theorem, what factorial must be divisible by p if some integer p > 1 is to be considered prime?",
+    "references": [
+     "(p \u2212 1)! + 1"
+    ],
+    "answer": "p \u2212 1 or a divisor of p \u2212 1",
+    "exact": 0.0,
+    "f1": 0.6153846153846153,
+    "contains": 0.0,
+    "verdict": "incorrect",
+    "reason": "p \u2212 1 or a divisor of p \u2212 1 is about the period of 1/p, not the factorial in Wilson's theorem."
+   },
+   {
+    "id": "57097d63ed30961900e84200",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "What were high court proceedings being held about?",
+    "references": [
+     "basic channels",
+     "carriage of their respective basic channels",
+     "the carriage of their respective basic channels"
+    ],
+    "answer": "carriage fees of \u00a330m for the channels",
+    "exact": 0.0,
+    "f1": 0.5,
+    "contains": 0.0,
+    "verdict": "incorrect",
+    "reason": "Carriage fees of \u00a330m is a different thing from the carriage of basic channels that the proceedings concerned."
+   },
+   {
+    "id": "5727ee372ca10214002d99f0",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "What type of entrepreneurship leads to advancements in technology?",
+    "references": [
+     "opportunity-based",
+     "opportunity-based entrepreneurship"
+    ],
+    "answer": "necessity-based entrepreneurship",
+    "exact": 0.0,
+    "f1": 0.5,
+    "contains": 0.0,
+    "verdict": "incorrect",
+    "reason": "The paragraph credits opportunity-based entrepreneurship, not necessity-based, with fostering technological progress."
+   },
+   {
+    "id": "572fda6fb2c2fd140056850b",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "How are the total numbers of seats allocated to parties?",
+    "references": [
+     "proportionally to the number of votes received",
+     "proportionally to the number of votes received in the second vote of the ballot using the d'Hondt method"
+    ],
+    "answer": "one plus the number of seats the party won in the second vote of the ballot",
+    "exact": 0.0,
+    "f1": 0.5384615384615384,
+    "contains": 0.0,
+    "verdict": "incorrect",
+    "reason": "The answer describes a step of the d'Hondt calculation, not how the seats are allocated to parties."
+   }
+  ],
+  "contains a reference, judge incorrect": [
+   {
+    "id": "57267f695951b619008f74c1",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "On what street was the Theatre Royal's replacement built?",
+    "references": [
+     "Grey Street",
+     "Mosley Street"
+    ],
+    "answer": "Mosley Street",
+    "exact": 1.0,
+    "f1": 1.0,
+    "contains": 1.0,
+    "verdict": "incorrect",
+    "reason": "Mosley Street is where the original theatre stood; the replacement was built on Grey Street."
+   },
+   {
+    "id": "572800b03acd2414000df1f4",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "What is the name of a Time Lord that Doctor Who has fought?",
+    "references": [
+     "The Master"
+    ],
+    "answer": "The Daleks' Master Plan",
+    "exact": 0.0,
+    "f1": 0.5,
+    "contains": 1.0,
+    "verdict": "incorrect",
+    "reason": "The Daleks' Master Plan is a serial, not a Time Lord; the correct answer is The Master."
+   },
+   {
+    "id": "57286010ff5b5019007da1cc",
+    "source": "qa_sft_read_bm25",
+    "mode": "open",
+    "question": "What was the name of the experiment that tested how life originated?",
+    "references": [
+     "Chicago Pile-1",
+     "Miller\u2013Urey experiment"
+    ],
+    "answer": "the Chicago Pile-1 (the first self-sustained man-made nuclear reaction, part of the Manhattan Project)",
+    "exact": 0.0,
+    "f1": 0.3076923076923077,
+    "contains": 1.0,
+    "verdict": "incorrect",
+    "reason": "Chicago Pile-1 is a nuclear reaction experiment; the answer names a different experiment than the Miller-Urey experiment."
+   },
+   {
+    "id": "56e7673a37bdd419002c3f55",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "What country is this statistic for?",
+    "references": [
+     "United States"
+    ],
+    "answer": "The statistic for: 9.6% of students in the United States, 9.6% of students in the United States, 9.6% of students in the United States, 9.6% of students",
+    "exact": 0.0,
+    "f1": 0.16,
+    "contains": 1.0,
+    "verdict": "incorrect",
+    "reason": "Mentions the United States only inside a long run of repeated text, which counts as incorrect."
+   },
+   {
+    "id": "57268e2bf1498d1400e8e3b2",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": " When was the Single European Act made?",
+    "references": [
+     "1986"
+    ],
+    "answer": "The following are the main reasons why the Single European Act 1986 was created:\n\n1. The European Union began with the establishment of a single, internal market in the Treaty of Rome 1957, which was signed",
+    "exact": 0.0,
+    "f1": 0.06666666666666667,
+    "contains": 1.0,
+    "verdict": "incorrect",
+    "reason": "The answer lists reasons for the Act and only repeats 1986 from its name, without giving the date as an answer."
+   },
+   {
+    "id": "56f80ad1a6d7ea1400e1739d",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "What did Luther decide about the Catholic Church?",
+    "references": [
+     "corrupt",
+     "corrupt in its ways"
+    ],
+    "answer": "Luther was a Christian who was corrupt in his life. He was a Christian who was corrupt in his life. He was a Christian who was corrupt in his life.",
+    "exact": 0.0,
+    "f1": 0.12903225806451613,
+    "contains": 1.0,
+    "verdict": "incorrect",
+    "reason": "The answer says Luther was corrupt in his life, not that he judged the Catholic Church corrupt, and repeats itself."
+   },
+   {
+    "id": "5728223cff5b5019007d9dc6",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "How is winter weather in Jacksonville described as?",
+    "references": [
+     "mild",
+     "mild and sunny",
+     "mild and sunny."
+    ],
+    "answer": "Jacksonville has a humid subtropical climate (K\u00f6ppen Cfa), with mild weather during summers.",
+    "exact": 0.0,
+    "f1": 0.15384615384615385,
+    "contains": 1.0,
+    "verdict": "incorrect",
+    "reason": "The answer says mild weather in summers, the wrong season, and does not describe winter as mild."
+   },
+   {
+    "id": "572742bd5951b619008f8788",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "Site conditions, local regulations, economies of scale and the availability of skilled tradespeople all affect what?",
+    "references": [
+     "Cost of construction"
+    ],
+    "answer": "Site conditions, local regulations, economies of scale, and cost of construction are all factors that affect the availability of skilled tradespeople.",
+    "exact": 0.0,
+    "f1": 0.2608695652173913,
+    "contains": 1.0,
+    "verdict": "incorrect",
+    "reason": "The answer reverses the relation and says the factors affect skilled tradespeople availability, not the cost of construction."
+   },
+   {
+    "id": "56bf38383aeaaa14008c956d",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "What was the number of 17 interceptions that Peyton Manning had by end of the year?",
+    "references": [
+     "17",
+     "career-low 67.9 passer rating,",
+     "nine"
+    ],
+    "answer": "The number of 17 interceptions that Peyton Manning had by end of the year was 1, 967 yards, 106.9.",
+    "exact": 0.0,
+    "f1": 0.1111111111111111,
+    "contains": 1.0,
+    "verdict": "incorrect",
+    "reason": "The answer gives 1,967 yards and a rating of 106.9 and never addresses the 17 interceptions as the answer."
+   },
+   {
+    "id": "56f84760aef2371900625f84",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "What group was responsible for causing more violence in Wittenberg?",
+    "references": [
+     "Augustinian friars",
+     "Zwickau prophets"
+    ],
+    "answer": "The following are the words of the author of the book \"The Zwickau prophets\":\n\"...The Zwickau prophets were a revolt of the magistracy, and they were not responsible for",
+    "exact": 0.0,
+    "f1": 0.17391304347826084,
+    "contains": 1.0,
+    "verdict": "incorrect",
+    "reason": "The answer names the Zwickau prophets but then says they were not responsible, which contradicts the reference and is garbled."
+   },
+   {
+    "id": "572800b03acd2414000df1f4",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "What is the name of a Time Lord that Doctor Who has fought?",
+    "references": [
+     "The Master"
+    ],
+    "answer": "The name of a time Lord is \"The Daleks' Master Plan\"",
+    "exact": 0.0,
+    "f1": 0.2222222222222222,
+    "contains": 1.0,
+    "verdict": "incorrect",
+    "reason": "The answer names The Daleks' Master Plan, a serial, not a Time Lord, and never gives The Master."
+   },
+   {
+    "id": "56e1efa0e3433e140042321d",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "What implication can be derived for P and NP if P and co-NP are established to be unequal?",
+    "references": [
+     "P is not equal to NP",
+     "not equal"
+    ],
+    "answer": "The answer to this question is the following:\n\n1. P is not equal to co-NP. It is not equal to co-NP.\n2. P is not equal to co-NP.\n3. P is not equal to",
+    "exact": 0.0,
+    "f1": 0.2631578947368421,
+    "contains": 1.0,
+    "verdict": "incorrect",
+    "reason": "It repeats that P is not equal to co-NP, which is the premise, and never states the implication that P is not equal to NP."
+   },
+   {
+    "id": "56e1b8f3e3433e14004230e7",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "Case complexity likelihoods provide variable probabilities of what general measure? ",
+    "references": [
+     "complexity",
+     "complexity measure"
+    ],
+    "answer": "Question: Case complexity likelihoods provide variable probabilities of how many different inputs of size n can be used.  \n\nQuestion: Case complexity likelihood provides variable probabilities of how many",
+    "exact": 0.0,
+    "f1": 0.0689655172413793,
+    "contains": 1.0,
+    "verdict": "incorrect",
+    "reason": "The answer talks about how many inputs can be used and never says complexity or complexity measure."
+   },
+   {
+    "id": "5728e8212ca10214002daa6c",
+    "source": "qa_sft_keep",
+    "mode": "open",
+    "question": "What type of government investigations apply to civil disobedience?",
+    "references": [
+     "Many of the same decisions and principles that apply in other criminal investigations",
+     "criminal",
+     "criminal investigations",
+     "grant a consent search"
+    ],
+    "answer": "The following are laws that apply to civil disobedience cases:\n\n1. The criminal investigator must be able to determine whether or not to grant a consent search of his property, and whether or not to grant a consent",
+    "exact": 0.0,
+    "f1": 0.2173913043478261,
+    "contains": 1.0,
+    "verdict": "incorrect",
+    "reason": "The answer is a repetitive, rambling list about consent searches and never states that the investigations are criminal ones, so it is effectively repeated text."
+   }
+  ]
+ },
+ "hand_labels": {
+  "n": 60,
+  "labels": {
+   "correct": 26,
+   "partial": 8,
+   "incorrect": 26
+  },
+  "graders": {
+   "exact match": {
+    "n": 60,
+    "agree_correct": 0.7666666666666667,
+    "kappa_correct": 0.4927536231884059,
+    "by_group": {
+     "qa_sft_keep \u00b7 contains": 0.16666666666666666,
+     "qa_sft_keep \u00b7 no overlap": 1.0,
+     "qa_sft_keep \u00b7 overlap": 1.0,
+     "qa_sft_read_bm25 \u00b7 contains": 0.3333333333333333,
+     "qa_sft_read_bm25 \u00b7 exact": 1.0,
+     "qa_sft_read_bm25 \u00b7 no overlap": 1.0,
+     "qa_sft_read_bm25 \u00b7 overlap": 0.9166666666666666
+    }
+   },
+   "F1 of 0.5 or more": {
+    "n": 60,
+    "agree_correct": 0.8,
+    "kappa_correct": 0.5927601809954752,
+    "by_group": {
+     "qa_sft_keep \u00b7 contains": 0.3333333333333333,
+     "qa_sft_keep \u00b7 no overlap": 1.0,
+     "qa_sft_keep \u00b7 overlap": 1.0,
+     "qa_sft_read_bm25 \u00b7 contains": 0.5,
+     "qa_sft_read_bm25 \u00b7 exact": 1.0,
+     "qa_sft_read_bm25 \u00b7 no overlap": 1.0,
+     "qa_sft_read_bm25 \u00b7 overlap": 0.8333333333333334
+    }
+   },
+   "contains": {
+    "n": 60,
+    "agree_correct": 0.9,
+    "kappa_correct": 0.8,
+    "by_group": {
+     "qa_sft_keep \u00b7 contains": 0.8333333333333334,
+     "qa_sft_keep \u00b7 no overlap": 1.0,
+     "qa_sft_keep \u00b7 overlap": 1.0,
+     "qa_sft_read_bm25 \u00b7 contains": 0.6666666666666666,
+     "qa_sft_read_bm25 \u00b7 exact": 1.0,
+     "qa_sft_read_bm25 \u00b7 no overlap": 1.0,
+     "qa_sft_read_bm25 \u00b7 overlap": 0.9166666666666666
+    }
+   },
+   "claude-code-haiku": {
+    "n": 60,
+    "agree_correct": 0.9333333333333333,
+    "kappa_correct": 0.8617511520737328,
+    "by_group": {
+     "qa_sft_keep \u00b7 contains": 0.6666666666666666,
+     "qa_sft_keep \u00b7 no overlap": 1.0,
+     "qa_sft_keep \u00b7 overlap": 1.0,
+     "qa_sft_read_bm25 \u00b7 contains": 0.8333333333333334,
+     "qa_sft_read_bm25 \u00b7 exact": 1.0,
+     "qa_sft_read_bm25 \u00b7 no overlap": 1.0,
+     "qa_sft_read_bm25 \u00b7 overlap": 1.0
+    },
+    "agree": 0.9166666666666666,
+    "kappa": 0.8648648648648646,
+    "confusion": {
+     "hand correct / judge correct": 22,
+     "hand correct / judge incorrect": 1,
+     "hand correct / judge partial": 3,
+     "hand incorrect / judge incorrect": 26,
+     "hand partial / judge incorrect": 1,
+     "hand partial / judge partial": 7
+    },
+    "biases": {
+     "order_changes": 0.016666666666666666,
+     "repeat_changes": 0.03333333333333333,
+     "lenient_short": 0.0,
+     "short_n": 16,
+     "lenient_long": 0.0,
+     "long_n": 18
+    }
+   },
+   "claude-code-opus": {
+    "n": 60,
+    "agree_correct": 1.0,
+    "kappa_correct": 1.0,
+    "by_group": {
+     "qa_sft_keep \u00b7 contains": 1.0,
+     "qa_sft_keep \u00b7 no overlap": 1.0,
+     "qa_sft_keep \u00b7 overlap": 1.0,
+     "qa_sft_read_bm25 \u00b7 contains": 1.0,
+     "qa_sft_read_bm25 \u00b7 exact": 1.0,
+     "qa_sft_read_bm25 \u00b7 no overlap": 1.0,
+     "qa_sft_read_bm25 \u00b7 overlap": 1.0
+    },
+    "agree": 0.9666666666666667,
+    "kappa": 0.9441340782122906,
+    "confusion": {
+     "hand correct / judge correct": 26,
+     "hand incorrect / judge incorrect": 26,
+     "hand partial / judge incorrect": 2,
+     "hand partial / judge partial": 6
+    },
+    "biases": {
+     "order_changes": null,
+     "repeat_changes": null,
+     "lenient_short": 0.0,
+     "short_n": 16,
+     "lenient_long": 0.0,
+     "long_n": 18
+    }
+   }
+  }
+ },
+ "cost": {}
+}
